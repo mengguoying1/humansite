@@ -1,79 +1,54 @@
 ---
-title: "Human: Fall Flat Candyland Walkthrough - Tips & Secrets"
-description: "Complete step-by-step walkthrough for Human: Fall Flat Candyland level, including jelly bouncy mechanics, chocolate falls, speedrun shortcuts, and hidden achievements."
-date: 2026-08-25T00:00:00Z
-weight: 14
+title: "Human: Fall Flat Candyland Walkthrough - Full Level Guide"
+description: "Complete Human: Fall Flat Candyland walkthrough: bouncy marshmallow platforms, wafer bridges, caramel river, and candy castle exit."
+date: 2026-08-26T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
+weight: 27
 difficulty: "★★★☆☆"
-duration: "35 Mins"
+duration: "25 - 35 Mins"
 complexity: "Medium"
-tags:
-  - Candyland
-  - Walkthrough
-  - Jelly Physics
-  - Achievements
----
-> 💡 **Level Snapshot** | Difficulty: ★★★☆☆ | Est. Duration: 35 Mins | Complexity: Medium
-
-Complete step-by-step walkthrough for Human: Fall Flat Candyland level, including jelly bouncy mechanics, chocolate falls, speedrun shortcuts, and hidden achievements.
-
+tags: [Walkthrough, Candyland, Extra-Dreams, DLC]
 ---
 
-## 1. Level Overview & Sweet Physics Mechanics
+Candyland looks bright and harmless at first glance, but its dessert-themed physics hide plenty of sneaky traps — **ultra-bouncy marshmallow pads**, slippery caramel rivers, spinning peppermint wheels, and fragile wafer bridges that sink if you linger too long.
 
-Candyland introduces colorful confectionery-themed physics puzzles. Players must navigate giant gummy bear trampolines, sticky caramel rivers, rolling peppermint wheels, and slippery chocolate waterfalls. Success depends on understanding how your wobbly doll interacts with soft, elastic gummy surfaces vs slippery melted sugar.
+![Human: Fall Flat Candyland walkthrough](/img/candyland.jpg)
 
----
+## Quick Level Overview
 
-## 2. Step-by-Step Area Walkthrough
+- **Theme:** Giant candy castle, marshmallows, chocolate waterfalls, waffle platforms, and peppermint gears.
+- **Key Mechanics:** Timing bounce height on soft marshmallows, building floating wafer bridges, and navigating slippery syrup slopes.
+- **Estimated Time:** 25–35 minutes solo.
 
-### Section 1: Gummy Bear Bounce Pads
-Grab the giant jelly bear and position it under the high sugar cliff. Bounce rhythmically to reach the upper ledge. Avoid touching the hot caramel pit below.
+## Step-by-Step Walkthrough
 
-### Section 2: Chocolate Waterfall & Wafer Bridges
-Cross the chocolate river by pushing wafer slabs into the stream to form stepping stones. Use the lollipop lever to shut off the chocolate surge gate.
+### 1. The Candy Courtyard & Bouncy Marshmallows
+Start by crossing the pastel courtyard toward the first raised wall. You will spot giant soft marshmallows scattered near the base:
+- **How marshmallow bounce works:** Jumping straight onto a marshmallow launches Bob higher than a normal jump. Don't spam Jump while bouncing — press `Space` **once** right as you compress into the top of the marshmallow for maximum lift.
+- Drag a loose marshmallow closer to the wall if your jump keeps falling a few inches short of the ledge.
 
-### Section 3: The Peppermint Gear Tower
-Climb the rotating mint candy wheels. Time your hand grips carefully as the mint surfaces rotate smoothly. Leap onto the final cake platform to drop into the exit funnel.
+### 2. The Chocolate Waterfall & Wafer Bridge
+Past the courtyard, a wide river of liquid chocolate blocks the path to the castle:
+1. Grab the long **wafer biscuits** stacked near the bank and slide them out across the chocolate stream to form a floating bridge.
+2. Wafer planks dip slightly under Bob's weight, so **look slightly downward** and walk steadily down the center rather than sprinting.
+3. On the far side, pull the candy-cane lever to shut off or bypass the chocolate waterfall and enter the inner candy factory.
 
----
+### 3. Spinning Peppermint Wheels & Caramel Slopes
+Inside the castle grounds, large rotating peppermint discs and slick caramel ramps lead upward:
+- On **peppermint wheels**, step onto the rising side and hold both grab buttons (`LMB` + `RMB`) so Bob rides the rim smoothly instead of sliding off.
+- On **caramel slopes**, avoid sharp turns; keep your momentum pointed straight up the ramp or grab the candy railings along the edges to pull yourself forward.
 
-## 3. Speedrun Shortcuts & Physics Skips
+### 4. The Candy Castle Spire & Exit
+Use the final marshmallow launch pad and waffle bridge to reach the upper castle balcony, push open the glowing exit doors, and drop into the clouds to finish Candyland.
 
-**The Gummy Slingshot Launch:** Grab the corner of the big pink gummy bear, stretch it backwards off the cliff edge, and release both hands at peak tension to slingshot your ragdoll character straight to Section 3, skipping the chocolate waterfall puzzle entirely!
+## Common Mistakes & Pro Tips
 
----
+- **Bouncing wildly sideways off marshmallows?** Stop holding `W` at the moment of impact until Bob is squarely centered on top, then steer mid-air after the bounce launches you upward.
+- **Wafer bridge drifted away?** Wait a few seconds or check the shoreline — extra wafer planks respawn automatically near the bank.
+- **Need higher reach on ledges?** Combine a marshmallow bounce with the standard [look-down ledge pull-up](/gameplay/how-to-climb-walls/) so Bob grabs and vaults over cleanly.
 
-## 4. Hidden Achievements & Trophies
+## Continue Your Run
 
-- **Stay Puft:** Bounce on the giant marshmallow at the candy river without falling off.
-- **Route Canal:** Sail the waffle boat down the chocolate river without sinking.
-- **Dodgeball:** Avoid getting knocked off by rolling gumdrops in the final ascent.
-- **Sweet Dreams:** Complete the Candyland level.
-
----
-
-## 5. Core Physics Mechanics & Pro Techniques
-
-**Marshmallow & Gummy Rebound**: There is no built-in 'high jump' key in Human: Fall Flat. Gaining massive air off soft gummies comes from deformation rebound: grab the edges with both hands, wiggle forward and backward with WASD to squish the soft body down, and let go right when it rebounds upward while pressing Space. Timing the release at maximum upward expansion gives triple the height of a normal bounce.
-
-**Chocolate River Traversal**: Waffle rafts tilt and sink under your weight. When crossing, look straight down with your mouse to lower Bob's center of gravity. Move with short, deliberate steps rather than sprinting. If you're carrying a prop across, keep both hands glued to the object's center.
-
-**Rotating Peppermint Gears**: Never grab a fast-spinning gear with both hands simultaneously—the angular momentum will yank your arms and fling you off. Instead, latch on with one hand (Right Mouse Button), ride the arc upward, and release just past the peak while tucking your legs with Space.
-
----
-
-## 6. Rookie Mistakes & How to Avoid Them
-
-* Constantly sliding off caramel banks: Keep your camera level or slightly down. Looking up shifts Bob's torso backward, causing his feet to slide on slick slopes.
-* Waffle bridges flipping over: Always lay wafer planks crosswise across both banks. Tossing them at an angle will cause them to pivot and dump you when stepped on.
-
-> 💡 Looking for general climbing, swinging, and momentum skills? Check out our [Physics Tips & Tricks](/gameplay/physics-tips/) guide.
-
----
-
-## 🔗 Continue Your Run
-
-*   ⬅️ **Previous:** [Ice Walkthrough](/guides/ice/)
-*   ➡️ **Next:** [City Walkthrough](/guides/city/)
-*   🧠 **Stuck on the physics?** [Physics Tips & Movement Tricks](/gameplay/physics-tips/)
-*   👥 **Playing with friends?** [Multiplayer Co-op Guide](/multiplayer/)
+- **Previous Level:** [Underwater Walkthrough](/guides/underwater/)
+- **Next Level:** [Hike Walkthrough](/guides/hike/)
+- **All Levels in Order:** [Complete Level List](/guides/all-levels-in-order/)
