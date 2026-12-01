@@ -2,9 +2,6 @@
 title: "📖 Level Guides"
 description: "Human: Fall Flat all level walkthroughs and secrets"
 ---
-
-# 📖 Level Selection Panel (MISSIONS)
-
 Welcome to the dreamscape missions console. We have cataloged difficulty levels, average completion times, and **Clearance Secrets** for all official maps. Select a card below to access specific data terminals:
 
 ---
@@ -437,7 +434,6 @@ Welcome to the dreamscape missions console. We have cataloged difficulty levels,
         🧬 Level 27: Test Chamber
       </div>
       <p style="font-size:0.85rem; color:var(--game-text-muted); line-height:1.4; margin:0.5rem 0;">Human: Fall Flat Test Chamber level guide & secrets</p>
-      <a href="/guides/test-chamber/" class="btn-cyber" style="padding:0.4rem 1rem; font-size:0.8rem; margin-top:1rem; align-self:flex-start;">Get Secret Tip</a>
       <div class="level-select-info">
         <span>Diff: ⭐⭐⭐⭐☆</span>
         <span>Est: 30 Mins</span>
@@ -469,7 +465,6 @@ Welcome to the dreamscape missions console. We have cataloged difficulty levels,
         ⚙️ Level 29: Steampunk Party
       </div>
       <p style="font-size:0.85rem; color:var(--game-text-muted); line-height:1.4; margin:0.5rem 0;">Human: Fall Flat Steampunk Party level guide & secrets</p>
-      <a href="/guides/steampunk-party/" class="btn-cyber" style="padding:0.4rem 1rem; font-size:0.8rem; margin-top:1rem; align-self:flex-start;">Get Secret Tip</a>
       <div class="level-select-info">
         <span>Diff: ⭐⭐⭐⭐☆</span>
         <span>Est: 35 Mins</span>
@@ -485,7 +480,6 @@ Welcome to the dreamscape missions console. We have cataloged difficulty levels,
         🪓 Level 30: Viking
       </div>
       <p style="font-size:0.85rem; color:var(--game-text-muted); line-height:1.4; margin:0.5rem 0;">Human: Fall Flat Viking level guide & secrets</p>
-      <a href="/guides/viking/" class="btn-cyber" style="padding:0.4rem 1rem; font-size:0.8rem; margin-top:1rem; align-self:flex-start;">Get Secret Tip</a>
       <div class="level-select-info">
         <span>Diff: ⭐⭐⭐⭐☆</span>
         <span>Est: 35 Mins</span>

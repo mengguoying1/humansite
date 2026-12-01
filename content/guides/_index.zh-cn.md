@@ -2,9 +2,6 @@
 title: "📖 关卡攻略"
 description: "人类一败涂地全关卡详细攻略"
 ---
-
-# 📖 关卡选择面板 (MISSIONS)
-
 欢迎进入梦境关卡选择端。我们为所有官方关卡配置了索引、难度评级、建议通关时长和**通关秘籍**。请点击对应卡片，查看详细流程或先一步获取通关秘籍：
 
 ---
@@ -437,7 +434,6 @@ description: "人类一败涂地全关卡详细攻略"
         🧬 第二十七关：测试室 (Test Chamber)
       </div>
       <p style="font-size:0.85rem; color:var(--game-text-muted); line-height:1.4; margin:0.5rem 0;">人类一败涂地测试室关卡攻略</p>
-      <a href="/guides/test-chamber/" class="btn-cyber" style="padding:0.4rem 1rem; font-size:0.8rem; margin-top:1rem; align-self:flex-start;">查看通关秘籍</a>
       <div class="level-select-info">
         <span>难度：⭐⭐⭐⭐☆</span>
         <span>时长：30 分钟</span>
@@ -469,7 +465,6 @@ description: "人类一败涂地全关卡详细攻略"
         ⚙️ 第二十九关：蒸汽朋克派对 (Steampunk Party)
       </div>
       <p style="font-size:0.85rem; color:var(--game-text-muted); line-height:1.4; margin:0.5rem 0;">人类一败涂地蒸汽朋克派对关卡攻略</p>
-      <a href="/guides/steampunk-party/" class="btn-cyber" style="padding:0.4rem 1rem; font-size:0.8rem; margin-top:1rem; align-self:flex-start;">查看通关秘籍</a>
       <div class="level-select-info">
         <span>难度：⭐⭐⭐⭐☆</span>
         <span>时长：35 分钟</span>
@@ -485,7 +480,6 @@ description: "人类一败涂地全关卡详细攻略"
         🪓 第三十关：维京 (Viking)
       </div>
       <p style="font-size:0.85rem; color:var(--game-text-muted); line-height:1.4; margin:0.5rem 0;">人类一败涂地维京关卡攻略</p>
-      <a href="/guides/viking/" class="btn-cyber" style="padding:0.4rem 1rem; font-size:0.8rem; margin-top:1rem; align-self:flex-start;">查看通关秘籍</a>
       <div class="level-select-info">
         <span>难度：⭐⭐⭐⭐☆</span>
         <span>时长：35 分钟</span>

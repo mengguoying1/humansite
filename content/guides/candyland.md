@@ -12,9 +12,6 @@ tags:
   - Jelly Physics
   - Achievements
 ---
-
-# Candyland Level Walkthrough & Secrets Guide
-
 > 💡 **Level Snapshot** | Difficulty: ★★★☆☆ | Est. Duration: 35 Mins | Complexity: Medium
 
 Complete step-by-step walkthrough for Human: Fall Flat Candyland level, including jelly bouncy mechanics, chocolate falls, speedrun shortcuts, and hidden achievements.

@@ -1,79 +1,56 @@
 ---
-title: "Human: Fall Flat Copper World Walkthrough - Tips & Secrets"
-description: "Complete guide for Human: Fall Flat Copper World, featuring electric cable connections, giant industrial wheels, magnet cranes, and achievements."
-date: 2026-08-25T00:00:00Z
-weight: 16
+title: "Human: Fall Flat Copper World Walkthrough - Full Level Guide"
+description: "Complete Human: Fall Flat Copper World walkthrough: copper gear machinery, electric batteries, coal furnaces, and overhead pulley puzzles."
+date: 2026-08-11T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
+weight: 24
 difficulty: "★★★★☆"
-duration: "50 Mins"
+duration: "35 - 45 Mins"
 complexity: "High"
-tags:
-  - Copper World
-  - Circuits
-  - Electromagnet
-  - Walkthrough
+tags: [Walkthrough, Copper-World, Extra-Dreams, DLC]
 ---
 
-# Copper World Level Guide & Electric Circuit Puzzles
+Copper World is a sprawling steampunk-style industrial level built around **giant copper cogs, electrical battery circuits, coal-powered lifts, and multi-story metal walkways**. Like [Power Plant](/guides/power/) and [Factory](/guides/factory/), most puzzles are interconnected — powering one generator often unlocks two or three machines in the same hall.
 
-> 💡 **Level Snapshot** | Difficulty: ★★★★☆ | Est. Duration: 50 Mins | Complexity: High
+![Human: Fall Flat Copper World industrial walkthrough](/img/copper-world.jpg)
 
-Complete guide for Human: Fall Flat Copper World, featuring electric cable connections, giant industrial wheels, magnet cranes, and achievements.
+## Quick Level Overview
 
----
+- **Theme:** Copper foundry, giant gears, electrical circuits, batteries, and steam lifts.
+- **Core Challenge:** Routing power batteries across elevated catwalks and riding large rotating copper gears.
+- **Estimated Time:** 35–45 minutes solo.
 
-## 1. Level Overview
+## Step-by-Step Walkthrough
 
-Copper World features intricate industrial electrical circuits, copper coils, giant steam engines, and magnetic cranes. Progression relies on completing circuits with red/blue copper cables to power doors, elevators, and conveyor belts.
+### 1. The Foundry Entrance & First Battery Circuit
+You spawn outside the gleaming copper refinery. Head inside the entry hall and trace the thick power conduits running from the locked door:
+1. Locate the portable battery cell near the lower workbench.
+2. Carry the battery with both hands and plug it straight into the glowing socket next to the control box.
+3. Flip the copper wall lever once the indicator switches on to open the main foundry doors.
 
----
+### 2. Giant Copper Cogs & Overhead Catwalks
+Inside the main hall, massive rotating copper wheels span the vertical walls:
+- Wait for a flat cog tooth or platform attachment to pass near your landing, hop on, and grab firmly with both hands.
+- Ride the rotation smoothly to the upper mezzanine, then release and jump forward as the cog crests past the walkway.
+- Look for heavy crates or metal bars jamming secondary gears — clearing them activates the next bridge or elevator.
 
-## 2. Walkthrough Guide
+### 3. Powering the Furnace & Freight Lift
+To reach the upper refinery tower, you must bring the main freight elevator online:
+- Check both sides of the furnace floor for coal chunks, batteries, or cable connectors.
+- Plug in the jumper cables by grabbing the **metal plug tips** rather than the middle of the wire.
+- Once the lift powers up, ride it to the top landing while standing squarely in the center of the platform.
 
-### Section 1: Power Cable Basics
-Connect the red copper cable to the positive(+) socket and blue cable to the negative(-) socket to power up the hydraulic elevator.
+### 4. The Upper Refinery & Exit Door
+Cross the final elevated copper walkway, pull the release lever for the heavy exit gate, and step through the glowing doorway into the sky.
 
-### Section 2: Magnet Crane Operations
-Climb into the crane cabin. Use levers to swing the magnetic arm over the steel ingot pile, activate the magnet to pick up 3 ingots, and dump them onto the smelter balance scale.
+## Common Mistakes & Pro Tips
 
-### Section 3: The Clockwork Copper Engine
-Connect four copper rods in series to complete the grand circuit. The giant copper flywheels will spin up, powering the exit platform conveyor.
+- **Battery won't register in the socket?** Pull it slightly back and push it straight in horizontally; if it enters at a steep angle, the contacts won't snap into place.
+- **Keep slipping off copper gears?** Hold both grab buttons (`LMB` + `RMB`) the instant your feet touch the tooth so Bob anchors securely instead of tumbling backward.
+- **Want to skip a tough gear jump?** Check the outer pillars and pipes — several vertical sections can be scaled directly using [alternating wall climbs](/gameplay/how-to-climb-walls/).
 
----
+## Continue Your Run
 
-## 3. Circuit Speedrun Skips
-
-**High-Voltage Jump:** You can use a single copper pipe as a climbing pole against the powered fence to wall-climb straight to Section 3 without solving the middle crane puzzle.
-
----
-
-## 4. Achievements Guide
-
-- **Short Circuit:** Connect positive and negative terminals directly together to trigger a hilarious spark explosion.
-- **Master Electrician:** Complete all circuit connections without dropping any cable into the molten copper pit.
-
----
-## 5. Core Physics Mechanics & Pro Techniques
-
-**Cable Management & Socket Polarity**: Always run cables along clean floor paths. Avoid twisting cords around handrails or machinery shafts where they can get snagged. Match positive and negative terminals to close circuits cleanly.
-
-**Electromagnet Crane Control**: The crane cab controls feel heavy for a reason: the arm has real mass and inertia. Counter-steer slightly before your target point to bring the magnetic head to a stop right over the scrap pile.
-
-**Flywheel Momentum Timing**: Once the giant copper flywheels spin up, their rim speed is fast. Latch on near the hub where rotational speed is slower, then work your way out to the perimeter before releasing into a jump.
-
----
-
-## 6. Rookie Mistakes & How to Avoid Them
-
-* Cables pulling out mid-elevator ride: Make sure there is plenty of slack in the power cord before stepping into hydraulic lifts.
-* Accidental magnetic self-pinning: Don't stand directly underneath the crane's magnetic plate when flipping the power switch.
-
-> 💡 Looking for general climbing, swinging, and momentum skills? Check out our [Physics Tips & Tricks](/gameplay/physics-tips/) guide.
-
----
-
-## 🔗 Continue Your Run
-
-*   ⬅️ **Previous:** [City Walkthrough](/guides/city/)
-*   ➡️ **Next:** [Forest Walkthrough](/guides/forest/)
-*   🧠 **Stuck on the physics?** [Physics Tips & Movement Tricks](/gameplay/physics-tips/)
-*   👥 **Playing with friends?** [Multiplayer Co-op Guide](/multiplayer/)
+- **Previous Level:** [Miniature Walkthrough](/guides/miniature/)
+- **Next Level:** [Port Walkthrough](/guides/port/)
+- **All Levels in Order:** [Complete Level List](/guides/all-levels-in-order/)

@@ -1,78 +1,55 @@
 ---
-title: "Human: Fall Flat Factory Walkthrough - Level 2 Guide"
-description: "Human: Fall Flat Factory full level guide - conveyor belt rides, heavy crane pivots, and shortcut tips."
-date: 2026-07-04
-tags: [Walkthrough, Level-2, Factory, Advanced]
-weight: 2
-difficulty: "★★☆☆☆"
-duration: "15 Mins"
+title: "Human: Fall Flat Factory Walkthrough - Full Level Guide"
+description: "Complete Human: Fall Flat Factory walkthrough: conveyor belts, giant gears, crane hooks, industrial furnaces, and co-op shortcuts."
+date: 2026-08-15T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
+weight: 14
+difficulty: "★★★☆☆"
+duration: "30 - 40 Mins"
 complexity: "Medium"
+tags: [Walkthrough, Factory, Extra-Dreams, DLC]
 ---
 
-# 🏭 Level 2: Factory
+Factory is an industrial playground of **spinning gears, conveyor belts, overhead cranes, and massive steam machinery**. Every room feels like a giant Rube Goldberg machine, and half the fun (and frustration) comes from timing your jumps onto moving metal parts without getting swept off into the pit below.
 
-> **Objective**: Maneuver through wobbly conveyor belts, stack heavy boxes to press pressure plates, operate crane levers, and cross the giant vacuum pipes to reach the level exit.
-> **Level Matrix**: Difficulty ⭐⭐☆☆☆ | Est. Duration 15 Mins
-> **Mechanics**: Conveyor friction, heavy gear momentum, crane arm manipulation, and box physics stacking.
+![Human: Fall Flat Factory industrial walkthrough](/img/factory.jpg)
 
----
+## Quick Level Overview
 
-<div class="game-image-container">
-  <img src="/img/factory.jpg" alt="Factory Gear Machine Room">
-  <div class="img-caption">📸 Factory Floor: Stack boxes on plates to activate electrical circuits and power doors.</div>
-</div>
+- **Theme:** Industrial assembly plant, conveyor lines, giant cogwheels, and heavy lifting cranes.
+- **Key Mechanics:** Timing rides on conveyor belts, unjamming gears, and coordinating crane swings.
+- **Estimated Time:** 30–40 minutes solo.
 
----
+## Step-by-Step Walkthrough
 
-## 🗺️ Step-by-Step Level walkthrough
+### 1. The Loading Bay & First Conveyor Line
+You start near the factory floor beside a row of heavy crates and an inactive conveyor belt:
+1. Flip the main starter lever near the control box to bring the belt online.
+2. Hop onto the moving belt and watch for low overhead beams — duck or let go of nearby props so you don't get snagged and dragged off the side.
+3. Use crates carried by the conveyor to stack next to the first catwalk ladder.
 
-### Stage 1: The Pressure Plate Room
-*   **Walkthrough**: Drag the heavy wooden boxes from the conveyor belts, and stack them directly on the glowing green pressure plates. This keeps the electrical circuits powered, holding the metal doors open.
+### 2. The Giant Cogwheels & Gear Room
+This is the signature puzzle of Factory. Massive interlocking metal gears turn along the walls and floor:
+- **Walk with the rotation, not against it:** Step onto the ascending side of a vertical gear and grab a gear tooth with both hands to ride it upward like a Ferris wheel.
+- **Release cleanly at the top:** Wait until the tooth reaches the 11-o'clock or 1-o'clock position facing the platform, then release and jump forward.
+- If a gear is jammed by a wooden crate or metal rod, pull the obstruction free before trying to climb it.
 
-### Stage 2: Moving Conveyor Belts ⛓️ Key Obstacle
-*   **Walkthrough**: Climb onto the fast-moving conveyor belts. Run in the opposite direction (hold <span class="kbd-key">Shift</span>) to stay balanced. Reach out with both hands to grab the steel beams overhead, and pull yourself up to the ventilation ducts.
+### 3. The Overhead Crane & Assembly Hall
+In the large central hall, an overhead crane spans the gap to the upper control room:
+- Climb to the crane controls and move the hook over the heavy metal platform or crate blocking the far door.
+- You can also swing directly across the hall by positioning the hook midway, jumping from the catwalk, grabbing the hook with both hands, and releasing at the peak of your forward arc.
 
-### Stage 3: The Heavy Rotating Gears
-*   **Walkthrough**: You will find two massive interlocking gears. Grab the tooth of the first rotating gear to let it lift you up. As you reach the top, quickly release and grab the next gear to transfer your momentum, then drop onto the safe catwalk.
+### 4. The Furnace & Final Exit Chute
+In the final industrial section, power up the last lift or open the heavy steel bay doors by aligning the switches on both sides of the catwalk. Step through the exit doorway and fall into the next dream.
 
-### Stage 4: Operating the Crane Arm
-*   **Walkthrough**: Move to the control desk. Grab and push the dual levers to swing the giant crane arm toward the center platform. Run, jump, and hang onto the crane hook. Swing the crane arm around to drop Bob safely onto the exit platform.
+## Stuck-Point Fixes & Pro Tips
 
----
+- **Getting knocked off conveyors?** Keep your hands **down** (don't hold `LMB`/`RMB`) while riding belts unless you intentionally want to grab a crate; outstretched arms catch on guardrails and spin Bob around.
+- **Falling between gear teeth:** Jump onto the wide flat face of a tooth rather than the narrow gap between teeth, and hold both grab buttons immediately on landing to stabilize.
+- **Co-op trick:** One player operates the overhead crane while the other rides the hook or crate directly to the upper balcony, skipping two entire gear jumps.
 
-## 💡 Pro Tips & Glitch Hacks
+## Continue Your Run
 
-<div class="unlock-tip-box">
-  <strong>【Conveyor Belt Slingshot】</strong><br>
-  You can run on the fast conveyor belt in its moving direction and jump at the very edge. The conveyor's friction velocity will add directly to Bob's jump momentum, launching you over the barrier without doing the gear-climbing puzzles.
-</div>
-
----
-
-The steps above describe one possible route. Verify object placement and controls in your game version; this guide does not claim an official speedrun record or achievement unlock.
-
----
-
-*Guides version: v1.2 | Signal synced... Next Level: [Guides Console](/guides/)*
-
-<!--
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
--->
-
----
-
-## 🔗 Continue Your Run
-
-*   ⬅️ **Previous:** [Mansion Walkthrough](/guides/mansion/)
-*   ➡️ **Next:** [Train Walkthrough](/guides/train/)
-*   🧠 **Stuck on the physics?** [Physics Tips & Movement Tricks](/gameplay/physics-tips/)
-*   👥 **Playing with friends?** [Multiplayer Co-op Guide](/multiplayer/)
+- **Previous Level:** [Thermal Walkthrough](/guides/thermal/)
+- **Next Level:** [Golf Walkthrough](/guides/golf/)
+- **Master swinging physics:** [Physics Tips & Movement Guide](/gameplay/physics-tips/)

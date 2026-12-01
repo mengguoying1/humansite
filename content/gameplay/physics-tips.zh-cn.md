@@ -5,9 +5,6 @@ date: 2026-07-04
 tags: [技巧, 物理, 进阶, 新手]
 weight: 2
 ---
-
-# 💪 物理技巧大全
-
 本控制面板包含从常规位移到违背常理的“重力引擎漏洞”动作。如果你能熟练运用这些，所有官方关卡都将在 10 分钟内被你轻松解决。
 
 > **难度指示：** <span style="color:#00ff66; font-weight:bold;">🟢 简单</span> | <span style="color:#ffcc00; font-weight:bold;">🟡 中等</span> | <span style="color:#ff00e4; font-weight:bold;">🔴 困难</span> | <span style="color:#00f5ff; font-weight:bold;">⚫ 大神</span>

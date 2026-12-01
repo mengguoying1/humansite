@@ -2,9 +2,6 @@
 title: "Community Speedrun & Physics Glitches Guide"
 description: "Master the most advanced community-discovered physics glitches and speedrun tricks in Human: Fall Flat."
 ---
-
-# 🚀 Community Speedrun & Physics Glitches Guide
-
 While the developers intended *Human: Fall Flat* to be a slow-paced puzzle platformer, the game's wobbly physics engine holds secrets that speedrunners have exploited for years. By exploiting collision math, frame-rate physics ticks, and arm stretch limits, you can fly across maps and climb infinite vertical walls.
 
 This guide details the top four community techniques used to break the game's boundaries.
@@ -91,17 +88,3 @@ This guide details the top four community techniques used to break the game's bo
 
 *Want to apply these glitches? Read our [Mansion Walkthrough](/guides/mansion/) or choose a level from the [Level Guides Index](/guides/) to find skips!*
 
-<!--
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
--->

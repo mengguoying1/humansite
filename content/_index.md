@@ -1,29 +1,27 @@
 ---
 title: "Human: Fall Flat Fan Guide"
-description: "Community notes and walkthroughs for Human: Fall Flat levels, controls, and multiplayer."
+description: "Independent walkthroughs, physics tutorials, multiplayer fixes, and achievement guides for Human: Fall Flat."
 date: 2026-09-28T00:00:00Z
-lastmod: 2026-09-28T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
 ---
 
-《**Human: Fall Flat**》is a physics-based puzzle platformer where every grab, swing, and throw is governed by a real-time simulation. That means two players can clear the same level in completely different ways — one slow and careful, the other launching across the map with a well-timed momentum skip.
+**Human: Fall Flat** is a physics-based puzzle platformer where every grab, swing, and throw is driven by a real-time ragdoll simulation. Because there is no single scripted way to move, two players can finish the exact same room using completely different methods — one solving every lever and pulley as intended, the other stacking crates or climbing straight over the wall.
 
-This independent fan site collects level walkthroughs, gameplay notes, and multiplayer guides. Game updates may change routes and mechanics; check the game's current version if a step no longer works.
+This independent fan site documents practical walkthroughs for all official campaign and Extra Dreams levels, alongside movement tutorials, co-op troubleshooting, and achievement notes.
 
-## What you'll find
+## What You Will Find Here
 
-* **[Level Guides](/guides/)** — Walkthroughs for levels covered by the site.
-* **[Gameplay Techniques](/gameplay/)** — Controls and practical movement notes.
-* **[Multiplayer Strategies](/multiplayer/)** — Co-op carries, lever puzzles, and 8-player lobby coordination.
-* **[Media Center](/media/)** — Curated community highlights and official trailers, credited to their creators.
+- **[Level Walkthroughs](/guides/)** — Step-by-step solutions for official campaign levels and free Extra Dreams expansions, with stuck-point fixes and alternate routes.
+- **[Controls & Physics Guides](/gameplay/)** — Practical breakdowns of grabbing, ledge pull-ups, wall climbing, and pendulum swinging for both PC and controllers.
+- **[Multiplayer & Co-op Hub](/multiplayer/)** — Clear answers on crossplay compatibility, local split-screen setup, and fixing P2P lobby lag or disconnects.
+- **[Speedrun Breakdowns](/media/)** — Written analysis of Any% skips, fling jumps, and route differences for players looking to shave minutes off their runs.
 
-## Why this guide is different
+## How We Write and Update Our Guides
 
-Use these guides as community references and compare routes with your own game version:
+1. **Tested routes first.** Every walkthrough prioritizes reliable solutions that work solo before listing optional co-op boosts or speedrun skips.
+2. **Clear troubleshooting.** When a puzzle frequently trips players up (like heavy levers, awkward camera angles, or slippery ramps), we explain the exact camera tilt and hand timing that solves it.
+3. **Community corrections.** Game patches occasionally tweak collision boxes or item weights. If a step behaves differently on your platform, let us know via our [Contact](/contact/) page or check our [Corrections Log](/corrections/).
 
-1. **Practical steps.** Guides aim to describe the objects and actions involved in a route.
-2. **Check changes.** Game updates may affect routes, so verify steps in your installed version.
-3. **Corrections.** If a step is wrong or unclear, contact us using the site's contact page.
-
-<div class="disclaimer" style="text-align: center; padding: 1.5rem; margin-top: 3rem; background: rgba(0,245,255,0.03); border: 1px solid rgba(0,245,255,0.08); border-radius: 12px; font-size: 0.8rem; color: var(--game-text-muted);">
-  *Human: Fall Flat* is a registered trademark of No Brakes Games / Curve Digital. This is an independent fan site with no affiliation to the developers.
+<div class="disclaimer" style="text-align: center; padding: 1.25rem; margin-top: 2.5rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; font-size: 0.85rem; opacity: 0.85;">
+  <em>Human: Fall Flat</em> is a registered trademark of No Brakes Games / Curve Games. This is an independent fan site with no official affiliation.
 </div>

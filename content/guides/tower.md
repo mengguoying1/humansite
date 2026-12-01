@@ -1,79 +1,55 @@
 ---
-title: "Human: Fall Flat Tower Walkthrough - Tips & Secrets"
-description: "Complete guide for Human: Fall Flat Tower level, featuring spiral staircases, wind turbines, bell ropes, and tower achievements."
-date: 2026-08-25T00:00:00Z
-weight: 28
+title: "Human: Fall Flat Tower Walkthrough - Full Level Guide"
+description: "Complete Human: Fall Flat Tower walkthrough: volcanic lava platforms, cable carts, vertical climbing puzzles, and summit exit tips."
+date: 2026-08-19T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
+weight: 22
 difficulty: "★★★★☆"
-duration: "40 Mins"
+duration: "35 - 45 Mins"
 complexity: "High"
-tags:
-  - Tower
-  - Climbing
-  - Height
-  - Walkthrough
+tags: [Walkthrough, Tower, Extra-Dreams, DLC]
 ---
 
-# Tower Level Walkthrough & Spire Climbing Guide
+Tower is one of the most vertical Extra Dreams maps in *Human: Fall Flat*. Set inside a massive dark fortress rising above glowing lava pools, almost every puzzle asks you to climb higher — using elevators, swinging platforms, counterweights, and careful ledge grabs where one slip sends you back to the previous floor.
 
-> 💡 **Level Snapshot** | Difficulty: ★★★★☆ | Est. Duration: 40 Mins | Complexity: High
+![Human: Fall Flat Tower level walkthrough](/img/tower.jpg)
 
-Complete guide for Human: Fall Flat Tower level, featuring spiral staircases, wind turbines, bell ropes, and tower achievements.
+## Quick Level Overview
 
----
+- **Theme:** Vertical stone spire, lava hazards, mechanical lifts, and precarious bridge jumps.
+- **Main Challenge:** Precision platforming and operating pulley elevators without losing your footing.
+- **Estimated Time:** 35–45 minutes solo.
 
-## 1. Level Overview
+## Step-by-Step Walkthrough
 
-Tower presents a vertical ascending challenge up a floating gothic spire surrounded by strong mountain headwinds and swinging bell ropes.
+### 1. The Base Courtyard & Entry Lift
+You start at the foot of the towering spire near glowing magma channels. Follow the stone walkway to the base gate:
+- Look for the movable blocks or lever switches beside the entrance to lower the drawbridge.
+- Keep well back from the lava edges — Bob's slippery momentum can easily slide you over a low curb if you sprint right up to a drop-off.
 
----
+### 2. Lower Spire: Counterweights & Gear Platforms
+Inside the lower section of the tower, your main job is getting the vertical lifts running:
+1. Check the central shaft for jammed gears or disconnected counterweight baskets.
+2. Load stone blocks onto the counterweight platform to raise the opposite lift, or pull the chain winch steadily until the lift locks at the upper landing.
+3. When riding a moving platform upward, stand squarely in the middle rather than leaning against the railing — snagging an arm on a passing stone ledge can yank you right off the elevator.
 
-## 2. Walkthrough Steps
+### 3. Mid-Tower Bridges & Hanging Swings
+Halfway up the spire, the route moves outside along narrow stone ledges and suspended metal platforms:
+- **Take your time on narrow beams:** Release both grab buttons when walking so Bob's arms don't accidentally catch on a wall and spin you sideways.
+- **For hanging swings:** Grab the bar or chain with both hands, pump your momentum cleanly back and forth using `W` and `S`, and let go at the peak of the forward swing.
+- If a gap feels slightly too wide, back up three steps and use a quick [fling jump](/media/) to get extra horizontal distance.
 
-### Section 1: Spiral Staircase Restoration
-Reattach missing stone steps using wooden beams to climb the outer spiral staircase around the tower base.
+### 4. The Summit Chamber & Exit
+At the top of the tower, activate the final rooftop mechanism (usually a pair of switches or a heavy lever controlling the summit gate). Step through the glowing doorway at the very peak and drop into the sky to finish Tower.
 
-### Section 2: Wind Turbine Drafts
-Position the wind turbine blades to channel the mountain headwinds, creating an updraft to float up to the bell chamber.
+## Stuck-Point Fixes & Co-op Tips
 
-### Section 3: The Cathedral Bell Swing
-Grab the heavy clapper rope inside the cathedral bell tower. Swing back and forth to ring the bell and break the glass stained window exit.
+- **Keep slipping off moving lifts?** Crouch slightly or grab the floor/railing of the lift with one hand while it ascends, then let go as soon as it stops.
+- **Co-op advantage:** Tower is much more forgiving with friends — one player can hold a pulley or counterweight down while everyone else rides to the next checkpoint, then respawn up to join them.
+- **Vertical shortcuts:** Several outer stone pillars on the lower floors can be bypassed completely if you know how to [climb vertical walls](/gameplay/how-to-climb-walls/).
 
----
+## Continue Your Run
 
-## 3. Speedrun Wall Flap Skips
-
-**Spire Wall Climb:** Use continuous 180-degree wall flapping along the outer vertical pillar of Section 1 to climb directly to the bell chamber in under 90 seconds!
-
----
-
-## 4. Achievements Guide
-
-- **For Whom the Bell Tolls:** Ring the cathedral bell 5 times in succession.
-- **Vertigo:** Stand on the topmost spire pinnacle for 10 seconds without falling.
-
----
-## 5. Core Physics Mechanics & Pro Techniques
-
-**Vertical Spiral Climbing**: Outer spiral steps have narrow margins. Hug the inner tower wall as you climb to shield yourself from wind gusts.
-
-**Heavy Battery Transport**: Carry power batteries by walking backward while dragging them uphill. It's slower but much more stable than pushing them forward up stairs.
-
-**Cathedral Bell Clapper Swing**: Grab the heavy iron clapper rope with both hands. Swing back and forth in rhythm with the pendulum frequency to maximize impact force.
-
----
-
-## 6. Rookie Mistakes & How to Avoid Them
-
-* Stepping on crumbling stone steps: Keep an eye out for fractured stair treads that break away under your weight.
-* Losing battery cells off the ledge: Place batteries in recessed corners whenever taking breaks during long climbs.
-
-> 💡 Looking for general climbing, swinging, and momentum skills? Check out our [Physics Tips & Tricks](/gameplay/physics-tips/) guide.
-
----
-
-## 🔗 Continue Your Run
-
-*   ⬅️ **Previous:** [Thermal Walkthrough](/guides/thermal/)
-*   ➡️ **Next:** [Underwater Walkthrough](/guides/underwater/)
-*   🧠 **Stuck on the physics?** [Physics Tips & Movement Tricks](/gameplay/physics-tips/)
-*   👥 **Playing with friends?** [Multiplayer Co-op Guide](/multiplayer/)
+- **Previous Level:** [Red Rock Walkthrough](/guides/red-rock/)
+- **Next Level:** [Miniature Walkthrough](/guides/miniature/)
+- **All Levels in Order:** [Complete Level List](/guides/all-levels-in-order/)

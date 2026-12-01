@@ -12,9 +12,6 @@ tags:
   - Crossbow
   - Walkthrough
 ---
-
-# City Level Walkthrough & Drones Guide
-
 > 💡 **Level Snapshot** | Difficulty: ★★★★☆ | Est. Duration: 45 Mins | Complexity: High
 
 Full guide for Human: Fall Flat City level, featuring drone flying mechanics, bowling alleys, rooftop catapults, and city achievements.

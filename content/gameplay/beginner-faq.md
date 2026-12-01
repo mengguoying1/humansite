@@ -5,9 +5,6 @@ date: 2026-09-20
 tags: [beginner, faq, basics]
 weight: 0
 ---
-
-# Human: Fall Flat Beginner FAQ
-
 Almost everyone who first launches Human: Fall Flat watches Bob's wobbly body and assumes the controls are broken. This page answers the 8 most-asked beginner questions so you can start climbing walls and having fun.
 
 ## 1. Why is Bob so wobbly? Is it a bug?

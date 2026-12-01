@@ -2,9 +2,6 @@
 title: "👥 Multiplayer Guide"
 description: "Human: Fall Flat multiplayer mechanics, cooperative tricks, and lobby troubleshooting."
 ---
-
-# 👥 Multiplayer Guide
-
 Human: Fall Flat supports up to **8 players** online or split-screen co-op on local networks! Solving puzzles is twice as fun (and twice as wobbly) when you have Bobs pulling, throwing, and launching each other.
 
 <div class="game-image-container">

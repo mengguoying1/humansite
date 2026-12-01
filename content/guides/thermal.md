@@ -1,79 +1,57 @@
 ---
-title: "Human: Fall Flat Thermal Walkthrough - Tips & Secrets"
-description: "Full guide for Human: Fall Flat Thermal level, featuring thermal geysers, ice melting, mining drills, and thermal achievements."
-date: 2026-08-25T00:00:00Z
-weight: 27
-difficulty: "★★★★☆"
-duration: "40 Mins"
-complexity: "High"
-tags:
-  - Thermal
-  - Ice
-  - Geysers
-  - Walkthrough
+title: "Human: Fall Flat Thermal Walkthrough - Full Level Guide"
+description: "Complete Human: Fall Flat Thermal walkthrough: hot air thermal updrafts, gold mine carts, giant fan puzzles, and gliding tips."
+date: 2026-08-22T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
+weight: 13
+difficulty: "★★★☆☆"
+duration: "30 - 40 Mins"
+complexity: "Medium"
+tags: [Walkthrough, Thermal, Extra-Dreams, DLC]
 ---
 
-# Thermal Level Walkthrough & Ice Cave Guide
+Thermal is a fan-favorite Extra Dreams level set inside a snowy mountain cavern filled with **rising hot-air thermal vents**, gold mining equipment, and massive wooden structures. If you have ever wondered what *Human: Fall Flat* feels like with glider physics, this is the map.
 
-> 💡 **Level Snapshot** | Difficulty: ★★★★☆ | Est. Duration: 40 Mins | Complexity: High
+![Human: Fall Flat Thermal level walkthrough](/img/thermal.jpg)
 
-Full guide for Human: Fall Flat Thermal level, featuring thermal geysers, ice melting, mining drills, and thermal achievements.
+## Quick Level Overview
 
----
+- **Core Mechanic:** Thermal updrafts that lift Bob (and lightweight objects) high into the air when you jump into the rising steam.
+- **Key Obstacles:** Navigating mine tracks, moving heavy gold ore, and steering cleanly through multi-stage updraft shafts.
+- **Estimated Time:** 30–40 minutes solo.
 
-## 1. Level Overview
+## Step-by-Step Walkthrough
 
-Thermal combines icy snowcapped peaks with subterranean geothermal hot springs, steam vents, and lava caverns.
+### 1. The Snowy Entrance & First Thermal Vent
+You spawn on an icy mountain ridge outside the mining facility. Follow the path toward the glowing steam vent rising from the chasm:
+- Walk straight into the rising white airflow and jump.
+- While airborne inside a thermal, **keep your hands raised slightly** and nudge `W/A/S/D` gently to steer toward the upper wooden ledge. Over-steering pushes you out of the air column and drops you back down.
 
----
+### 2. Inside the Gold Mine & Mine Cart Tracks
+Once you enter the cavern, you will encounter wooden mine carts, track switches, and locked gates:
+1. Check the track switch levers before pushing a cart — make sure the rails actually point toward the wooden barricade or pressure plate you want to hit.
+2. Push the heavy mine cart from directly behind with **both hands gripping the upper rim**. Pushing from the side tends to derail the wheels.
+3. Use the cart both as a battering ram for fragile barriers and as a stepping stool to climb onto higher scaffolding.
 
-## 2. Walkthrough Steps
+### 3. Opening the Giant Thermal Shaft
+The central cavern features a massive vertical shaft that can launch you all the way to the upper temple rafters, but its airflow is blocked or too weak at first:
+1. Locate the heavy boulders or wooden hatches covering the side vents and drag them clear.
+2. Look for the golden statues / counterweights in the mining side rooms and place them onto the floor scales to open the main airflow damper.
+3. Once the steam column roars to full strength, step into the center of the vent and ride it upward. Aim for the wooden landing decks on the cavern wall — grab the railing as soon as you brush past it so you don't overshoot.
 
-### Section 1: Ice Block Melting
-Push the giant ice block over the hot steam vent. Wait for it to melt down to reveal the key frozen inside.
+### 4. The Final Cavern Glide & Exit
+At the top of the mountain cavern, chain two thermal vents together to cross the wide chasm toward the exit temple:
+- Jump into the first updraft, ride it to its peak height (wait until Bob stops rising), then glide forward into the second air column.
+- Land on the stone balcony, pull open the exit doors, and drop into the sky.
 
-### Section 2: Geothermal Geyser Surfing
-Step onto the wooden platform resting over the thermal geyser. Time the steam pressure eruption to ride the platform upward.
+## Common Mistakes & How to Avoid Them
 
-### Section 3: The Mining Drill & Lava Lake
-Operate the diesel mining drill to breach the rock wall, then swing across the lava lake using hanging mineral buckets into the exit cavern.
+- **Drifting out of the thermal column:** Look slightly downward while floating so you can clearly see the glowing steam ring beneath your feet. Staying centered in the column gives you maximum lift.
+- **Cart stuck on the rails:** If a mine cart jams at a junction, pull it backward two feet, flip the track switch firmly until it clicks, then push forward again.
+- **Missing the ledge grab at the top of a vent:** Hold both mouse buttons (`LMB` + `RMB`) *before* you reach the wooden balcony so Bob automatically latches onto the railing on contact.
 
----
+## Continue Your Run
 
-## 3. Speedrun Geyser Skips
-
-**Geyser Rocket Jump:** Stand directly over the main geyser vent with a wooden plank held above your head to catch maximum steam lift straight to Section 3!
-
----
-
-## 4. Achievements Guide
-
-- **Hot Spring:** Melt all 3 hidden ice blocks in Section 1.
-- **Lava Surfer:** Swing across the lava lake without touching the liquid rock.
-
----
-## 5. Core Physics Mechanics & Pro Techniques
-
-**Geyser Eruption Timing**: Geothermal vents erupt on periodic cycles. Step onto venting platforms right as the hiss builds, crouching slightly to absorb the initial blast before riding the upward surge.
-
-**Ice Block Melt Control**: Position ice blocks over hot steam vents to melt them down gradually to retrieve frozen keys without shattering the ice into unreachable crevices.
-
-**Mining Drill Operation**: Engage the drill feed lever steadily. Forcing the bit too fast can stall the diesel motor.
-
----
-
-## 6. Rookie Mistakes & How to Avoid Them
-
-* Touching molten lava crust: Lava pools cause instant respawn; always test stepping stones before leaping.
-* Dropping gold bars in deep vents: Keep a two-handed grip on bullion bars when navigating narrow rock ledges.
-
-> 💡 Looking for general climbing, swinging, and momentum skills? Check out our [Physics Tips & Tricks](/gameplay/physics-tips/) guide.
-
----
-
-## 🔗 Continue Your Run
-
-*   ⬅️ **Previous:** [Test Chamber Walkthrough](/guides/test-chamber/)
-*   ➡️ **Next:** [Tower Walkthrough](/guides/tower/)
-*   🧠 **Stuck on the physics?** [Physics Tips & Movement Tricks](/gameplay/physics-tips/)
-*   👥 **Playing with friends?** [Multiplayer Co-op Guide](/multiplayer/)
+- **Previous Level:** [Ice Walkthrough](/guides/ice/)
+- **Next Level:** [Factory Walkthrough](/guides/factory/)
+- **Master aerial control:** [Physics Tips & Movement Guide](/gameplay/physics-tips/)

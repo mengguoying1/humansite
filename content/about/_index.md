@@ -4,9 +4,6 @@ description: "Who runs this Human: Fall Flat guide site, how walkthroughs are wr
 date: 2026-09-28T00:00:00Z
 lastmod: 2026-09-28T00:00:00Z
 ---
-
-# About the Hub
-
 This site is an independent, fan-run knowledge base for **Human: Fall Flat**. It exists because the game's physics sandbox rewards experimentation: the same puzzle can be solved with a slow, careful walk or a single well-timed launch. Our goal is to document both the reliable path and the creative shortcuts, with sources and version notes so players can choose their own style.
 
 ## What we publish

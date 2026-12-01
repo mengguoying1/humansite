@@ -4,9 +4,6 @@ description: "Get in touch with the Human: Fall Flat Walkthrough Portal team - f
 date: 2026-09-17T00:00:00Z
 layout: "single"
 ---
-
-# Contact Us
-
 Questions, feedback, or found a mistake in one of our guides? We read every message and usually reply within 48 hours.
 
 ## 📧 Email

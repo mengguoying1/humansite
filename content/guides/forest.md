@@ -1,79 +1,54 @@
 ---
-title: "Human: Fall Flat Forest Walkthrough - Tips & Secrets"
-description: "Full guide for Human: Fall Flat Forest level, featuring excavator driving, log flume rides, campfires, and achievements."
-date: 2026-08-25T00:00:00Z
-weight: 17
+title: "Human: Fall Flat Forest Walkthrough - Full Level Guide"
+description: "Complete Human: Fall Flat Forest walkthrough: camping grounds, broken wooden bridges, off-road vehicle driving, and treehouse puzzles."
+date: 2026-08-13T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
+weight: 18
 difficulty: "★★★☆☆"
-duration: "40 Mins"
+duration: "30 - 40 Mins"
 complexity: "Medium"
-tags:
-  - Forest
-  - Excavator
-  - Logs
-  - Walkthrough
+tags: [Walkthrough, Forest, Extra-Dreams, DLC]
 ---
 
-# Forest Level Walkthrough & Heavy Machinery Guide
+Forest drops you into a peaceful woodland park filled with campsites, rustic timber cabins, off-road utility vehicles, and elevated treetop walkways. It is a classic open-ended *Human: Fall Flat* map where you can either solve the intended bridge and crane puzzles or drive a vehicle right up to a ledge and climb over.
 
-> 💡 **Level Snapshot** | Difficulty: ★★★☆☆ | Est. Duration: 40 Mins | Complexity: Medium
+![Human: Fall Flat Forest woodland walkthrough](/img/forest.jpg)
 
-Full guide for Human: Fall Flat Forest level, featuring excavator driving, log flume rides, campfires, and achievements.
+## Quick Level Overview
 
----
+- **Theme:** Woodland campsite, dirt roads, suspension footbridges, and elevated treehouses.
+- **Main Challenge:** Driving across uneven forest terrain and rigging wooden planks across river ravines.
+- **Estimated Time:** 30–40 minutes solo.
 
-## 1. Forest Level Overview
+## Step-by-Step Walkthrough
 
-Forest is set in a dense pine woodland featuring heavy construction machinery like excavators and logging trucks, alongside river rafts and rope bridges.
+### 1. The Woodland Camp & First Ravine
+Follow the dirt trail past the tents and picnic tables toward the first river ravine:
+1. Locate the wooden planks or fallen log near the riverbank.
+2. Drag a plank straight across the narrowest point of the chasm, making sure both ends rest firmly on flat ground before stepping onto it.
+3. Cross over to reach the ranger station and vehicle lot.
 
----
+### 2. Driving the Forest Vehicle
+Forest features a rugged utility vehicle / truck that makes hauling heavy objects much easier:
+- Climb into the cab and grip the steering wheel with both hands.
+- Keep your speed moderate on bumpy dirt slopes — full throttle over roots or rocks easily flips the truck onto its roof.
+- Use the truck to push through flimsy wooden barricades, tow heavy logs out of the way, or park beside high cliff ledges so you can jump off the cab roof.
 
-## 2. Walkthrough Steps
+### 3. Treehouse Walkways & Rope Swings
+In the upper forest canopy, the path moves onto wooden platforms built around giant pine trees:
+- Take rope swings slowly: pull the hanging rope back toward the starting deck first, jump onto it with both hands, and let go at the peak of the forward swing.
+- Look for pulley winches on the platforms that raise wooden baskets or lower drawbridges for teammates below.
 
-### Section 1: Excavator Clearing
-Jump into the excavator cab. Operate the bucket boom lever to smash through the wooden barricade blocking the dirt road.
+### 4. The Ranger Tower & Exit
+Follow the final treetop bridge to the lookout tower overlooking the valley. Push through the glowing exit doorway and drop into the sky to finish Forest.
 
-### Section 2: Log Flume Ride
-Roll three giant pine logs into the fast-flowing river. Jump onto the logs and steer them down the rapids to pass the rocky canyon.
+## Common Stuck Points & Fixes
 
-### Section 3: The Mountain Campfire
-Light the campfire torch to burn the wooden bridge supports, dropping the bridge into place over the ravine to reach the exit portal.
+- **Vehicle stuck on a tree stump?** Hop out, grab the front or rear bumper with both hands, and wiggle sideways while walking backward — or use the vehicle as a makeshift ramp and continue on foot.
+- **Plank keeps tipping into the river?** Lay two planks side-by-side or anchor the near end with a heavy rock/crate from the campsite before walking across.
 
----
+## Continue Your Run
 
-## 3. Speedrun Skips
-
-**Tree Sling Skip:** Bend a flexible young pine tree backward, hold onto the top branches, and release to catapult over the entire canyon section!
-
----
-
-## 4. Achievements Guide
-
-- **Lumberjack:** Chop down or knock over 5 dead trees using the excavator bucket.
-- **Campfire Stories:** Light all 3 torches around the woodland campsite.
-
----
-## 5. Core Physics Mechanics & Pro Techniques
-
-**Bulldozer Throttle & Blade Control**: The bulldozer tracks steer via differential levers. Push both levers forward for straight drive, or pull one back to spin in place. Lower the blade low to the ground to catch tree trunks and statues squarely.
-
-**Log Rafting Dynamics**: Logs roll underneath your feet in water. To stay balanced, face perpendicular to the log's length and tap opposite movement keys as it rolls to keep your center of mass centered.
-
-**Sapling Catapulting**: Young bendable pine trees have elastic spring physics. Grab the crown, back up to bend the trunk down, and release while jumping to launch across ravines.
-
----
-
-## 6. Rookie Mistakes & How to Avoid Them
-
-* Bulldozer getting high-centered on rocks: Avoid driving directly over tall boulders; skirt around them or use the blade to push them aside.
-* Letting the ice block melt in the sun: Move the ice block through shaded paths under trees whenever possible.
-
-> 💡 Looking for general climbing, swinging, and momentum skills? Check out our [Physics Tips & Tricks](/gameplay/physics-tips/) guide.
-
----
-
-## 🔗 Continue Your Run
-
-*   ⬅️ **Previous:** [Copper World Walkthrough](/guides/copper-world/)
-*   ➡️ **Next:** [Golf Walkthrough](/guides/golf/)
-*   🧠 **Stuck on the physics?** [Physics Tips & Movement Tricks](/gameplay/physics-tips/)
-*   👥 **Playing with friends?** [Multiplayer Co-op Guide](/multiplayer/)
+- **Previous Level:** [City Walkthrough](/guides/city/)
+- **Next Level:** [Laboratory Walkthrough](/guides/laboratory/)
+- **All Levels in Order:** [Complete Level List](/guides/all-levels-in-order/)

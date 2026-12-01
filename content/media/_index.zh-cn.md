@@ -1,181 +1,45 @@
 ---
-title: "🎬 媒体中心"
-description: "人类一败涂地精彩截图与高光视频展示"
+title: "人类一败涂地速通路线与物理机制解析"
+description: "拆解人类一败涂地常见速通技巧：单双臂爬墙、甩手大跳、压视角翻墙，以及主线关卡常规路线与速通跳法对比。"
+date: 2026-09-15T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
 ---
 
-# 🎬 媒体中心
+《人类一败涂地》（Human: Fall Flat）最迷人的地方在于，它没有固定死板的跳跃距离——每一次抓取、摆荡和拉起都由实时物理引擎计算。也正因如此，很多新手觉得要解二十分钟的机关，老玩家三十秒就能翻墙过去。
 
-欢迎来到媒体中心！在这里，你可以直接在网页中播放精选的社区高光视频与官方关卡预告片，也可以通过跳转按钮前往哔哩哔哩观看。
+这一页专门拆解社区速通中最常用的三个核心物理动作，以及几个经典主线关卡的「常规解谜路线 vs 速通跳过路线」对比，方便你在单人挑战或联机开黑时参考。
 
----
+## 一、 速通最常用的三个核心技巧
 
-## 🎥 社区精选搞笑视频
+### 1. 交替爬墙（垂直墙面徒手攀爬）
+普通抓边缘只能翻越半人高的矮墙，而熟练掌握交替爬墙后，绝大多数垂直墙面都可以直接徒手上去：
+- 侧身贴墙，用一侧手臂（比如右手）高举抓住墙面；
+- 甩动视角向空闲手臂一侧摆荡，借惯性把身体荡向高处；
+- 在摆荡最高点松开原手、同时用另一只手往更高处吸附。
 
-> [!TIP]
-> 每一个视频都支持在网页里直接播放。双击画面可以全屏，体验更佳！如果遇到卡顿，可点击卡片右下角的跳转按钮到 B 站原版网页观看。
+只要能连续完成两三次交替抓墙，你就能在**豪宅**直接翻上屋顶、在**城堡**绕过投石车，甚至在**发电厂**跳过运煤流程。详细的键鼠和手柄按键分解请看：[爬墙教学：如何徒手攀爬垂直墙面](/zh-cn/gameplay/how-to-climb-walls/)。
 
-<div class="video-card">
-  <div class="video-title">🔥 1. 当5位「无骨患者」尝试攀登最高的山峰！</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1f3411t7Ta&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">UP主：萝卜吃米洛 | 播放量：228万+</span>
-    <a href="https://www.bilibili.com/video/BV1f3411t7Ta" target="_blank" class="video-platform-link">
-      <span>前往 Bilibili 观看</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+### 2. 甩手大跳（前冲动量跳）
+平时助跑跳跃的距离很有限，但在起跳瞬间把视角从低处猛抬到高处，Bob 的上半身和双臂会产生向前的甩动惯性，把跳跃距离拉长近一倍。这个技巧在**火车**、**山峰**和**阿兹特克**的断崖处极其好用。
 
-<div class="video-card">
-  <div class="video-title">🔥 2. 【小潮】笑死我了，我不行了，哈哈哈哈哈哈哈</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1Gb411b7qJ&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">UP主：小潮院长 | 播放量：134万+</span>
-    <a href="https://www.bilibili.com/video/BV1Gb411b7qJ" target="_blank" class="video-platform-link">
-      <span>前往 Bilibili 观看</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+### 3. 压视角快速翻越
+双手扒住高台边缘后，千万别傻等角色慢慢蹭上去，也不要乱按空格。按住左右键抓牢不放，**直接把鼠标视角往脚底下压到底**，再按住 `W` 往前推，Bob 会立刻收腹提肘，一秒内利落翻上平台。
 
-<div class="video-card">
-  <div class="video-title">🔥 3. 【小潮】慎点！笑死你我不管 | 人类一败涂地</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1qW411e7WP&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">UP主：小潮院长 | 播放量：77万+</span>
-    <a href="https://www.bilibili.com/video/BV1qW411e7WP" target="_blank" class="video-platform-link">
-      <span>前往 Bilibili 观看</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+## 二、 经典主线关卡：常规路线 vs 速通跳法对照
 
-<div class="video-card">
-  <div class="video-title">🔥 4. 【风笑试玩】用双手撑起自己的肉体！</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1gs411X77q&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">UP主：逆风笑 | 播放量：56万+</span>
-    <a href="https://www.bilibili.com/video/BV1gs411X77q" target="_blank" class="video-platform-link">
-      <span>前往 Bilibili 观看</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+| 关卡 | 常规解谜路线 | 速通核心跳法 | 上手难度 |
+| :--- | :--- | :--- | :--- |
+| **豪宅（Mansion）** | 按双红按钮开大厅门 | 顺着庭院边柱爬上二楼屋顶直接跳向出口 | 简单 |
+| **火车（Train）** | 推垃圾箱、挪开挡路火车厢 | 借助垃圾箱甩手大跳直接上高台 | 中等 |
+| **城堡（Castle）** | 装填并操作投石车飞越城墙 | 贴着城墙左侧石塔死角直接爬墙进内城 | 中等 |
+| **水（Water）** | 开快艇与货轮搬运集装箱 | 从灯塔后方岩壁翻越，跳过部分吊机步骤 | 较难 |
+| **发电厂（Power Plant）** | 铲煤点火、接通电路闸门 | 沿冷却塔外侧砖墙交替攀爬直达高层 | 较难 |
+| **阿兹特克（Aztec）** | 荡木桩、拉石门机关过悬崖 | 利用神庙石柱连续两次甩手大跳直切终点 | 较难 |
 
-<div class="video-card">
-  <div class="video-title">🔥 5. 当三个有趣灵魂的人聚在一起...简直笑到窒息！</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV18J411c7Hq&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">UP主：KF凯蜂 | 播放量：36万+</span>
-    <a href="https://www.bilibili.com/video/BV18J411c7Hq" target="_blank" class="video-platform-link">
-      <span>前往 Bilibili 观看</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+## 三、 新手练手建议
 
-<div class="video-card">
-  <div class="video-title">🔥 6. 玩了3000小时的玩家进入萌新房间会发生什么？</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1TM4y1G7oz&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">UP主：里逸zZ | 播放量：22万+</span>
-    <a href="https://www.bilibili.com/video/BV1TM4y1G7oz" target="_blank" class="video-platform-link">
-      <span>前往 Bilibili 观看</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+如果你想练习物理进阶动作，推荐先开**第一关豪宅**或**第三关搬运**。这两张图墙面平整、箱子多、容错高，掉下去就在旁边复活，练 10 分钟就能明显感觉到手感提升。
 
----
-
-## 🎮 官方更新预告片
-
-<div class="video-card">
-  <div class="video-title">🎬 1. 维京关卡预告片 (Viking Adventure)</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1QZ4y1u79V&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">官方免费关卡更新 - 探索北欧维京长船与攻城大战</span>
-    <a href="https://www.bilibili.com/video/BV1QZ4y1u79V" target="_blank" class="video-platform-link">
-      <span>前往 Bilibili 观看</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
-
-<div class="video-card">
-  <div class="video-title">🎬 2. 蒸汽朋克派对预告片 (Steampunk Party)</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV15k4y1q7zW&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">关卡设计大赛冠军作品 - 蒸汽驱动的巨型机械与奇妙齿轮</span>
-    <a href="https://www.bilibili.com/video/BV15k4y1q7zW" target="_blank" class="video-platform-link">
-      <span>前往 Bilibili 观看</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
-
-<div class="video-card">
-  <div class="video-title">🎬 3. 测试实验室预告片 (Laboratory)</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1zZ4y1u7wY&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">官方趣味测试关卡 - 充满电流、磁力与重力反转的实验基地</span>
-    <a href="https://www.bilibili.com/video/BV1zZ4y1u7wY" target="_blank" class="video-platform-link">
-      <span>前往 Bilibili 观看</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
-
----
-
-## 📸 官方高清截图展廊
-
-> [!NOTE]
-> 以下截图展示了游戏内的物理引擎细节和多样关卡，在主流显示器尺寸下已做自适应缩放处理。
-
-<div class="game-image-container">
-  <img src="/img/mansion.jpg" alt="游戏截图 - 豪宅入门">
-  <div class="img-caption">📸 梦境的起点：豪宅庭院 (Mansion)</div>
-</div>
-
-<div class="game-image-container">
-  <img src="/img/climbing.jpg" alt="游戏截图 - 高空走钢丝攀爬">
-  <div class="img-caption">📸 极限攀爬：城堡关卡中的中世纪悬崖高墙 (Castle)</div>
-</div>
-
-<div class="game-image-container">
-  <img src="/img/factory.jpg" alt="游戏截图 - 动力蒸汽设备">
-  <div class="img-caption">📸 蒸汽工业：利用蒸汽阀门与活塞解谜 (Steam)</div>
-</div>
-
-<div class="game-image-container">
-  <img src="/img/swinging.jpg" alt="游戏截图 - 荡秋千滑索">
-  <div class="img-caption">📸 凌空摆荡：高空挂钩与荡秋千飞跃 (Glide)</div>
-</div>
-
-<div class="game-image-container">
-  <img src="/img/multiplayer.jpg" alt="游戏截图 - 8人同屏互坑">
-  <div class="img-caption">📸 多人沙雕开黑：8位 Bob 一同协力解谜（或者制造混乱）</div>
-</div>
-
----
-
-*内容持续搜集更新中... 欢迎各位 UP 主在 Bilibili 投稿时带上 #人类一败涂地# #HumanFallFlat# 标签！*
+- 从基础键位开始：[基础操作与抓取指南](/zh-cn/gameplay/basic-controls/)
+- 专项练习爬墙：[垂直爬墙图文教学](/zh-cn/gameplay/how-to-climb-walls/)
+- 查看全部地图：[全部官方关卡攻略目录](/zh-cn/guides/)

@@ -5,9 +5,6 @@ date: 2026-09-20
 tags: [multiplayer, steam, remote-play, crossplay]
 weight: 1
 ---
-
-# How to Play Human: Fall Flat with Friends — Full Multiplayer Guide
-
 Human: Fall Flat supports up to **8 players online**, and co-op turns the physics engine into pure chaos — coordinated carrying, mutual throwing, human ladders up walls. But getting friends in involves three separate systems: Steam invites, Remote Play Together, and crossplay limits. This guide covers the 2026 state of each.
 
 ## 1. Steam Online Co-op (up to 8 players)

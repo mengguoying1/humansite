@@ -4,9 +4,6 @@ description: "Public record of corrections made to Human: Fall Flat Guide Hub co
 date: 2026-09-28T00:00:00Z
 lastmod: 2026-09-28T00:00:00Z
 ---
-
-# Corrections
-
 This page lists factual changes made to the site after publication. The date shown is when the correction was applied.
 
 ## 2026

@@ -1,79 +1,56 @@
 ---
-title: "Human: Fall Flat Miniature Walkthrough - Tips & Secrets"
-description: "Complete guide for Human: Fall Flat Miniature level, featuring giant household objects, oversized vacuum cleaners, chessboards, and achievements."
-date: 2026-08-25T00:00:00Z
-weight: 22
-difficulty: "★★★★☆"
-duration: "40 Mins"
-complexity: "High"
-tags:
-  - Miniature
-  - Tiny
-  - Giant House
-  - Walkthrough
+title: "Human: Fall Flat Miniature Walkthrough - Full Level Guide"
+description: "Complete Human: Fall Flat Miniature walkthrough: giant backyard puzzles, toy car driving, vacuum cleaner suction, and oversized workbench tips."
+date: 2026-08-18T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
+weight: 23
+difficulty: "★★★☆☆"
+duration: "30 - 40 Mins"
+complexity: "Medium"
+tags: [Walkthrough, Miniature, Extra-Dreams, DLC]
 ---
 
-# Miniature Level Walkthrough & Giant House Guide
+Miniature shrinks Bob down to the size of an action figure inside a sunlit suburban backyard and garden shed. Everyday objects — flowerpots, garden hoses, toy cars, a giant vacuum cleaner, and workbench tools — suddenly become massive platforming puzzles.
 
-> 💡 **Level Snapshot** | Difficulty: ★★★★☆ | Est. Duration: 40 Mins | Complexity: High
+![Human: Fall Flat Miniature level walkthrough](/img/miniature.jpg)
 
-Complete guide for Human: Fall Flat Miniature level, featuring giant household objects, oversized vacuum cleaners, chessboards, and achievements.
+## Quick Level Overview
 
----
+- **Theme:** Oversized backyard, toy vehicles, garden shed, and giant household tools.
+- **Key Mechanics:** Driving a remote-controlled toy car, riding air currents from a giant vacuum/blower, and using oversized everyday props as ramps.
+- **Estimated Time:** 30–40 minutes solo.
 
-## 1. Level Overview
+## Step-by-Step Walkthrough
 
-Miniature shrinks your ragdoll character to the size of a ant in a giant human house! Climb oversized books, ride giant vacuum hoses, and jump across giant kitchen countertops.
+### 1. The Backyard Lawn & Toy Car Section
+You start on the grass surrounded by towering wooden fences and oversized garden gear.
+1. Locate the bright toy car parked near the patio. Climb into the seat and grip the steering wheel with both hands.
+2. Drive the car toward the wooden ramp or blocked garden path — the car has enough weight and torque to push smaller obstacles aside and bridge low gaps.
+3. Park the car right next to the patio steps or raised ledge if you need an extra boost to climb onto the deck.
 
----
+### 2. The Giant Vacuum & Air Currents
+Moving deeper into the yard, you will reach an oversized household vacuum cleaner / leaf blower unit:
+- Find the power switch (usually a massive oversized button or toggle you have to jump onto with your full body weight).
+- Once powered on, use the airflow stream to boost across wide gaps or lift yourself onto the upper wooden shelving.
+- Steer gently with `W/A/S/D` while floating so you don't drift sideways out of the air column.
 
-## 2. Walkthrough Steps
+### 3. Climbing the Garden Shed & Workbench
+Inside or beside the garden shed, everything is scaled up to towering proportions:
+- Use stacked paint cans, wooden rulers, and toolboxes as makeshift stairs to climb up onto the main workbench.
+- When crossing narrow rulers or pencils balanced across gaps, keep your camera angled slightly downward so you can see Bob's exact foot placement.
+- Watch out for rolling objects like marbles, batteries, or cans — grab a nearby stable box if you start sliding.
 
-### Section 1: The Living Room Bookcase
-Stack oversized matchboxes to climb onto the sofa, then balance across the giant curtain rod to reach the table.
+### 4. The Upper Shelf & Exit Door
+Once you reach the top of the workbench and upper shelving, follow the final plank or cord bridge across to the glowing exit doorway and drop through to finish Miniature.
 
-### Section 2: Giant Vacuum Cleaner Ride
-Turn on the giant vacuum cleaner switch. Jump into the intake hose to get sucked up and launched onto the high bookshelf.
+## Common Mistakes & Helpful Shortcuts
 
-### Section 3: The Chessboard & Kitchen Sink
-Move the giant Queen chess piece onto the black square to open the cabinet door, then ride the floating sponge across the filled kitchen sink to the exit drain.
+- **Button won't press down?** Giant household switches in Miniature require more weight than normal floor buttons. Jump squarely onto the center of the switch or drag a nearby battery/block onto it.
+- **Toy car flipped over?** Don't waste five minutes trying to flip it back by hand — either climb onto the overturned chassis as a stepping stone or push it from the side with both hands while walking steadily forward.
+- **Quick ledge climb:** If a flowerpot or toolbox rim is just above head height, jump with both hands raised high, grab the rim, then **look straight down** while holding `W` to pull right over.
 
----
+## Continue Your Run
 
-## 3. Speedrun Skips
-
-**Vacuum Cannon Launch:** Hold onto a matchstick inside the vacuum exhaust nozzle when turning on the motor to rocket straight onto the kitchen counter!
-
----
-
-## 4. Achievements Guide
-
-- **Checkmate:** Complete the chessboard puzzle in fewer than 3 moves.
-- **Tiny Adventurer:** Clear the Miniature level without falling into the kitchen sink water.
-
----
-## 5. Core Physics Mechanics & Pro Techniques
-
-**Everyday Object Scaling**: Small items like pencils and rulers make surprisingly sturdy bridging planks. Test their balance on both ends before committing your full weight.
-
-**Power Drill & Tool Interactions**: Heavy tools like drills have high torque. Expect strong rotational kickback when flipping tool power switches.
-
-**Sink & Countertop Traversal**: Floating sponges make reliable boats. Paddle with a stray spoon or small stick to steer toward the drain basin.
-
----
-
-## 6. Rookie Mistakes & How to Avoid Them
-
-* Touching the red floor carpet: In the living room section, treat red floor tiles as dangerous obstacles if you're going for clean runs.
-* Getting sucked into vacuum vents: Stay clear of intake nozzles while motors are running.
-
-> 💡 Looking for general climbing, swinging, and momentum skills? Check out our [Physics Tips & Tricks](/gameplay/physics-tips/) guide.
-
----
-
-## 🔗 Continue Your Run
-
-*   ⬅️ **Previous:** [Lumber Walkthrough](/guides/lumber/)
-*   ➡️ **Next:** [Port Walkthrough](/guides/port/)
-*   🧠 **Stuck on the physics?** [Physics Tips & Movement Tricks](/gameplay/physics-tips/)
-*   👥 **Playing with friends?** [Multiplayer Co-op Guide](/multiplayer/)
+- **Previous Level:** [Tower Walkthrough](/guides/tower/)
+- **Next Level:** [Copper World Walkthrough](/guides/copper-world/)
+- **Need movement help?** [How to Climb Walls Guide](/gameplay/how-to-climb-walls/)

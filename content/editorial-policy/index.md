@@ -4,9 +4,6 @@ description: "How Human: Fall Flat Guide Hub creates, verifies, and corrects con
 date: 2026-09-28T00:00:00Z
 lastmod: 2026-09-28T00:00:00Z
 ---
-
-# Editorial Policy
-
 This page explains how content on this site is produced, checked, and corrected. It exists so readers can judge the reliability of a guide before relying on it.
 
 ## What we cover

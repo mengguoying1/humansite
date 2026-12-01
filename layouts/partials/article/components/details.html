@@ -14,6 +14,7 @@
     </header>
     {{ end }}
 
+    {{ if $IsList }}
     <div class="article-title-wrapper">
         <h2 class="article-title">
             <a href="{{ $Page.RelPermalink }}">
@@ -27,6 +28,7 @@
         </h3>
         {{ end }}
     </div>
+    {{ end }}
 
     {{ $showReadingTime := $Page.Params.readingTime | default ($Page.Site.Params.article.readingTime) }}
     {{ $showDate := not $Page.Date.IsZero }}

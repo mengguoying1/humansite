@@ -12,9 +12,6 @@ tags:
   - 磁铁
   - 关卡攻略
 ---
-
-# 红岩 (Red Rock) 磁铁峡谷与荒野机关攻略
-
 > 💡 **关卡速览** | 难度: ★★★★☆ | 预计耗时: 45 Mins | 复杂度: High
 
 《人类一败涂地》红岩关卡图文攻略，详解荒野沙漠红岩峡谷、电磁铁装置、砂岩投石机与成就通关。
@@ -77,6 +74,5 @@ tags:
 ## 🔗 继续下一关
 
 *   ⬅️ **上一关：** [第二十三关：港口 (Port)](/zh-cn/guides/port/)
-*   ➡️ **下一关：** [第二十五关：蒸汽朋克派对 (Steampunk Party)](/zh-cn/guides/steampunk-party/)
 *   🧠 **操作卡关？** [物理技巧与身法大全](/zh-cn/gameplay/physics-tips/)
 *   👥 **和朋友开黑？** [联机组队指南](/zh-cn/multiplayer/)

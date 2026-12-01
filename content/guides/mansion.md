@@ -1,102 +1,71 @@
 ---
 title: "Human: Fall Flat Mansion Walkthrough - Level 1 Guide"
-description: "Human: Fall Flat Mansion full level guide - detailed solutions, speedrun tricks, and soccer easter egg."
-date: 2026-07-04
-tags: [Walkthrough, Level-1, Mansion, Tutorial]
+description: "Complete Level 1 Mansion walkthrough for Human: Fall Flat: red button puzzles, double-button gate, roof climb shortcut, and achievements."
+date: 2026-07-04T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
 weight: 1
 difficulty: "★☆☆☆☆"
-duration: "8 Mins"
+duration: "5 - 10 Mins"
 complexity: "Low"
+tags: [Walkthrough, Level-1, Mansion, Tutorial]
 ---
 
-# 🏰 Level 1: Mansion
+Mansion is the very first dream you drop into in *Human: Fall Flat*. It is intentionally short and forgiving — there are no death traps or moving machinery — because its entire job is to let you get comfortable with Bob's wobbly arms, camera-controlled reach, and basic button puzzles before the game throws real obstacles at you in [Train](/guides/train/).
 
-> **Objective**: Leave the starting courtyard, pass through the four safety gates of the mansion, and swing across the crane hook to reach the exit helicopter.
-> **Level Matrix**: Difficulty ⭐☆☆☆☆ | Est. Duration 8 Mins
-> **Mechanics**: Stretching arms, grabbing/pulling gates, climbing ledges, and coordinating jump momentum.
+![Human: Fall Flat Level 1 Mansion starting courtyard](/img/mansion.jpg)
 
----
+## Quick Level Overview
 
-<div class="game-image-container">
-  <img src="/img/mansion.jpg" alt="Mansion Starting Courtyard">
-  <div class="img-caption">📸 Starting Yard: You wake up in this yard. Stretch your arms and test wobbly controls.</div>
-</div>
+- **Main Objective:** Open three courtyard doors using floor buttons, walk up the patio stairs, and step through the white exit door into the clouds.
+- **Core Mechanics Taught:** Raising/lowering arms with the camera, grabbing with left/right hands, pressing buttons, and basic ledge climbing.
+- **Estimated Time:** 5 minutes for a straightforward clear; under 30 seconds if you climb over the courtyard wall.
 
----
+## Step-by-Step Walkthrough
 
-## 🗺️ Step-by-Step Level walkthrough
+### 1. The Starting Courtyard & First Red Button
+When you land on the grass, take ten seconds to look up and down while holding both mouse buttons (or `LT` + `RT` on a controller). Notice how Bob's arms follow your **camera pitch**, not a separate height key: look up to reach high, look down to grab objects on the ground.
 
-### Stage 1: The Training Room
-*   **Goal**: Get familiar with camera tracking and wobbly hand bindings.
-*   **Walkthrough**: After falling from the sky, walk around using <span class="kbd-key">W</span><span class="kbd-key">A</span><span class="kbd-key">S</span><span class="kbd-key">D</span>. Practice grabbing the black debris on the ground by holding the <span class="kbd-key mouse-key">Left/Right Mouse Button</span>.
+Walk straight toward the white courtyard wall. On the right side of the closed double doors sits a **large red floor button**. You do not need to press it with your hands — simply walk onto it or lean against it until it clicks down. The double doors will swing open and stay open.
 
-### Stage 2: Climbing the First Brick Wall
-*   **Solution A (Regular)**: Walk up to the brick wall, look straight up at the sky, raise both hands, jump and grab the ledge. Keep holding the mouse clicks, look straight down at the ground, and hold <span class="kbd-key">W</span> to pull Bob over.
-*   **Solution B (Physics Ramp)**: Grab the wooden board nearby, place it against the low wall to create a ramp, and walk right up.
+### 2. The Second Courtyard & Tutorial Remotes
+Through the first gate, you will see several small TV remotes scattered on the ground. Picking one up triggers a short hologram narration explaining movement and grabbing. You can skip them if you already know the controls, or grab one just to hear the voiceover.
 
-### Stage 3: Scaffold & Balance Beam
-*   **Walkthrough**: Head to the back of the courtyard to find a yellow steel scaffold. Climb it, keep your balance on the narrow beam (hold <span class="kbd-key">Shift</span> to bend over slightly to prevent falling), and jump through the opening onto the mansion balcony.
+Head toward the next locked doorway on the opposite side of the yard. This gate is controlled by **two red buttons** placed on the left and right sides of the door.
 
-### Stage 4: Crane Hook Swing ⭐ Key Puzzle
-This is the core puzzle of the Mansion map, which often stumps new players.
+### 3. Opening the Double-Button Gate (Solo & Co-op)
+This is the first spot where solo players occasionally pause, because both buttons need to be pressed at the same time:
 
-<div class="game-image-container">
-  <img src="/img/swinging.jpg" alt="Crane Hook Swing Puzzle">
-  <div class="img-caption">📸 Crane Hook: Swing across the high gap to the container on the opposite side.</div>
-</div>
+- **Solo method (easiest):** Stand directly between the two buttons facing the wall. Look forward, hold both **Left Mouse + Right Mouse** (or `LT` + `RT`) to stretch both arms out wide, and walk forward so your left hand presses the left button while your right hand presses the right button.
+- **If Bob's arms miss the buttons:** Step slightly closer to the wall first, look straight ahead at chest height, and wiggle left/right slightly while holding both grab buttons until both buttons click in.
+- **Co-op method:** One player stands on the left button, the other on the right.
 
-*   **Standard Walkthrough**:
-    1.  Go to the base of the yellow crane. Jump and **grab the hook**, then pull it back toward the high balcony.
-    2.  Climb the boxes nearby to reach the highest balcony ledge.
-    3.  Run and jump to grab the hook. Swing across the gap, and **release at the peak of the forward arc** to land on the green container.
+Once both buttons depress together, the doors open permanently.
 
----
+### 4. The Mansion Patio & Exit Door
+Walk through the opened doorway, climb the short stone steps onto the patio, and head straight for the glowing white exit door at the end of the balcony. Push it open and drop into the sky to finish Level 1 and fall straight into **Level 2: Train**.
 
-## 💡 Pro Tips & Glitch Hacks
+## Speedrun & Roof Shortcut
 
-<div class="unlock-tip-box">
-  <strong>【Pendulum Swing Secret】</strong><br>
-  Never let go of the hook at the lowest point of your swing. Instead, release your clicks at the **highest point of the forward arc (when horizontal speed stops for a millisecond)**, and press <span class="kbd-key">Space</span>. Your momentum will carry you safely across.
-</div>
+You do not actually need to open the double-button gate at all. In the second courtyard, look at the low stone ledge and wooden bench near the side wall:
+1. Climb onto the bench, then grab the top edge of the courtyard wall.
+2. While holding both grab buttons, **look straight down at your feet** and hold `W` to pull Bob smoothly onto the wall.
+3. Walk along the top of the wall, drop down onto the exit patio, and walk straight out the door.
 
----
+If you want to learn how to climb completely flat walls without needing a bench, check our [How to Climb Walls Guide](/gameplay/how-to-climb-walls/).
 
-## 🏆 Hidden Easter Eggs
-1.  **⚽ World Cup Striker**: Near the starting door, a soccer ball is hidden. Kick or push it using Bob's hands all the way through the gates to the net behind the door to unlock a secret achievement.
-2.  **Double Ziplining**: In multiplayer, one Bob grabs the crane hook, while the second Bob grabs the first Bob's legs. Swing together to cross the gap in a wobbly link!
+## Achievements in Mansion
 
----
+- **Intro:** Complete Level 1 (Mansion) and fall through the exit door.
+- **Wake Up Call:** Look for the small radio/speaker or listen to the tutorial remotes if you are hunting early completion milestones (exact platform achievement lists vary slightly between PC and console).
+- **The Great Outdoors:** Simply explore the edge of the island and fall off the cliff once — you will respawn right back in the courtyard with zero penalty.
 
-## 📊 Level Telemetry
+## Common Beginner Mistakes
 
-| Parameter Checklist | Data Value | Recommended Action |
-| :--- | :--- | :--- |
-| **Est. Duration** | 5 - 12 Mins | Take your time to build muscle memory with lead grabs |
-| **Speedrun Record** | 22.8 Seconds | Wall-climb directly over the final gate |
-| **Mechanics Used** | 100% Gravity Pendulum | Point your camera down when climbing over edges |
+- **Trying to press buttons with Jump:** Jumping onto buttons often bounces Bob off. Walking steadily or leaning in with outstretched hands is much more reliable.
+- **Getting stuck hanging on a ledge:** Never mash Jump while hanging. Keep both hands gripping the ledge, point your camera **straight down**, and hold forward (`W`) until Bob's feet land on top.
 
----
+## Continue Your Run
 
-*Guides version: v1.2 | Signal synced... Next Level: [Level 2: Factory](/guides/factory/)*
-
-<!--
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
-########################################################################################################################
--->
-
----
-
-## 🔗 Continue Your Run
-
-*   ⬅️ **Previous:** [Viking Walkthrough](/guides/viking/)
-*   ➡️ **Next:** [Factory Walkthrough](/guides/factory/)
-*   🧠 **Stuck on the physics?** [Physics Tips & Movement Tricks](/gameplay/physics-tips/)
-*   👥 **Playing with friends?** [Multiplayer Co-op Guide](/multiplayer/)
+- **Next Level:** [Level 2: Train Walkthrough](/guides/train/)
+- **All Levels in Order:** [Complete Human: Fall Flat Level List](/guides/all-levels-in-order/)
+- **Master the Controls:** [Basic Controls & Grabbing Guide](/gameplay/basic-controls/)

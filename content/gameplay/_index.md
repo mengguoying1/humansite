@@ -2,9 +2,6 @@
 title: "🎯 Gameplay Guide"
 description: "Human: Fall Flat basic controls, physics mechanics, and movement manuals"
 ---
-
-# 🎯 Gameplay Guide
-
 Welcome to the control center! In Human: Fall Flat, Bob's wobbly limbs obey independent physical forces. To unlock advanced glitch movements or speedrun strategies, you must first master the basic control schemas below.
 
 <div class="game-image-container">

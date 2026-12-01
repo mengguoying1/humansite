@@ -5,9 +5,6 @@ date: 2026-09-20
 tags: [achievements, speedrun, completionist, steam]
 weight: 3
 ---
-
-# Human: Fall Flat Achievements Guide (All 151 in 2026)
-
 Steam lists **151 achievements** for Human: Fall Flat: 51 in the base game plus 100 across 25 DLC levels. A base-game 100% run takes 15–20 hours; full DLC completion runs about 46 hours. This page breaks down each category and gives unlock routes, including the three 0.1% rarity hidden achievements.
 
 ## 1. Stat-grind Achievements (Auto-accumulate)
@@ -74,7 +71,6 @@ These are the rarest, hardest achievements in the game:
 - **Practice makes perfect** — hit all dummies with a sword in Viking. Requires completing every dummy hit in sequence without missing.
 - **Let off some steam** — find and turn all hidden valves in Steampunk Party.
 
-Full solutions for these three live on the [Viking walkthrough](/guides/viking/) and [Steampunk walkthrough](/guides/steampunk/) pages.
 
 ## 5. Speedrun Achievement
 

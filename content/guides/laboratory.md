@@ -1,79 +1,57 @@
 ---
-title: "Human: Fall Flat Laboratory Walkthrough - Tips & Secrets"
-description: "Complete guide for Human: Fall Flat Laboratory level, featuring gravity inversion levers, magnet coils, laser beams, and achievements."
-date: 2026-08-25T00:00:00Z
-weight: 20
-difficulty: "★★★★★"
-duration: "55 Mins"
+title: "Human: Fall Flat Laboratory Walkthrough - Full Level Guide"
+description: "Complete Human: Fall Flat Laboratory walkthrough: magnetism rooms, electric circuits, laser security doors, and secret lab puzzles."
+date: 2026-08-16T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
+weight: 19
+difficulty: "★★★★☆"
+duration: "35 - 45 Mins"
 complexity: "High"
-tags:
-  - Laboratory
-  - Gravity
-  - Lasers
-  - Walkthrough
+tags: [Walkthrough, Laboratory, Extra-Dreams, DLC]
 ---
 
-# Laboratory Level Guide & Anti-Gravity Physics
+Laboratory moves the action inside a secretive hilltop research facility packed with **electromagnets, circuit puzzles, battery sockets, and laser-guarded vaults**. Unlike outdoor climbing maps, Laboratory rewards methodical problem-solving — almost every locked door has a clear wire running right to the mechanism that opens it.
 
-> 💡 **Level Snapshot** | Difficulty: ★★★★★ | Est. Duration: 55 Mins | Complexity: High
+![Human: Fall Flat Laboratory level walkthrough](/img/laboratory.jpg)
 
-Complete guide for Human: Fall Flat Laboratory level, featuring gravity inversion levers, magnet coils, laser beams, and achievements.
+## Quick Level Overview
 
----
+- **Theme:** Secret science facility, magnetism, electrical circuits, and high-tech security doors.
+- **Key Skills:** Following floor cables, plugging in batteries cleanly, and positioning magnetic crates.
+- **Estimated Time:** 35–45 minutes solo.
 
-## 1. Laboratory Level Overview
+## Step-by-Step Walkthrough
 
-Laboratory pushes Human: Fall Flat physics to the extreme with anti-gravity chambers, laser mirrors, magnetic repulsion coils, and liquid nitrogen canisters.
+### 1. The Hilltop Entrance & Reception Lobby
+You begin outside the sleek laboratory building. Head to the main glass entrance and look for the access switch or movable crate near the security desk:
+- Follow the illuminated cables on the floor — throughout the entire Laboratory level, **colored wires are your best map**. Every red (unpowered) cable leads directly to the switch or battery slot you need.
+- Once the lobby doors unlock, proceed into the main testing wing.
 
----
+### 2. The Electromagnet Testing Chamber
+The first major test room uses oversized magnets and metal cubes:
+1. Locate the magnetic control switch on the wall or console to toggle polarity or power.
+2. Position metal crates under the magnetic field so they lift or slide into place, creating stepping platforms up to the upper observation balcony.
+3. If a metal box gets stuck to a ceiling magnet, flip the switch off briefly to drop it where you want it, rather than wrestling with it by hand.
 
-## 2. Walkthrough Steps
+### 3. Circuit Boards & Battery Routing
+In the central lab hall, you must route electrical power across multiple terminals:
+- Look for heavy batteries and conductive jumper cables lying near the workbenches.
+- Carry one battery at a time using both hands, keep your camera slightly elevated so the battery doesn't scrape the floor and trip Bob, and push it flush into the wall socket.
+- When linking two terminals with a cable, grip the plug end directly (not the middle of the wire) so it snaps cleanly into the port.
 
-### Section 1: Gravity Inversion Chamber
-Pull the red gravity lever to flip room gravity 180 degrees. Walk on the ceiling to cross the chasm, then pull the green lever to restore normal gravity.
+### 4. The Laser Vault & Final Escape
+The final wing features moving platforms, security barriers, and a main exit chamber:
+- Use movable lab carts or crates to block/bypass sensors or reach the override lever on the upper walkway.
+- Once the final blast door slides open, walk through the exit portal and drop into the clouds.
 
-### Section 2: Laser Reflection Puzzle
-Align three optical mirrors so the green laser beam strikes the sensor on the vault door, unlocking the inner research wing.
+## Common Mistakes & How to Fix Them
 
-### Section 3: Magnetic Rail Launch
-Charge the magnetic coils by connecting energy battery cells. Step onto the magnetic rail platform to catapult across the zero-gravity void into the exit breach.
+- **Cables tangling around Bob's legs:** Drop both hands, jump once to clear the cord, and re-grab only the metal connector tip.
+- **Door still locked after plugging in a battery?** Double-check the cable path — some doors require **two** active power sources (one battery + one wall lever) before the light switches from red to green.
+- **Co-op efficiency:** Split tasks in the main hall: one player stays at the magnet console toggling power on cue while the second player rides the metal crate straight up to the balcony.
 
----
+## Continue Your Run
 
-## 3. Speedrun Anti-Gravity Skips
-
-**Zero-G Ceiling Fly:** Activate the gravity lever and grab a nitrogen canister. By holding the canister below your feet in inverted gravity, you can glitch-hover along the ceiling straight to the exit door!
-
----
-
-## 4. Achievements Guide
-
-- **Mad Scientist:** Align the laser beam to hit all 4 secondary sensors simultaneously.
-- **Zero Gravity:** Spend more than 3 minutes walking on the ceiling in Section 1.
-
----
-## 5. Core Physics Mechanics & Pro Techniques
-
-**Gravity Inversion Orientation**: When gravity flips, your controls invert relative to the room. Take a second to re-orient your camera before walking along ceiling conduits.
-
-**Optical Mirror Alignment**: Position laser mirrors using both hands on the pedestal base rather than grabbing the mirror glass itself to prevent accidental angular jitter.
-
-**Plasma Orb Transport**: Energy spheres carry inertia. Walk at a steady pace; sudden sharp turns will cause the sphere to slip from your grip.
-
----
-
-## 6. Rookie Mistakes & How to Avoid Them
-
-* Dropping orbs into floor vents: Check floor gratings before carrying unshielded plasma spheres across the room.
-* Triggering laser tripwires: Duck and crawl under high beams rather than trying to jump over them.
-
-> 💡 Looking for general climbing, swinging, and momentum skills? Check out our [Physics Tips & Tricks](/gameplay/physics-tips/) guide.
-
----
-
-## 🔗 Continue Your Run
-
-*   ⬅️ **Previous:** [Hike Walkthrough](/guides/hike/)
-*   ➡️ **Next:** [Lumber Walkthrough](/guides/lumber/)
-*   🧠 **Stuck on the physics?** [Physics Tips & Movement Tricks](/gameplay/physics-tips/)
-*   👥 **Playing with friends?** [Multiplayer Co-op Guide](/multiplayer/)
+- **Previous Level:** [Forest Walkthrough](/guides/forest/)
+- **Next Level:** [Lumber Walkthrough](/guides/lumber/)
+- **Need control help?** [Basic Controls & Grabbing Guide](/gameplay/basic-controls/)

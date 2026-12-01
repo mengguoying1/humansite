@@ -1,79 +1,56 @@
 ---
-title: "Human: Fall Flat Lumber Walkthrough - Tips & Secrets"
-description: "Full guide for Human: Fall Flat Lumber level, featuring giant waterwheels, circular saws, log cranes, and lumber achievements."
-date: 2026-08-25T00:00:00Z
-weight: 21
+title: "Human: Fall Flat Lumber Walkthrough - Full Level Guide"
+description: "Complete Human: Fall Flat Lumber walkthrough: chainsaw and log cutting, sawmill conveyors, tractor driving, and mountain ziplines."
+date: 2026-08-20T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
+weight: 20
 difficulty: "★★★☆☆"
-duration: "35 Mins"
+duration: "30 - 40 Mins"
 complexity: "Medium"
-tags:
-  - Lumber
-  - Sawmill
-  - Waterwheel
-  - Walkthrough
+tags: [Walkthrough, Lumber, Extra-Dreams, DLC]
 ---
 
-# Lumber Level Walkthrough & Sawmill Guide
+Lumber takes you into a sunny mountain logging camp full of sawmills, conveyor belts, floating river logs, and heavy forestry machinery. Most of the puzzles revolve around turning raw timber into planks or bridges so you can cross gaps and power up the cable lift at the top of the valley.
 
-> 💡 **Level Snapshot** | Difficulty: ★★★☆☆ | Est. Duration: 35 Mins | Complexity: Medium
+![Human: Fall Flat Lumber sawmill walkthrough](/img/lumber.jpg)
 
-Full guide for Human: Fall Flat Lumber level, featuring giant waterwheels, circular saws, log cranes, and lumber achievements.
+## Quick Level Overview
 
----
+- **Theme:** Mountain forest, sawmill conveyors, logging trucks, and river crossings.
+- **Key Skills:** Handling long wooden beams without getting tangled, steering the logging vehicle, and timing jumps across moving logs.
+- **Estimated Time:** 30–40 minutes solo.
 
-## 1. Level Overview
+## Step-by-Step Walkthrough
 
-Lumber takes place in a mountain sawmill complex powered by raging river currents, waterwheels, circular saws, and overhead timber trolleys.
+### 1. The Logging Camp & First Bridge
+Start by walking down the dirt trail toward the wooden cabin and log pile. The first ravine is too wide to jump cleanly:
+1. Grab one of the long timber beams stacked near the shed.
+2. Instead of dragging it sideways, stand at one end, grab it with both hands, and **walk backward** to pull it straight toward the chasm edge.
+3. Push the beam gently until at least a third of its length rests solidly on the far bank, then walk across carefully.
 
----
+### 2. The Sawmill & Conveyor Belt
+Inside the timber mill, you need to process logs and route them through the saw to create usable planks or clear the jammed chute:
+- Pull the power switch on the side of the sawmill to start the conveyor belt.
+- Roll a log onto the moving belt and watch it pass through the saw blade.
+- Use the freshly cut wooden planks to bridge the gap to the upper catwalk, or climb the stacked lumber pile in the corner to reach the overhead controls.
 
-## 2. Walkthrough Steps
+### 3. Driving the Logging Vehicle & Clearing the Trail
+Past the sawmill, you will find a forestry tractor/truck parked near a blocked mountain road:
+- Hop into the driver's seat and grip the steering wheel with both hands.
+- Use `W` to accelerate and `S` to reverse; tap `A`/`D` lightly because vehicles in *Human: Fall Flat* oversteer easily on dirt slopes.
+- Use the vehicle to haul heavy logs off the road or tow a wooden ramp into position beneath the cliffside tower.
 
-### Section 1: The Waterwheel Power Generator
-Unblock the river logjam so water flows over the waterwheel, powering the main sawmill gears.
+### 4. The River Crossing & Final Cliff Lift
+In the final stretch, cross the mountain stream using the floating logs (wait for a log to drift close, jump onto its center rather than its rolling edge, and hop quickly to the far bank). At the cliffside station, activate the pulley/zipline mechanism, grab the handle with both hands, and ride it across to the exit cabin.
 
-### Section 2: Timber Trolley & Sawmill
-Feed logs into the circular saw to cut them into usable planks. Lay planks onto the trolley tracks to bridge the river canyon.
+## Pro Tips & Co-op Tricks
 
-### Section 3: Overhead Timber Crane
-Ride the overhead log crane hook across the waterfall gorge into the lumber storage warehouse exit.
+- **Long logs keep spinning?** Grab near the **center of mass** when lifting, or drag from one tip when sliding across flat ground.
+- **Co-op bridge shortcut:** One player can hold the near end of a shorter plank pinned down while the second player sprints across it like a diving board.
+- **Skipped the tractor entirely?** If you are confident with vertical climbing, you can scale the wooden retaining wall next to the mill and hike directly toward the upper river section.
 
----
+## Continue Your Run
 
-## 3. Speedrun Skips
-
-**Log Cannon Launch:** Place a log under the circular saw blade angle, jump onto the log, and let the rotating blade catapult you straight to the crane platform!
-
----
-
-## 4. Achievements Guide
-
-- **Woodcutter:** Cut 10 logs using the sawmill circular saw.
-- **Waterwheel Surfer:** Complete 3 full rotations while standing on top of the spinning waterwheel.
-
----
-## 5. Core Physics Mechanics & Pro Techniques
-
-**Waterwheel Riding**: Step onto the ascending paddles of the waterwheel near the axle where linear speed is lowest, then walk toward the outer rim as it nears the top.
-
-**Sawmill Plank Slicing**: Feed whole tree trunks squarely into the circular saw. Guide them from the rear; pushing from the side will bind the blade.
-
-**Crane Cable Ziplining**: When riding overhead crane hooks, use both hands and keep your camera looking forward along the cable line to minimize pendulum sway.
-
----
-
-## 6. Rookie Mistakes & How to Avoid Them
-
-* Getting caught by spinning saw teeth: Stay well clear of the blade's rotation plane when loading lumber onto the feed rollers.
-* Jumping into river rapids without a raft: The sawmill current is fast and will quickly sweep you off the map edge.
-
-> 💡 Looking for general climbing, swinging, and momentum skills? Check out our [Physics Tips & Tricks](/gameplay/physics-tips/) guide.
-
----
-
-## 🔗 Continue Your Run
-
-*   ⬅️ **Previous:** [Laboratory Walkthrough](/guides/laboratory/)
-*   ➡️ **Next:** [Miniature Walkthrough](/guides/miniature/)
-*   🧠 **Stuck on the physics?** [Physics Tips & Movement Tricks](/gameplay/physics-tips/)
-*   👥 **Playing with friends?** [Multiplayer Co-op Guide](/multiplayer/)
+- **Previous Level:** [Laboratory Walkthrough](/guides/laboratory/)
+- **Next Level:** [Red Rock Walkthrough](/guides/red-rock/)
+- **All Levels in Order:** [Complete Level List](/guides/all-levels-in-order/)

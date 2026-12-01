@@ -1,105 +1,54 @@
 ---
-title: "🎬 Media Center"
-description: "Human: Fall Flat community highlights and official trailers"
+title: "Human: Fall Flat Speedrun Breakdowns & Physics Showcase"
+description: "Editorial breakdowns of Human: Fall Flat speedrun routes, wall-climbing mechanics, fling jumps, and glitchless vs. Any% strategies."
+date: 2026-09-15T00:00:00Z
+lastmod: 2026-12-01T00:00:00Z
 ---
 
-# 🎬 Media Center
+Unlike traditional platformers where a jump always travels the exact same distance, *Human: Fall Flat* runs on a full ragdoll physics simulation. That is why watching experienced runners clear a 20-minute puzzle map in under 30 seconds looks like magic at first glance — yet almost every major skip relies on just three repeatable mechanics.
 
-Welcome to the Media Center! Here, you can watch handpicked gameplay highlights and official level trailers directly in your browser, or jump to the original platforms via the shortcut links.
+Below is our written breakdown of the core techniques behind community speedruns, how casual players can use simplified versions of them to get unstuck, and where Any% routes diverge from standard puzzle play.
 
----
+## 1. The Three Core Speedrun Techniques
 
-## 🎥 Selected Community Highlights
+### Side-to-Side Wall Climbing (Scaling Flat Surfaces)
+Standard climbing only works on waist-high or head-high ledges. Speedrunners bypass entire puzzle sections by climbing completely vertical walls using alternating arm swings:
+- Grab the wall with one hand (for example, your right hand) while facing slightly sideways.
+- Swing your camera sharply toward your free hand to build pendulum momentum.
+- Release the grabbed hand at the top of the swing and catch higher up with the opposite hand.
 
-> [!TIP]
-> All players are styled for responsive widths. Double-click the video player area to watch in full-screen. If loading is slow, you can click the button at the bottom right to jump to the Bilibili platform.
+Even a basic two-step wall climb lets you skip locked doors in **Mansion**, climb straight over the courtyard wall in **Castle**, and bypass the coal puzzle in **Power Plant**. For a full key-by-key tutorial, read our dedicated [How to Climb Walls Guide](/gameplay/how-to-climb-walls/).
 
-<div class="video-card">
-  <div class="video-title">🔥 1. Climbing the Highest Peak with 5 Wobbly Players!</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1f3411t7Ta&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">UP: 萝卜吃米洛 | Views: 2.2M+</span>
-    <a href="https://www.bilibili.com/video/BV1f3411t7Ta" target="_blank" class="video-platform-link">
-      <span>Watch on Bilibili</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+### The Fling Jump (Forward Momentum Boost)
+A normal jump covers a short horizontal gap. A fling jump doubles your distance by turning your arms into a counterweight:
+- Look down and hold both arms forward while sprinting.
+- Right before the edge, snap your camera upward and press Jump at the exact moment Bob's torso whips upright.
+- The upward angular velocity transfers into forward lift, letting you clear gaps in **Train**, **Mountain**, and **Aztec** without setting up bridges or planks.
 
-<div class="video-card">
-  <div class="video-title">🔥 2. 【Xiaochao】I Can't Stop Laughing, Hahahahaha</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1Gb411b7qJ&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">UP: 小潮院长 | Views: 1.3M+</span>
-    <a href="https://www.bilibili.com/video/BV1Gb411b7qJ" target="_blank" class="video-platform-link">
-      <span>Watch on Bilibili</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+### Ledge Pop & Crouch-Free Pull-Ups
+Whenever you hang from a ledge with both hands, beginners often wait passively or mash Jump. Instead, **look straight down at the floor** while holding forward (`W`). Looking down forces Bob's spine to curl inward and pulls his elbows down toward his chest, lifting his hips above the ledge in under a second.
 
-<div class="video-card">
-  <div class="video-title">🔥 3. Speedrun Legend: Mansion Cleared in 22 Seconds!</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1jE411r7F9&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">UP: 梦境老司机 | Views: 890K+</span>
-    <a href="https://www.bilibili.com/video/BV1jE411r7F9" target="_blank" class="video-platform-link">
-      <span>Watch on Bilibili</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+## 2. Notable Level Skips: Standard Route vs. Speedrun Route
 
----
+| Level | Standard Puzzle Route | Speedrun Skip Technique | Difficulty |
+| :--- | :--- | :--- | :--- |
+| **Mansion** | Press dual red buttons to open the double doors | Climb the side pillar onto the roof and drop straight to the exit | Easy |
+| **Train** | Move the dumpsters and push the train car off the tracks | Fling jump onto the high ledge above the first railcar | Medium |
+| **Castle** | Launch yourself with the catapult over the castle wall | Wall-climb the left corner stone tower directly into the courtyard | Medium |
+| **Water** | Drive the motorboat and cargo ship across the islands | Climb the cliff behind the lighthouse to skip the cargo crane | Hard |
+| **Power Plant** | Shovel coal into the furnace and wire the circuit breakers | Scale the outer brick wall next to the cooling tower | Hard |
+| **Aztec** | Swing across multiple hanging logs and solve stone levers | Chain two fling jumps from the upper temple pillars | Hard |
 
-## 📢 Official Dreamscape Level Announcements
+## 3. Any% vs. Glitchless Categories
 
-Below are the trailers and sneak peeks for the newly released maps:
+If you are comparing community runs or trying to improve your own completion times, keep in mind the two main rulesets:
+- **Any% (Unrestricted):** Allows full wall climbing, object clipping, air-strafing, and out-of-bounds drops. Full main-campaign runs finish in well under 15 minutes.
+- **Glitchless / Intended Route:** Requires solving each room's primary physics puzzle without climbing past locked gates or clipping through geometry. This is the best category to study if you just want cleaner, faster puzzle execution during a normal co-op session.
 
-<div class="video-card">
-  <div class="video-title">⚔️ Official Update: \"Viking\" Theme Level Trailer</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1v34y187Tq&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">Release: March 2026 | Featuring: Dave the Diver Collab</span>
-    <a href="https://www.bilibili.com/video/BV1v34y187Tq" target="_blank" class="video-platform-link">
-      <span>Watch on Bilibili</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+## 4. Where to Practice First
 
-<div class="video-card">
-  <div class="video-title">⚙️ Official Update: \"Steampunk Party\" Level Trailer</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV15k411s7a9&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">Release: September 2025 | Featuring: Party Animals Collab</span>
-    <a href="https://www.bilibili.com/video/BV15k411s7a9" target="_blank" class="video-platform-link">
-      <span>Watch on Bilibili</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+If you want to learn movement skips without getting frustrated by long reset times, load **Level 1: Mansion** or **Level 3: Carry**. Both maps have low-risk flat walls, plenty of movable boxes, and instant respawns right next to the starting courtyard.
 
-<div class="video-card">
-  <div class="video-title">🧪 Custom Winner: \"Test Chamber\" Official Trailer</div>
-  <div class="video-container">
-    <iframe src="//player.bilibili.com/player.html?bvid=BV1fN4y1T7vR&high_quality=1&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-  </div>
-  <div class="video-footer">
-    <span class="video-author">Release: July 2025 | Feature: Gravity Inversion Puzzles</span>
-    <a href="https://www.bilibili.com/video/BV1fN4y1T7vR" target="_blank" class="video-platform-link">
-      <span>Watch on Bilibili</span>
-      <svg class="icon-external" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/></svg>
-    </a>
-  </div>
-</div>
+- Start with fundamentals: [Basic Controls & Grabbing Guide](/gameplay/basic-controls/)
+- Master vertical climbs: [How to Climb Walls](/gameplay/how-to-climb-walls/)
+- Full map directory: [All Official Level Walkthroughs](/guides/)
