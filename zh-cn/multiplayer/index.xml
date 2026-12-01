@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>👥 联机专区 on 人类一败涂地中文攻略站</title><link>https://www.mrm777.win/zh-cn/multiplayer/</link><description>Recent content in 👥 联机专区 on 人类一败涂地中文攻略站</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.mrm777.win/zh-cn/multiplayer/index.xml" rel="self" type="application/rss+xml"/><item><title>人类一败涂地怎么联机 - Steam远程同乐/跨平台/8人组队完整教程</title><link>https://www.mrm777.win/zh-cn/multiplayer/how-to-play-with-friends/</link><pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate><guid>https://www.mrm777.win/zh-cn/multiplayer/how-to-play-with-friends/</guid><description>&lt;p&gt;《人类一败涂地》支持最多 &lt;strong&gt;8 人在线合作&lt;/strong&gt;，多人模式把物理引擎的魔性放大了好几倍——协作搬运、互相抛掷、叠人梯爬墙，玩法远比单人多。但联机涉及 Steam 邀请、远程同乐、跨平台限制三个独立机制，很多人卡在&amp;quot;朋友进不来&amp;quot;这一步。这篇把 2026 年最新的联机方式一次讲清。&lt;/p&gt;
+&lt;h2 id="一steam-在线联机最多-8-人"&gt;一、Steam 在线联机（最多 8 人）
+&lt;/h2&gt;&lt;p&gt;如果你和朋友都买了 Steam 版，联机流程最直接：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;进入任意关卡后，按 &lt;code&gt;Shift + Tab&lt;/code&gt; 呼出 Steam 内覆层，右键好友列表里的目标好友，选 &lt;strong&gt;&amp;ldquo;邀请加入游戏&amp;rdquo;&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;好友在自己端会收到弹窗，点接受后自动进入你的关卡。&lt;/li&gt;
+&lt;li&gt;最多容纳 8 名玩家同时在线；超过 8 人时新邀请会被拒。&lt;/li&gt;
+&lt;li&gt;不想找熟人？主菜单选 &lt;strong&gt;&amp;ldquo;公共游戏&amp;rdquo;&lt;/strong&gt;，进入公共大厅浏览器，可以随机匹配全球玩家房间。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;邀请一定要从 Steam 好友列表发起，而不是游戏内——很多人误以为游戏里有&amp;quot;邀请&amp;quot;按钮，其实没有，全部走 Steam 内覆层。&lt;/p&gt;
+&lt;h2 id="二steam-远程同乐朋友不买也能玩"&gt;二、Steam 远程同乐：朋友不买也能玩
+&lt;/h2&gt;&lt;p&gt;这是被问得最多的功能。&lt;strong&gt;Steam Remote Play Together&lt;/strong&gt; 允许房主流式传输画面给好友，好友通过自己的键鼠或手柄远程操作。规则：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;只有房主需要拥有《人类一败涂地》，受邀好友&lt;strong&gt;无需购买&lt;/strong&gt;即可加入。&lt;/li&gt;
+&lt;li&gt;房主进入游戏后，Steam 内覆层右键好友 → &amp;ldquo;远程同乐邀请&amp;rdquo;。&lt;/li&gt;
+&lt;li&gt;好友接受后看到的是房主画面，但能控制自己的 Bob。&lt;/li&gt;
+&lt;li&gt;延迟取决于房主上行带宽和双方地理位置，建议房主选离朋友最近的服务器区域。&lt;/li&gt;
+&lt;li&gt;远程同乐最多支持 4 名远程好友（与本地 8 人上限不冲突，但实际体验 4 人以上延迟明显）。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;注意远程同乐是&amp;quot;串流 + 远程输入&amp;quot;，不是真正的点对点联机。画面质量会随带宽波动，网络差时会出现马赛克和输入延迟。&lt;/p&gt;
+&lt;h2 id="三跨平台互通哪些平台能一起玩"&gt;三、跨平台互通：哪些平台能一起玩
+&lt;/h2&gt;&lt;p&gt;这是最容易踩坑的地方。2026 年的跨平台状态如下：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Xbox ↔ Windows PC（Microsoft Store 版）&lt;/strong&gt;：可以互通，因为都走 Xbox Live 网络。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Steam ↔ Xbox&lt;/strong&gt;：&lt;strong&gt;不能&lt;/strong&gt;。Steam 版走 Steam 网络，与 Xbox 玩家隔离。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;PlayStation 4 ↔ PlayStation 5&lt;/strong&gt;：可以，但双方都要跑 PS4 版本。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nintendo Switch&lt;/strong&gt;：只能和 Switch 玩家联机，且 Switch 2 即将于 2026 年夏发售专属版本。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;手机端（Android ↔ iOS）&lt;/strong&gt;：可以互通，但不能和 PC/主机联机。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;跨平台存档&lt;/strong&gt;：&lt;strong&gt;不支持&lt;/strong&gt;。你在 Steam 解锁的关卡进度不会同步到 Xbox，反之亦然。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;一句话总结：买之前先和朋友确认平台。最稳的是都买 Steam 版（社区内容最多、Workshop 自定义关卡最多）；如果朋友在 Xbox，你就要买 Microsoft Store 版而不是 Steam 版。&lt;/p&gt;
+&lt;h2 id="四switch-本地分屏2-人"&gt;四、Switch 本地分屏（2 人）
+&lt;/h2&gt;&lt;p&gt;Nintendo Switch 版独有 &lt;strong&gt;本地 2 人分屏&lt;/strong&gt;：把两个 Joy-Con 拆开或接上 Pro 手柄，一台 Switch 就能两人同屏合作。注意分屏模式&lt;strong&gt;不能&lt;/strong&gt;同时用于线上联机——你要么本地 2 人，要么线上最多 8 人，两者不能叠加。&lt;/p&gt;
+&lt;h2 id="五联机常见问题排查"&gt;五、联机常见问题排查
+&lt;/h2&gt;&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;问题&lt;/th&gt;
+					&lt;th&gt;原因&lt;/th&gt;
+					&lt;th&gt;解决&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;好友收不到邀请&lt;/td&gt;
+					&lt;td&gt;邀请走游戏内而非 Steam 内覆层&lt;/td&gt;
+					&lt;td&gt;按 Shift+Tab，从好友列表右键邀请&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;好友进了但卡加载&lt;/td&gt;
+					&lt;td&gt;双方游戏版本不一致&lt;/td&gt;
+					&lt;td&gt;Steam 自动更新；Epic/MS Store 需手动检查更新&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;延迟很高、操作漂移&lt;/td&gt;
+					&lt;td&gt;房主网络上行不足或跨洲&lt;/td&gt;
+					&lt;td&gt;房主改用有线，选离朋友近的时段；远程同乐可降画面质量&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;公共大厅进不去&lt;/td&gt;
+					&lt;td&gt;NAT 类型严格&lt;/td&gt;
+					&lt;td&gt;路由器开启 UPnP，或 Steam 设置里启用&amp;quot;Steam 中继&amp;quot;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;跨平台好友搜不到&lt;/td&gt;
+					&lt;td&gt;跨平台本身不支持&lt;/td&gt;
+					&lt;td&gt;见第三节，确认双方平台是否互通&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="六联机玩法小贴士"&gt;六、联机玩法小贴士
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;分工搬运&lt;/strong&gt;：长木板、电瓶等大物件，两人各抓一头比一人拖快得多，还能过窄道。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;叠人梯爬墙&lt;/strong&gt;：一人贴墙站好，第二人踩着他肩膀上去再拉第一人——比单人爬墙省力。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;抛掷接力&lt;/strong&gt;：把需要运输的小物件从高处抛给低处的朋友，比走楼梯快。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;互坑提醒&lt;/strong&gt;：抓取是双刃剑，慌乱中抓到朋友会被一起带下悬崖，过悬崖时先松手。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;更多身法细节见 &lt;a class="link" href="https://www.mrm777.win/zh-cn/gameplay/physics-tips/" &gt;物理技巧与身法大全&lt;/a&gt;，全关卡解法见 &lt;a class="link" href="https://www.mrm777.win/zh-cn/guides/" &gt;30 关通关攻略索引&lt;/a&gt;。&lt;/p&gt;
+&lt;hr&gt;
+&lt;script type="application/ld+json"&gt;
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+ {
+ "@type": "Question",
+ "name": "人类一败涂地支持几个人联机？",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "Steam 在线联机最多支持 8 人同时合作。Switch 本地分屏支持 2 人，但不能与线上联机同时使用。"
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "Steam 远程同乐需要朋友也买游戏吗？",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "不需要。Steam Remote Play Together 模式下只有房主需要拥有游戏，受邀好友无需购买即可通过串流远程操作自己的角色。最多支持 4 名远程好友。"
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "人类一败涂地Steam版能和Xbox联机吗？",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "不能。Steam 版与 Xbox 版走不同网络，玩家池隔离。只有 Microsoft Store 版 PC 能与 Xbox 互通。如果你要和 Xbox 朋友联机，需要购买 Microsoft Store 版而不是 Steam 版。"
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "人类一败涂地支持跨平台存档吗？",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "不支持跨平台存档。你在 Steam 解锁的关卡进度、皮肤都不会同步到 Xbox、PlayStation 或 Switch，反之亦然。每个平台的进度独立保存。"
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "怎么邀请Steam好友加入人类一败涂地？",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "进入任意关卡后按 Shift+Tab 呼出 Steam 内覆层，在好友列表右键目标好友选\"邀请加入游戏\"。注意邀请必须从 Steam 好友列表发起，游戏内没有独立的邀请按钮。"
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "人类一败涂地联机延迟很高怎么办？",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "房主改用有线网络、关闭占用上行带宽的应用；远程同乐可在 Steam 设置里降低串流画面质量；跨洲联机建议选双方时差小的时段；公共大厅连不上时在路由器开启 UPnP 或启用 Steam 中继。"
+ }
+ }
+ ]
+}
+&lt;/script&gt;</description></item><item><title>人类一败涂地支持跨平台联机吗？全平台兼容与本地双人分屏教程</title><link>https://www.mrm777.win/zh-cn/multiplayer/crossplay-and-split-screen/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://www.mrm777.win/zh-cn/multiplayer/crossplay-and-split-screen/</guid><description>&lt;p&gt;买游戏拉朋友入坑前，被问得最多的问题就是：&lt;strong&gt;“Steam 版能和 Switch / PS5 / 手机版一起联机吗？”&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;直接说结论：&lt;/strong&gt; &lt;strong&gt;不支持全平台互通。&lt;/strong&gt;《人类一败涂地》在不同平台的联机服务器是隔离的，目前&lt;strong&gt;唯一支持跨平台互通的组合&lt;/strong&gt;只有：&lt;strong&gt;Xbox 主机版 ↔ 微软商店 / PC Game Pass 版&lt;/strong&gt;（以及手机端的 iOS ↔ 安卓互通）。&lt;/p&gt;
+&lt;p&gt;下面这张对照表帮你一次性查清，避免买错版本白花钱。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="人类一败涂地多人联机与双人分屏" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.mrm777.win/img/multiplayer.jpg"&gt;&lt;/p&gt;
+&lt;h2 id="全平台跨平台联机对照表"&gt;全平台跨平台联机对照表
+&lt;/h2&gt;&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th style="text-align: left"&gt;平台 A&lt;/th&gt;
+					&lt;th style="text-align: left"&gt;平台 B&lt;/th&gt;
+					&lt;th style="text-align: left"&gt;能否联机&lt;/th&gt;
+					&lt;th style="text-align: left"&gt;说明&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;Steam（PC）&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;Xbox / PS4 / PS5 / Switch&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;❌ 不能&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;Steam 独立使用 Steamworks 联机&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;Steam（PC）&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;微软商店 / PC Game Pass&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;❌ 不能&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;联机大厅后端不互通&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;Xbox One / Series X|S&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;微软商店 / PC Game Pass&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;✅ 可以&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;均走 Xbox Live 好友大厅&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;PS4&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;PS5&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;✅ 可以（跨世代）&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;同属 PlayStation Network&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;Xbox One&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;Xbox Series X|S&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;✅ 可以（跨世代）&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;同属 Xbox Live&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;Nintendo Switch&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;任何其他主机或 PC&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;❌ 不能&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;仅限 Switch 玩家之间联机&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;iOS（苹果手机）&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;&lt;strong&gt;Android（安卓）&lt;/strong&gt;&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;✅ 可以&lt;/td&gt;
+					&lt;td style="text-align: left"&gt;手机端内部互通（不支持连 PC/主机）&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id="购买避坑建议"&gt;购买避坑建议
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;如果朋友都在 &lt;strong&gt;PC 上玩&lt;/strong&gt;，最推荐统一买 &lt;strong&gt;Steam 版&lt;/strong&gt;——只有 Steam 版自带&lt;strong&gt;创意工坊（Workshop）&lt;/strong&gt;，能免费玩几千张玩家自制神图。&lt;/li&gt;
+&lt;li&gt;如果一人是 &lt;strong&gt;Xbox 主机&lt;/strong&gt;、一人是 &lt;strong&gt;PC&lt;/strong&gt;，PC 玩家不要买 Steam 版，改用 &lt;strong&gt;Xbox App（PC Game Pass / 微软商店）&lt;/strong&gt; 就能直接拉房间一起玩。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="各平台联机人数上限"&gt;各平台联机人数上限
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;PC（Steam / 微软商店）与主机（PS / Xbox / Switch）：&lt;/strong&gt; 单个在线房间最多 &lt;strong&gt;8 人联机&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;手机版（iOS / 安卓）：&lt;/strong&gt; 单个在线房间最多 &lt;strong&gt;4 人联机&lt;/strong&gt;。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="本地双人分屏怎么开同一台电脑主机玩"&gt;本地双人分屏怎么开？（同一台电脑/主机玩）
+&lt;/h2&gt;&lt;p&gt;PC、PS4/PS5、Xbox 和 Switch 都支持**本地双人同屏（分屏）**合作（手机版不支持分屏）。&lt;/p&gt;
+&lt;h3 id="pcsteam双人分屏步骤"&gt;PC（Steam）双人分屏步骤
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;电脑上&lt;strong&gt;至少插一个手柄&lt;/strong&gt;（支持「1 键鼠 + 1 手柄」或「2 个手柄」；&lt;strong&gt;不能&lt;/strong&gt;两个人共用同一个键盘）。&lt;/li&gt;
+&lt;li&gt;启动游戏并进入任意关卡或主界面。&lt;/li&gt;
+&lt;li&gt;拿第二个手柄，&lt;strong&gt;长按手柄上的 Start / Menu / Options 键&lt;/strong&gt;（屏幕右下角也会弹出提示按键）。&lt;/li&gt;
+&lt;li&gt;画面会自动左右一分为二，2P 会直接从天上掉下来加入当前关卡。&lt;/li&gt;
+&lt;/ol&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;&lt;strong&gt;手柄没反应怎么办？&lt;/strong&gt; 打开 Steam 左上角 &lt;strong&gt;设置 → 控制器&lt;/strong&gt;，勾选你对应手柄品牌的 &lt;strong&gt;启用 Steam 输入&lt;/strong&gt;，然后重启游戏即可。&lt;/p&gt;
+
+ &lt;/blockquote&gt;
+&lt;h3 id="主机switch--ps5--xbox双人分屏步骤"&gt;主机（Switch / PS5 / Xbox）双人分屏步骤
+&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;连接第二个手柄（注意：Switch 版每个玩家都需要&lt;strong&gt;完整双摇杆手柄或一对 Joy-Con&lt;/strong&gt;，单只横握 Joy-Con 按键不够用，无法控制镜头）。&lt;/li&gt;
+&lt;li&gt;进入关卡后，2P 长按手柄上的 &lt;code&gt;+&lt;/code&gt; / &lt;code&gt;Options&lt;/code&gt; / &lt;code&gt;Menu&lt;/code&gt; 键即可瞬间分屏加入。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="同平台还是连不上"&gt;同平台还是连不上？
+&lt;/h2&gt;&lt;p&gt;如果你们已经是同一个平台，却遇到邀请没反应、一直转圈连接超时、或者进房后延迟瞬移，直接看这篇排障指南：&lt;a class="link" href="https://www.mrm777.win/zh-cn/multiplayer/lag-and-connection-fix/" &gt;联机卡顿、掉线与进不去房间解决方法&lt;/a&gt;。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;新手建房步骤：&lt;a class="link" href="https://www.mrm777.win/zh-cn/multiplayer/how-to-play-with-friends/" &gt;如何邀请好友联机&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;挑张图开黑：&lt;a class="link" href="https://www.mrm777.win/zh-cn/guides/all-levels-in-order/" &gt;全部官方关卡顺序总表&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>人类一败涂地联机卡顿、进不去房间、连接超时解决方法</title><link>https://www.mrm777.win/zh-cn/multiplayer/lag-and-connection-fix/</link><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><guid>https://www.mrm777.win/zh-cn/multiplayer/lag-and-connection-fix/</guid><description>&lt;p&gt;《人类一败涂地》没有官方独立加速服务器，联机采用的是 &lt;strong&gt;P2P 房主主机模式（Peer-to-Peer）&lt;/strong&gt;——也就是说，&lt;strong&gt;谁建的房间，谁的电脑和上行网速就是整个房间的服务器&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;所以当你遇到抓东西慢半拍、人物鬼畜瞬移、或者一直卡在「正在连接…」时，通常不用重装游戏，按下面五步排查基本都能解决。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="人类一败涂地联机网络排查指南" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.mrm777.win/img/multiplayer.jpg"&gt;&lt;/p&gt;
+&lt;h2 id="一-动作延迟抓不住东西人物瞬移先换房主"&gt;一、 动作延迟、抓不住东西、人物瞬移：先换房主！
+&lt;/h2&gt;&lt;p&gt;在 P2P 物理同步游戏里，房主的网络质量和 CPU 帧率直接决定所有队友的手感：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;让网络最好的人建房：&lt;/strong&gt; 优先选插&lt;strong&gt;网线（非 Wi-Fi）&lt;/strong&gt;、上行宽带稳定、且电脑配置不错的人当房主。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;8 人大房卡顿就适当限人：&lt;/strong&gt; 8 个人的布娃娃关节物理量是 2 人房的 4 倍。如果打&lt;a class="link" href="https://www.mrm777.win/zh-cn/guides/city/" &gt;城市&lt;/a&gt;、&lt;a class="link" href="https://www.mrm777.win/zh-cn/guides/factory/" &gt;工厂&lt;/a&gt;这类大地图明显掉帧瞬移，房主可以先把房间人数上限调成 4 人，并关闭后台下载或直播推流。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;房主帧率别太低：&lt;/strong&gt; 房主自己如果卡到十几帧，所有队友的物理判定都会跟着变慢。房主可以把视频设置里的&lt;strong&gt;阴影质量&lt;/strong&gt;和&lt;strong&gt;环境光遮蔽&lt;/strong&gt;调低。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="二-steam-邀请没反应--提示无法加入房间"&gt;二、 Steam 邀请没反应 / 提示无法加入房间
+&lt;/h2&gt;&lt;p&gt;如果通过 Steam 好友聊天点「加入游戏」毫无反应或秒退：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;核对游戏版本是否一致：&lt;/strong&gt; 只要有一方差了一个小补丁就进不去房。全部人重启一次 Steam 确认已更新到最新版。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;改用游戏内大厅列表搜索，不要走 Steam 弹窗邀请：&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;房主建房时取消勾选「仅限邀请」（改成仅限好友或公开并设个好认的房名）；&lt;/li&gt;
+&lt;li&gt;队友进游戏点 &lt;strong&gt;在线 → 加入游戏&lt;/strong&gt;，勾选「仅显示好友房间」，直接双击进房，成功率比聊天邀请高得多。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;统一 Steam 下载地区：&lt;/strong&gt; Steam 联机匹配会参考账号的下载地区（&lt;code&gt;Steam → 设置 → 下载 → 下载地区&lt;/code&gt;）。如果和海外朋友联机搜不到房，把双方的下载地区临时改成同一个就近节点再重启游戏。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;放行系统防火墙：&lt;/strong&gt; 检查 Windows Defender 防火墙是否拦截了 &lt;code&gt;Human.exe&lt;/code&gt;，允许其通过专用和公用网络。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="三-进房-10-秒就掉线--连接超时"&gt;三、 进房 10 秒就掉线 / 连接超时
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;先关掉代理软件或全局 VPN：&lt;/strong&gt; 很多代理工具会拦截 P2P 的 UDP 转发，导致刚进房就断开连接；如果你和国内朋友直连掉线，优先使用支持 P2P 节点优化的联机工具，或者大家直接裸连同运营商宽带。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;重启一次光猫和路由器：&lt;/strong&gt; 清理卡死的 UPnP 端口映射表。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;主机玩家（Switch / PS5 / Xbox）：&lt;/strong&gt; 在主机网络设置里测一下 &lt;strong&gt;NAT 类型&lt;/strong&gt;。如果显示 NAT D 或类型 3，进路由器后台打开 &lt;strong&gt;UPnP&lt;/strong&gt; 功能即可大幅改善连不上房主的问题。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="四-物品位置不同步房主看门开了队友看门还关着"&gt;四、 物品位置不同步（房主看门开了，队友看门还关着）
+&lt;/h2&gt;&lt;p&gt;偶尔网络波动会导致某个箱子或大门在队友画面里错位：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;让&lt;strong&gt;房主&lt;/strong&gt;走过去随手抓一下那个错位的箱子或门板，系统会立刻向所有队友重新广播它的最新坐标；&lt;/li&gt;
+&lt;li&gt;如果有人卡进墙里动不了，直接往最近的悬崖跳下去即可无损复活，实在不行由房主按 &lt;strong&gt;ESC → 重新加载检查点&lt;/strong&gt;。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="五-开黑前-10-秒自检清单"&gt;五、 开黑前 10 秒自检清单
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;确认所有人在同一平台（跨平台限制看：&lt;a class="link" href="https://www.mrm777.win/zh-cn/multiplayer/crossplay-and-split-screen/" &gt;跨平台联机对照表&lt;/a&gt;）；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;网线直连且配置最好的玩家当房主；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;邀请失灵时，改走「游戏内好友大厅列表」直连。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;还不知道怎么建房？看：&lt;a class="link" href="https://www.mrm777.win/zh-cn/multiplayer/how-to-play-with-friends/" &gt;多人联机建房基础教程&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;选一张地图开玩：&lt;a class="link" href="https://www.mrm777.win/zh-cn/guides/all-levels-in-order/" &gt;全部官方关卡顺序总表&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>
