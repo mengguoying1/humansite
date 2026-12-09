@@ -1,150 +1,21 @@
-baseURL: https://www.mrm777.win/
-theme: stack
+baseURL: "https://www.mrm777.win/"
+locale: "en-us"
+title: "MRM777 Tools — Free Privacy-First Calculators & Web Utilities"
 
-defaultContentLanguage: en
-defaultContentLanguageInSubdir: false
-
-# SEO
 enableRobotsTXT: true
 buildDrafts: false
 buildFuture: false
 buildExpired: false
-disableKinds: ["taxonomy", "term"]
+disableKinds: ["taxonomy", "term", "RSS"]
 
-# 分页
-paginate: 10
-
-# 输出格式
-outputs:
-  home: [HTML, RSS, JSON]
-  page: [HTML]
-  section: [HTML, RSS]
-
-# 主内容分区：供 RSS / JSON feed 与首页列表取用
-# 缺失此配置时 helper/pages 在首页取不到任何页面，导致 index.json 输出 []、RSS 无条目
 params:
-  mainSections: ["guides", "gameplay", "multiplayer"]
-  # 浏览器标签页图标：主题 head.html 读取 params.favicon 输出 shortcut icon
-  favicon: "/favicon.ico"
+  brandName: "MRM777 Tools"
+  tagline: "Fast, free, privacy-first browser calculators, image optimizers, and developer utilities."
+  description: "Free online financial calculators, client-side image compressors, and developer tools that run 100% locally in your browser with zero file uploads."
+  email: "support@mrm777.win"
+  adsenseClient: "ca-pub-5803262792097019"
 
-# Markdown 配置
 markup:
   goldmark:
     renderer:
       unsafe: true
-  highlight:
-    style: monokai
-
-languages:
-  en:
-    label: English
-    locale: en
-    title: "Human: Fall Flat Guides & Walkthroughs"
-    weight: 1
-    params:
-      description: "Human: Fall Flat walkthroughs, gameplay tips, level guides, and multiplayer secrets."
-      sidebar:
-        subtitle: "Human: Fall Flat Walkthrough Portal"
-        avatar: "/img/logo.jpg"
-        compact: false
-        customText: "⚡ Fan-made Guide Site · Human: Fall Flat ® is a registered trademark of No Brakes Games"
-      colorScheme:
-        toggle: false
-    menu:
-      main:
-        - identifier: home
-          name: "Home"
-          url: /
-          weight: 1
-        - identifier: gameplay
-          name: "Gameplay Guide"
-          url: /gameplay/
-          weight: 2
-        - identifier: guides
-          name: "Level Guides"
-          url: /guides/
-          weight: 3
-        - identifier: multiplayer
-          name: "Multiplayer"
-          url: /multiplayer/
-          weight: 4
-        - identifier: media
-          name: "Media Center"
-          url: /media/
-          weight: 5
-        - identifier: contact
-          name: "Contact"
-          url: /contact/
-          weight: 6
-        - identifier: about
-          name: "About"
-          url: /about/
-          weight: 7
-        - identifier: editorial
-          name: "Editorial Policy"
-          url: /editorial-policy/
-          weight: 8
-        - identifier: corrections
-          name: "Corrections"
-          url: /corrections/
-          weight: 9
-        - identifier: privacy
-          name: "Privacy Policy"
-          url: /privacy/
-          weight: 10
-  zh-cn:
-    label: 简体中文
-    locale: zh-cn
-    title: "人类一败涂地中文攻略站"
-    weight: 2
-    params:
-      description: "人类一败涂地（Human: Fall Flat）中文攻略站 - 玩法指南、关卡攻略、联机技巧、精彩视频"
-      sidebar:
-        subtitle: "人类一败涂地 中文攻略站"
-        avatar: "/img/logo.jpg"
-        compact: false
-        customText: "⚡ 本站为玩家自发建立的攻略站 · Human: Fall Flat ® 是 No Brakes Games 的注册商标"
-      colorScheme:
-        toggle: false
-    menu:
-      main:
-        - identifier: home
-          name: "首页"
-          url: /zh-cn/
-          weight: 1
-        - identifier: gameplay
-          name: "玩法指南"
-          url: /zh-cn/gameplay/
-          weight: 2
-        - identifier: guides
-          name: "关卡攻略"
-          url: /zh-cn/guides/
-          weight: 3
-        - identifier: multiplayer
-          name: "联机专区"
-          url: /zh-cn/multiplayer/
-          weight: 4
-        - identifier: media
-          name: "媒体中心"
-          url: /zh-cn/media/
-          weight: 5
-        - identifier: contact
-          name: "联系我们"
-          url: /zh-cn/contact/
-          weight: 6
-        - identifier: about
-          name: "关于"
-          url: /zh-cn/about/
-          weight: 7
-        - identifier: editorial
-          name: "编辑政策"
-          url: /zh-cn/editorial-policy/
-          weight: 8
-        - identifier: corrections
-          name: "勘误记录"
-          url: /zh-cn/corrections/
-          weight: 9
-        - identifier: privacy
-          name: "隐私政策"
-          url: /zh-cn/privacy/
-          weight: 10

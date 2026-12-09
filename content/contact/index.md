@@ -1,24 +1,18 @@
 ---
-title: "Contact"
-description: "Get in touch with the Human: Fall Flat Walkthrough Portal team - feedback, corrections, and cooperation."
-date: 2026-09-17T00:00:00Z
-layout: "single"
+title: "Contact Us"
+description: "Contact the MRM777 Tools team for bug reports, calculator requests, corrections, or privacy inquiries."
+date: 2026-12-09T00:00:00Z
+lastmod: 2026-12-09T00:00:00Z
 ---
-Questions, feedback, or found a mistake in one of our guides? We read every message and usually reply within 48 hours.
 
-## 📧 Email
+Have a question, found a bug in one of our browser tools, or want to request a new calculator? We read every message and aim to respond within 2 business days.
 
-The fastest way to reach us:
+## Email
 
 **support@mrm777.win**
 
-## 💬 What You Can Contact Us About
+## How to Get the Fastest Help
 
-*   **Guide corrections** — Found an outdated step, a broken link, or a faster shortcut we missed? Tell us the level name and the section, and we will verify and update the guide.
-*   **Content suggestions** — Want a walkthrough for a Workshop level, or a deeper dive into a specific physics technique? Send us your request.
-*   **Cooperation & exchange** — Content creators and community sites are welcome to reach out for link exchanges or cross-promotion.
-*   **Copyright matters** — If you believe any content on this site infringes your rights, email us with the details and we will respond promptly. Human: Fall Flat ® and all related assets remain the property of No Brakes Games / Curve Digital; this is a non-commercial fan guide site.
-
-## ⏱️ Response Time
-
-We are a small fan team, so please allow up to 2 business days for a reply. For urgent corrections (factual errors in a walkthrough), put **[URGENT]** in the email subject line.
+- **Bug reports or rounding issues:** Include the tool URL, the exact inputs you entered, and your browser name (for example, Chrome on Windows or Safari on iOS).
+- **New tool requests:** Tell us what calculation or conversion you run frequently and which fields matter most.
+- **Privacy or legal inquiries:** Please include `[PRIVACY]` or `[LEGAL]` in your subject line.

@@ -1,0 +1,111 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="container">
+    <h1>Free Privacy-First Calculators, Image Tools &amp; Web Utilities</h1>
+    <p>Every calculator, image compressor, and developer utility on {{ .Site.Params.brandName }} runs 100% locally inside your browser — instant results, zero file uploads, and no account required.</p>
+    <div class="hero-search">
+      <input type="search" id="toolFilter" placeholder="Search tools (e.g., compound interest, image compressor, JSON, password)..." aria-label="Search tools">
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  {{ $tools := where .Site.RegularPages "Section" "tools" }}
+
+  <!-- Finance Tools -->
+  <section class="section" id="finance">
+    <div class="section-header">
+      <h2>Finance &amp; Money Calculators</h2>
+      <p>Clear formulas, amortization tables, and business pricing tools</p>
+    </div>
+    <div class="card-grid">
+      {{ range sort (where $tools "Params.category" "finance") "Weight" "asc" }}
+      <a class="card tool-item" href="{{ .RelPermalink }}" data-keywords="{{ lower .Title }} {{ lower .Params.description }} finance calculator">
+        <span class="card-tag finance">Finance</span>
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Params.description }}</p>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  <!-- Image & Media Tools -->
+  <section class="section" id="image">
+    <div class="section-header">
+      <h2>Privacy-First Image &amp; Media Tools</h2>
+      <p>Compress, resize, convert, and generate QR codes without uploading files</p>
+    </div>
+    <div class="card-grid">
+      {{ range sort (where $tools "Params.category" "image") "Weight" "asc" }}
+      <a class="card tool-item" href="{{ .RelPermalink }}" data-keywords="{{ lower .Title }} {{ lower .Params.description }} image media">
+        <span class="card-tag image">Image &amp; Media</span>
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Params.description }}</p>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  <!-- Dev & Text Tools -->
+  <section class="section" id="dev">
+    <div class="section-header">
+      <h2>Developer &amp; Text Productivity Utilities</h2>
+      <p>Fast browser tools for formatting, encoding, contrast checking, and everyday writing</p>
+    </div>
+    <div class="card-grid">
+      {{ range sort (where $tools "Params.category" "dev") "Weight" "asc" }}
+      <a class="card tool-item" href="{{ .RelPermalink }}" data-keywords="{{ lower .Title }} {{ lower .Params.description }} developer text">
+        <span class="card-tag dev">Dev &amp; Text</span>
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Params.description }}</p>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  <!-- In-Depth Reference Guides -->
+  <section class="section" id="guides">
+    <div class="section-header">
+      <h2>In-Depth Reference Guides</h2>
+      <p><a href="/guides/">Browse all guides →</a></p>
+    </div>
+    <div class="card-grid">
+      {{ range sort (where .Site.RegularPages "Section" "guides") "Date" "desc" }}
+      <a class="card" href="{{ .RelPermalink }}">
+        <span class="card-tag guide">Guide</span>
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Params.description }}</p>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  <!-- Trust & Methodology -->
+  <section class="section">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <h3>100% Client-Side Privacy</h3>
+        <p>Your images, JSON payloads, passwords, and financial numbers are processed directly in your browser's JavaScript engine and never sent to an external server.</p>
+      </div>
+      <div class="trust-item">
+        <h3>Transparent Formulas</h3>
+        <p>Every financial calculator and engineering converter documents the exact mathematical formula, rounding assumptions, and worked examples right below the tool.</p>
+      </div>
+      <div class="trust-item">
+        <h3>Zero Bloat, Instant Load</h3>
+        <p>No popups, no login walls, and no heavy tracking scripts — built with lightweight static HTML so every utility loads cleanly on desktop and mobile.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+document.getElementById('toolFilter').addEventListener('input', function(e) {
+  var q = e.target.value.trim().toLowerCase();
+  document.querySelectorAll('.tool-item').forEach(function(el) {
+    var hay = el.getAttribute('data-keywords') || '';
+    el.style.display = (!q || hay.indexOf(q) !== -1) ? 'flex' : 'none';
+  });
+});
+</script>
+{{ end }}

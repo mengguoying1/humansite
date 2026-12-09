@@ -1,31 +1,22 @@
 ---
-title: "Editorial Policy"
-description: "How Human: Fall Flat Guide Hub creates, verifies, and corrects content."
-date: 2026-09-28T00:00:00Z
-lastmod: 2026-09-28T00:00:00Z
+title: "Editorial & Accuracy Policy"
+description: "How MRM777 Tools verifies calculator formulas, tests browser utilities, and maintains editorial independence."
+date: 2026-12-09T00:00:00Z
+lastmod: 2026-12-09T00:00:00Z
 ---
-This page explains how content on this site is produced, checked, and corrected. It exists so readers can judge the reliability of a guide before relying on it.
 
-## What we cover
+Accuracy and clarity are the core standards behind every tool and guide published on **MRM777 Tools**.
 
-This is an independent fan reference site about *Human: Fall Flat*. Guides do not all include a recorded test date or game version. Unless a page explicitly states when and on which version a route was verified, treat its steps as unverified notes and confirm them in your own game.
+## 1. Formula Verification Standards
 
-## Sourcing hierarchy
+- **Financial calculators** are cross-checked against standard banking amortization and compounding formulas, and tested against known boundary inputs (such as 0% interest rates, large principals, and extra monthly payments).
+- **Technical utilities** follow published specifications including RFC 8259 (JSON), WCAG 2.1 relative luminance formulas (Color Contrast), and SI/IEC unit conversion standards.
+- **Security utilities** rely strictly on browser-native cryptographic randomness (`window.crypto.getRandomValues`) rather than pseudo-random `Math.random()`.
 
-1. **Official information.** Use developer materials for statements about official features, updates, and achievements.
-2. **Gameplay observations.** Clearly distinguish a route observation from an official fact and include a version/date when verified.
-3. **Community material.** Credit creators and link the original source when discussing another player's discovery.
+## 2. Editorial Independence
 
-## Correction policy
+Our guides and calculators are written independently of advertising. Displaying ads via Google AdSense never influences our formulas, recommendations, or technical explanations.
 
-* Factual errors are corrected in the article and logged on the [corrections page](/corrections/).
-* Each correction entry includes the original claim, the corrected information, and the date of the change.
-* Readers can report errors through the [contact page](/contact/) or by emailing `support@mrm777.win`.
+## 3. Corrections & Updates
 
-## Independence from advertising
-
-Editorial decisions are made independently of advertising. No guide, rating, or recommendation is influenced by whether a page carries ads. Sponsored or affiliate content, if ever published, will be clearly labeled.
-
-## Updates and versioning
-
-Guides are not automatically version-locked. A page should only claim a route was tested when its verification date and game version are recorded on that page.
+If you identify a calculation edge case, browser compatibility quirk, or outdated reference in any guide, please report it via our [Contact Page](/contact/) or email `support@mrm777.win`. Verified corrections are deployed promptly with an updated revision date.

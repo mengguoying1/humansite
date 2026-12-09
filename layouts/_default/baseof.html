@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Params.brandName }}{{ end }}</title>
+  {{- $desc := .Params.description | default .Site.Params.description -}}
+  <meta name="description" content="{{ $desc }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/app.css?v=20261209">
+
+  {{- /* Google AdSense */ -}}
+  <meta name="google-adsense-account" content="{{ .Site.Params.adsenseClient }}">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ .Site.Params.adsenseClient }}" crossorigin="anonymous"></script>
+
+  {{- /* Structured Data */ -}}
+  {{- if .IsHome }}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "{{ .Site.Params.brandName }}",
+    "url": "{{ .Site.BaseURL }}",
+    "description": "{{ $desc | replace "\"" "'" }}"
+  }
+  </script>
+  {{- else if eq .Section "tools" }}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "{{ .Title | replace "\"" "'" }}",
+        "url": "{{ .Permalink }}",
+        "description": "{{ $desc | replace "\"" "'" }}",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ .Site.BaseURL }}" },
+          { "@type": "ListItem", "position": 2, "name": "Tools", "item": "{{ "/tools/" | absURL }}" },
+          { "@type": "ListItem", "position": 3, "name": "{{ .Title | replace "\"" "'" }}", "item": "{{ .Permalink }}" }
+        ]
+      }
+    ]
+  }
+  </script>
+  {{- else if .IsPage }}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "{{ .Title | replace "\"" "'" }}",
+        "description": "{{ $desc | replace "\"" "'" }}",
+        "datePublished": "{{ .Date.Format "2006-01-02" }}",
+        "dateModified": "{{ .Lastmod.Format "2006-01-02" }}",
+        "author": { "@type": "Organization", "name": "{{ .Site.Params.brandName }} Editorial Team", "url": "{{ "/about/" | absURL }}" },
+        "publisher": { "@type": "Organization", "name": "{{ .Site.Params.brandName }}" },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ .Permalink }}" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ .Site.BaseURL }}" },
+          { "@type": "ListItem", "position": 2, "name": "{{ .Title | replace "\"" "'" }}", "item": "{{ .Permalink }}" }
+        ]
+      }
+    ]
+  }
+  </script>
+  {{- end }}
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-badge">M</span>
+        <span>{{ .Site.Params.brandName }}</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/tools/"{{ if eq .Section "tools" }} class="active"{{ end }}>All Tools</a>
+        <a href="/#finance">Finance</a>
+        <a href="/#image">Image &amp; Media</a>
+        <a href="/#dev">Dev &amp; Text</a>
+        <a href="/guides/"{{ if eq .Section "guides" }} class="active"{{ end }}>Guides</a>
+        <a href="/about/"{{ if eq .RelPermalink "/about/" }} class="active"{{ end }}>About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {{- block "main" . }}{{- end }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>{{ .Site.Params.brandName }}</h4>
+          <p style="margin:0; font-size:0.86rem;">Privacy-first browser calculators, image optimizers, and developer tools. Everything runs locally on your device.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Finance Calculators</h4>
+          <ul>
+            <li><a href="/tools/compound-interest-calculator/">Compound Interest Calculator</a></li>
+            <li><a href="/tools/mortgage-loan-calculator/">Mortgage &amp; Loan Calculator</a></li>
+            <li><a href="/tools/salary-to-hourly-calculator/">Salary to Hourly Converter</a></li>
+            <li><a href="/tools/percentage-margin-calculator/">Percentage &amp; Margin Calculator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Utilities</h4>
+          <ul>
+            <li><a href="/tools/image-compressor/">Image Compressor</a></li>
+            <li><a href="/tools/image-resizer-converter/">Image Resizer &amp; Converter</a></li>
+            <li><a href="/tools/json-formatter/">JSON Formatter &amp; Validator</a></li>
+            <li><a href="/tools/password-generator/">Strong Password Generator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company &amp; Policies</h4>
+          <ul>
+            <li><a href="/about/">About Us</a></li>
+            <li><a href="/editorial-policy/">Editorial &amp; Accuracy Policy</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Use</a></li>
+            <li><a href="/contact/">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; {{ now.Format "2006" }} {{ .Site.Params.brandName }} (mrm777.win). All rights reserved.</span>
+        <span>100% Client-Side Processing · No File Uploads</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

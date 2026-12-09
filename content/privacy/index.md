@@ -1,52 +1,40 @@
 ---
 title: "Privacy Policy"
-description: "Privacy policy for the Human: Fall Flat fan guide website."
-date: 2026-08-25T00:00:00Z
-layout: "single"
----
-**Effective Date:** September 28, 2026
-
-*Related policies: [Editorial Policy](/editorial-policy/) · [Corrections](/corrections/) · [About](/about/)*
-
-Welcome to the **Human: Fall Flat Walkthrough Portal** (accessible at `https://www.mrm777.win/`). This policy explains what information may be processed when you visit the site.
-
+description: "Privacy Policy for MRM777 Tools (mrm777.win), covering local browser processing, Google AdSense cookies, GDPR, and CCPA rights."
+date: 2026-12-09T00:00:00Z
+lastmod: 2026-12-09T00:00:00Z
 ---
 
-## 1. Information We Collect
+**Effective Date:** December 9, 2026
 
-### A. Log Data & Analytics
-The hosting provider may process technical request data, such as IP address, browser information, requested URLs, and timestamps, to deliver and protect the site. The exact data retained depends on the hosting provider's configuration.
+At **MRM777 Tools** (`https://www.mrm777.win/`), protecting visitor privacy is built directly into how our tools work. This Privacy Policy explains what information is (and is not) collected when you use our website.
 
-### B. Cookies and Web Beacons
-The site includes Google AdSense code. Google may use cookies or similar technologies when its code runs. The site does not currently use a separate first-party analytics service.
+## 1. Local Client-Side Processing Guarantee
 
----
+All interactive calculators, image compressors, image resizers, favicon generators, password generators, JSON formatters, and text tools on MRM777 Tools run **100% locally inside your web browser**. We do **not** upload, store, transmit, or log the files, images, passwords, or text inputs you enter into any tool on our servers.
 
-## 2. Google AdSense & Third-Party Advertising
+## 2. Server Log Data
 
-Google AdSense code is present on the site, but ad serving depends on Google's review and account status. Google may process information under its own privacy terms when the code loads.
+Like standard static websites, our hosting and DNS providers (GitHub Pages and Cloudflare) may process basic technical request logs — including IP address, browser user-agent, referring URL, and timestamps — strictly for security, DDoS protection, and content delivery.
 
-For information about Google's data use and advertising controls, see [Google's Privacy & Terms](https://policies.google.com/technologies/partner-sites) and [Ads Settings](https://myadcenter.google.com/).
+## 3. Google AdSense & Third-Party Advertising Cookies
 
----
+This website uses **Google AdSense** to support free access to our tools and guides.
 
-## 3. Third-Party Privacy Policies
+- Third-party vendors, including Google, use cookies (such as the DoubleClick / Google advertising cookie) to serve ads based on a user's prior visits to this website or other websites on the internet.
+- Google's use of advertising cookies enables it and its partners to serve ads to visitors based on their browsing activity.
+- Visitors may opt out of personalized advertising at any time by visiting [Google My Ad Center](https://myadcenter.google.com/) or learn how Google uses partner-site data at [Google Privacy & Terms](https://policies.google.com/technologies/partner-sites).
+- You may also disable cookies globally through your browser settings.
 
-External links may lead to websites governed by their own privacy policies. We do not control those sites.
+## 4. GDPR & CCPA Privacy Rights
 
----
+- **European Economic Area (GDPR):** You have the right to request access to, correction of, or deletion of any personal data you directly submit to us (such as via support email), and to opt out of personalized advertising cookies.
+- **California Residents (CCPA/CPRA):** We do not sell personal information collected from tool inputs. You may contact us at any time regarding privacy inquiries.
 
-## 4. Children's Information
+## 5. Children's Information
 
-Another priority is adding protection for children while using the internet. We encourage parents and guardians to observe, participate in, and/or monitor and guide their online activity.
+MRM777 Tools does not knowingly collect any personally identifiable information from children under the age of 13.
 
-Our website does not knowingly collect any Personal Identifiable Information from children under the age of 13.
+## 6. Contact Us
 
----
-
-## 5. Contact Us
-
-If you have additional questions or require more information about our Privacy Policy, do not hesitate to contact us.
-
-* **Website:** [Human: Fall Flat Walkthrough Portal](https://www.mrm777.win/)
-* **Contact Email:** `support@mrm777.win`
+If you have questions about this Privacy Policy, please contact us at **support@mrm777.win** or visit our [Contact Page](/contact/).
