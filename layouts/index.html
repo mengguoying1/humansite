@@ -31,6 +31,26 @@
     <div class="stat-tile"><div><div class="stat-num">&lt;100ms</div><div class="stat-lbl">Local Execution</div></div><span class="card-tag image">Fast</span></div>
   </div>
 
+  <!-- Featured Irresistible Spotlight Tools -->
+  {{ $featured := where $tools "Params.featured" true }}
+  {{ if gt (len $featured) 0 }}
+  <section class="section" id="featured">
+    <div class="section-header">
+      <h2>Featured — Try Right Now</h2>
+      <p>Our most popular interactive studios &amp; instant benchmarks</p>
+    </div>
+    <div class="card-grid">
+      {{ range sort $featured "Weight" "asc" }}
+      <a class="card" href="{{ .RelPermalink }}" style="border-color: color-mix(in srgb, var(--primary) 28%, transparent); background: linear-gradient(180deg, var(--primary-soft) 0%, var(--surface) 55%);">
+        <div class="card-top"><span class="card-tag {{ .Params.category }}">Featured</span><span class="card-arrow">→</span></div>
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Params.description }}</p>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
   <!-- Finance & Business Tools -->
   <section class="section cat-section" id="finance" data-section-cat="finance">
     <div class="section-header">
