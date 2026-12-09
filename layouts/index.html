@@ -1,27 +1,46 @@
 {{ define "main" }}
+{{ $tools := where .Site.RegularPages "Section" "tools" }}
+{{ $guides := where .Site.RegularPages "Section" "guides" }}
+
 <section class="hero">
   <div class="container">
-    <h1>Free Privacy-First Calculators, Image Tools &amp; Web Utilities</h1>
-    <p>Every calculator, image compressor, and developer utility on {{ .Site.Params.brandName }} runs 100% locally inside your browser — instant results, zero file uploads, and no account required.</p>
+    <div class="hero-pill"><span class="hero-dot"></span> 100% Local Browser Engine · Zero File Uploads</div>
+    <h1>Precision Calculators &amp; <span class="hero-gradient">Privacy-First Web Tools</span></h1>
+    <p>Financial planners, PDF invoice builder, client-side image optimizers, and developer utilities engineered to run instantaneously inside your browser — no signups, no cloud uploads.</p>
+
     <div class="hero-search">
-      <input type="search" id="toolFilter" placeholder="Search tools (e.g., compound interest, image compressor, JSON, password)..." aria-label="Search tools">
+      <input type="search" id="toolFilter" placeholder="Search 19+ free tools (invoice, FIRE, compound interest, WebP, JSON, BMI)..." aria-label="Search tools">
+      <span class="search-kbd">/</span>
+    </div>
+
+    <div class="filter-bar" role="tablist" aria-label="Filter tools by category">
+      <button type="button" class="filter-pill active" data-cat="all">All Tools ({{ len $tools }})</button>
+      <button type="button" class="filter-pill" data-cat="finance">Finance &amp; Business</button>
+      <button type="button" class="filter-pill" data-cat="image">Image &amp; Media</button>
+      <button type="button" class="filter-pill" data-cat="dev">Developer &amp; Text</button>
+      <button type="button" class="filter-pill" data-cat="health">Health &amp; Fitness</button>
     </div>
   </div>
 </section>
 
 <div class="container">
-  {{ $tools := where .Site.RegularPages "Section" "tools" }}
+  <div class="stats-strip">
+    <div class="stat-tile"><div><div class="stat-num">{{ len $tools }}</div><div class="stat-lbl">Interactive Utilities</div></div><span class="card-tag dev">Live</span></div>
+    <div class="stat-tile"><div><div class="stat-num">{{ len $guides }}</div><div class="stat-lbl">Reference Guides</div></div><span class="card-tag guide">Original</span></div>
+    <div class="stat-tile"><div><div class="stat-num">0 KB</div><div class="stat-lbl">Uploaded to Cloud</div></div><span class="card-tag finance">Private</span></div>
+    <div class="stat-tile"><div><div class="stat-num">&lt;100ms</div><div class="stat-lbl">Local Execution</div></div><span class="card-tag image">Fast</span></div>
+  </div>
 
-  <!-- Finance Tools -->
-  <section class="section" id="finance">
+  <!-- Finance & Business Tools -->
+  <section class="section cat-section" id="finance" data-section-cat="finance">
     <div class="section-header">
-      <h2>Finance &amp; Money Calculators</h2>
-      <p>Clear formulas, amortization tables, and business pricing tools</p>
+      <h2>Finance &amp; Business Calculators</h2>
+      <p>Interactive charts, amortization schedules, FIRE targets, and print-ready PDF invoices</p>
     </div>
     <div class="card-grid">
       {{ range sort (where $tools "Params.category" "finance") "Weight" "asc" }}
-      <a class="card tool-item" href="{{ .RelPermalink }}" data-keywords="{{ lower .Title }} {{ lower .Params.description }} finance calculator">
-        <span class="card-tag finance">Finance</span>
+      <a class="card tool-item" href="{{ .RelPermalink }}" data-cat="finance" data-keywords="{{ lower .Title }} {{ lower .Params.description }} finance business calculator">
+        <div class="card-top"><span class="card-tag finance">Finance</span><span class="card-arrow">→</span></div>
         <h3>{{ .Title }}</h3>
         <p>{{ .Params.description }}</p>
       </a>
@@ -30,15 +49,15 @@
   </section>
 
   <!-- Image & Media Tools -->
-  <section class="section" id="image">
+  <section class="section cat-section" id="image" data-section-cat="image">
     <div class="section-header">
       <h2>Privacy-First Image &amp; Media Tools</h2>
-      <p>Compress, resize, convert, and generate QR codes without uploading files</p>
+      <p>Compress, resize, convert formats, and build favicons strictly in local RAM</p>
     </div>
     <div class="card-grid">
       {{ range sort (where $tools "Params.category" "image") "Weight" "asc" }}
-      <a class="card tool-item" href="{{ .RelPermalink }}" data-keywords="{{ lower .Title }} {{ lower .Params.description }} image media">
-        <span class="card-tag image">Image &amp; Media</span>
+      <a class="card tool-item" href="{{ .RelPermalink }}" data-cat="image" data-keywords="{{ lower .Title }} {{ lower .Params.description }} image media webp png">
+        <div class="card-top"><span class="card-tag image">Image</span><span class="card-arrow">→</span></div>
         <h3>{{ .Title }}</h3>
         <p>{{ .Params.description }}</p>
       </a>
@@ -46,16 +65,36 @@
     </div>
   </section>
 
+  <!-- Health & Fitness Tools -->
+  {{ $healthTools := where $tools "Params.category" "health" }}
+  {{ if gt (len $healthTools) 0 }}
+  <section class="section cat-section" id="health" data-section-cat="health">
+    <div class="section-header">
+      <h2>Health &amp; Fitness Calculators</h2>
+      <p>Evidence-based Mifflin-St Jeor calorie, macro, and BMI estimators</p>
+    </div>
+    <div class="card-grid">
+      {{ range sort $healthTools "Weight" "asc" }}
+      <a class="card tool-item" href="{{ .RelPermalink }}" data-cat="health" data-keywords="{{ lower .Title }} {{ lower .Params.description }} health fitness bmi calorie tdee">
+        <div class="card-top"><span class="card-tag health">Health</span><span class="card-arrow">→</span></div>
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Params.description }}</p>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
   <!-- Dev & Text Tools -->
-  <section class="section" id="dev">
+  <section class="section cat-section" id="dev" data-section-cat="dev">
     <div class="section-header">
       <h2>Developer &amp; Text Productivity Utilities</h2>
-      <p>Fast browser tools for formatting, encoding, contrast checking, and everyday writing</p>
+      <p>Zero-latency formatting, Web Crypto passwords, WCAG contrast, and diff tools</p>
     </div>
     <div class="card-grid">
       {{ range sort (where $tools "Params.category" "dev") "Weight" "asc" }}
-      <a class="card tool-item" href="{{ .RelPermalink }}" data-keywords="{{ lower .Title }} {{ lower .Params.description }} developer text">
-        <span class="card-tag dev">Dev &amp; Text</span>
+      <a class="card tool-item" href="{{ .RelPermalink }}" data-cat="dev" data-keywords="{{ lower .Title }} {{ lower .Params.description }} developer text code">
+        <div class="card-top"><span class="card-tag dev">Dev &amp; Text</span><span class="card-arrow">→</span></div>
         <h3>{{ .Title }}</h3>
         <p>{{ .Params.description }}</p>
       </a>
@@ -67,12 +106,12 @@
   <section class="section" id="guides">
     <div class="section-header">
       <h2>In-Depth Reference Guides</h2>
-      <p><a href="/guides/">Browse all guides →</a></p>
+      <p><a href="/guides/">View all {{ len $guides }} guides →</a></p>
     </div>
     <div class="card-grid">
-      {{ range sort (where .Site.RegularPages "Section" "guides") "Date" "desc" }}
+      {{ range sort $guides "Date" "desc" }}
       <a class="card" href="{{ .RelPermalink }}">
-        <span class="card-tag guide">Guide</span>
+        <div class="card-top"><span class="card-tag guide">Guide</span><span class="card-arrow">→</span></div>
         <h3>{{ .Title }}</h3>
         <p>{{ .Params.description }}</p>
       </a>
@@ -80,32 +119,64 @@
     </div>
   </section>
 
-  <!-- Trust & Methodology -->
+  <!-- Trust & Architecture -->
   <section class="section">
     <div class="trust-grid">
       <div class="trust-item">
-        <h3>100% Client-Side Privacy</h3>
-        <p>Your images, JSON payloads, passwords, and financial numbers are processed directly in your browser's JavaScript engine and never sent to an external server.</p>
+        <h3>Client-Side Security Architecture</h3>
+        <p>Every tool executes inside your browser using native Canvas, Web Crypto, and standard JS engines — sensitive invoices, photos, and JSON payloads never touch a remote server.</p>
       </div>
       <div class="trust-item">
-        <h3>Transparent Formulas</h3>
-        <p>Every financial calculator and engineering converter documents the exact mathematical formula, rounding assumptions, and worked examples right below the tool.</p>
+        <h3>Audited Formulas &amp; Worked Examples</h3>
+        <p>We publish the exact mathematical equations, rounding rules, and real-world scenarios beneath every calculator so you always understand how results are derived.</p>
       </div>
       <div class="trust-item">
-        <h3>Zero Bloat, Instant Load</h3>
-        <p>No popups, no login walls, and no heavy tracking scripts — built with lightweight static HTML so every utility loads cleanly on desktop and mobile.</p>
+        <h3>Engineered for Instant Speed</h3>
+        <p>Static HTML, zero tracking bloat, responsive bento grids, and optional dark mode deliver fast performance across desktop and mobile devices.</p>
       </div>
     </div>
   </section>
 </div>
 
 <script>
-document.getElementById('toolFilter').addEventListener('input', function(e) {
-  var q = e.target.value.trim().toLowerCase();
-  document.querySelectorAll('.tool-item').forEach(function(el) {
-    var hay = el.getAttribute('data-keywords') || '';
-    el.style.display = (!q || hay.indexOf(q) !== -1) ? 'flex' : 'none';
+(function(){
+  var input = document.getElementById('toolFilter');
+  var pills = document.querySelectorAll('.filter-pill');
+  var activeCat = 'all';
+
+  function applyFilter() {
+    var q = input.value.trim().toLowerCase();
+    document.querySelectorAll('.cat-section').forEach(function(sec) {
+      var secCat = sec.getAttribute('data-section-cat');
+      var visibleInSec = 0;
+      sec.querySelectorAll('.tool-item').forEach(function(el) {
+        var hay = el.getAttribute('data-keywords') || '';
+        var catMatch = (activeCat === 'all' || secCat === activeCat);
+        var qMatch = (!q || hay.indexOf(q) !== -1);
+        var show = catMatch && qMatch;
+        el.style.display = show ? 'flex' : 'none';
+        if (show) visibleInSec++;
+      });
+      sec.style.display = visibleInSec > 0 ? 'block' : 'none';
+    });
+  }
+
+  input.addEventListener('input', applyFilter);
+  pills.forEach(function(p) {
+    p.addEventListener('click', function() {
+      pills.forEach(function(x) { x.classList.remove('active'); });
+      p.classList.add('active');
+      activeCat = p.getAttribute('data-cat');
+      applyFilter();
+    });
   });
-});
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === '/' && document.activeElement !== input && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+      e.preventDefault();
+      input.focus();
+    }
+  });
+})();
 </script>
 {{ end }}

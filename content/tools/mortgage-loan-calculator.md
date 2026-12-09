@@ -48,6 +48,16 @@ weight: 2
       <div class="result-value" id="ml-payoff">30 yrs</div>
     </div>
   </div>
+  <div class="chart-box">
+    <div style="display:flex; justify-content:space-between; font-size:0.82rem; font-weight:700; margin-bottom:0.45rem;">
+      <span id="ml-split-lbl">Principal vs. Total Interest Split</span>
+      <span id="ml-split-pct">-</span>
+    </div>
+    <div style="display:flex; height:14px; border-radius:999px; overflow:hidden; background:var(--surface-alt);">
+      <div id="ml-bar-p" style="background:var(--primary); width:50%; transition:width 0.25s;"></div>
+      <div id="ml-bar-i" style="background:var(--accent); width:50%; transition:width 0.25s;"></div>
+    </div>
+  </div>
   <div id="ml-savings" style="margin-top:1rem; font-size:0.93rem; color:var(--success); font-weight:600;"></div>
 </div>
 
@@ -79,9 +89,16 @@ weight: 2
     const baseSim = simulate(P, r, pmt, 0);
     const extraSim = simulate(P, r, pmt, extra);
 
+    const totalCost = P + extraSim.totalInt;
+    const pPct = totalCost > 0 ? (P / totalCost) * 100 : 100;
+    const iPct = 100 - pPct;
+    document.getElementById('ml-bar-p').style.width = pPct.toFixed(1) + '%';
+    document.getElementById('ml-bar-i').style.width = iPct.toFixed(1) + '%';
+    document.getElementById('ml-split-pct').textContent = 'Principal ' + pPct.toFixed(0) + '% · Interest ' + iPct.toFixed(0) + '%';
+
     document.getElementById('ml-monthly').textContent = fmt(pmt);
     document.getElementById('ml-interest').textContent = fmt(extraSim.totalInt);
-    document.getElementById('ml-total').textContent = fmt(P + extraSim.totalInt);
+    document.getElementById('ml-total').textContent = fmt(totalCost);
     const yrs = Math.floor(extraSim.months / 12);
     const remM = extraSim.months % 12;
     document.getElementById('ml-payoff').textContent = yrs + 'y ' + remM + 'm';

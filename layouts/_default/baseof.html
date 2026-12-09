@@ -15,7 +15,16 @@
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/css/app.css?v=20261209">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/app.css?v=20261209b">
+  <script>
+    (function(){
+      var t = localStorage.getItem('mrm-theme');
+      if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    })();
+  </script>
 
   {{- /* Google AdSense */ -}}
   <meta name="google-adsense-account" content="{{ .Site.Params.adsenseClient }}">
@@ -94,10 +103,11 @@
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="/tools/"{{ if eq .Section "tools" }} class="active"{{ end }}>All Tools</a>
         <a href="/#finance">Finance</a>
-        <a href="/#image">Image &amp; Media</a>
-        <a href="/#dev">Dev &amp; Text</a>
+        <a href="/#image">Image</a>
+        <a href="/#dev">Developer</a>
         <a href="/guides/"{{ if eq .Section "guides" }} class="active"{{ end }}>Guides</a>
         <a href="/about/"{{ if eq .RelPermalink "/about/" }} class="active"{{ end }}>About</a>
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle dark mode">Dark</button>
       </nav>
     </div>
   </header>
@@ -111,15 +121,16 @@
       <div class="footer-grid">
         <div class="footer-col">
           <h4>{{ .Site.Params.brandName }}</h4>
-          <p style="margin:0; font-size:0.86rem;">Privacy-first browser calculators, image optimizers, and developer tools. Everything runs locally on your device.</p>
+          <p style="margin:0; font-size:0.86rem;">Privacy-first browser calculators, PDF invoice generator, image optimizers, and developer tools. Runs 100% locally on your device.</p>
         </div>
         <div class="footer-col">
-          <h4>Finance Calculators</h4>
+          <h4>Finance &amp; Business</h4>
           <ul>
             <li><a href="/tools/compound-interest-calculator/">Compound Interest Calculator</a></li>
             <li><a href="/tools/mortgage-loan-calculator/">Mortgage &amp; Loan Calculator</a></li>
+            <li><a href="/tools/retirement-fire-calculator/">FIRE Retirement Calculator</a></li>
+            <li><a href="/tools/invoice-generator/">Free PDF Invoice Generator</a></li>
             <li><a href="/tools/salary-to-hourly-calculator/">Salary to Hourly Converter</a></li>
-            <li><a href="/tools/percentage-margin-calculator/">Percentage &amp; Margin Calculator</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -127,6 +138,7 @@
           <ul>
             <li><a href="/tools/image-compressor/">Image Compressor</a></li>
             <li><a href="/tools/image-resizer-converter/">Image Resizer &amp; Converter</a></li>
+            <li><a href="/tools/bmi-calorie-calculator/">BMI &amp; Calorie (TDEE) Calculator</a></li>
             <li><a href="/tools/json-formatter/">JSON Formatter &amp; Validator</a></li>
             <li><a href="/tools/password-generator/">Strong Password Generator</a></li>
           </ul>
@@ -144,9 +156,31 @@
       </div>
       <div class="footer-bottom">
         <span>&copy; {{ now.Format "2006" }} {{ .Site.Params.brandName }} (mrm777.win). All rights reserved.</span>
-        <span>100% Client-Side Processing · No File Uploads</span>
+        <span>100% Client-Side Processing · Zero Server Uploads</span>
       </div>
     </div>
   </footer>
+
+  <script>
+  (function(){
+    var btn = document.getElementById('themeToggle');
+    function sync() {
+      var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.textContent = isDark ? 'Light' : 'Dark';
+    }
+    btn.addEventListener('click', function(){
+      var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (isDark) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('mrm-theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('mrm-theme', 'dark');
+      }
+      sync();
+    });
+    sync();
+  })();
+  </script>
 </body>
 </html>

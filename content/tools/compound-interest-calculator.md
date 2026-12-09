@@ -57,6 +57,13 @@ weight: 1
       <div class="result-value" id="ci-share">0%</div>
     </div>
   </div>
+  <div class="chart-box">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem; font-size:0.82rem; font-weight:700;">
+      <span>Growth Curve: Principal vs. Compounded Interest</span>
+      <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--primary);margin-right:4px;"></span>Contributions <span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--accent);margin:0 4px 0 10px;"></span>Interest</span>
+    </div>
+    <div id="ci-chart" style="width:100%; overflow-x:auto;"></div>
+  </div>
   <div id="ci-table-wrap" style="margin-top:1.25rem; max-height:320px; overflow:auto;"></div>
 </div>
 
@@ -72,6 +79,7 @@ weight: 1
 
     let balance = P;
     let totalContrib = P;
+    const pts = [];
     let rows = '<table><thead><tr><th>Year</th><th>Total Contributed</th><th>Interest Earned</th><th>Ending Balance</th></tr></thead><tbody>';
     for (let y = 1; y <= Y; y++) {
       for (let m = 1; m <= 12; m++) {
@@ -88,6 +96,7 @@ weight: 1
         }
       }
       const earned = balance - totalContrib;
+      pts.push({ y, contrib: totalContrib, earned, total: balance });
       rows += '<tr><td>Year ' + y + '</td><td>' + fmt(totalContrib) + '</td><td>' + fmt(earned) + '</td><td><strong>' + fmt(balance) + '</strong></td></tr>';
     }
     rows += '</tbody></table>';
@@ -98,6 +107,26 @@ weight: 1
     document.getElementById('ci-interest').textContent = fmt(totalInt);
     document.getElementById('ci-share').textContent = share;
     document.getElementById('ci-table-wrap').innerHTML = rows;
+
+    // Render crisp SVG stacked bar chart
+    const maxVal = Math.max(1, balance);
+    const W = 680, H = 175, padB = 22, chartH = H - padB;
+    const barW = Math.max(6, Math.min(28, (W - 20) / pts.length - 4));
+    const step = (W - 20) / pts.length;
+    let svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%; height:auto; display:block;" role="img" aria-label="Compound interest growth chart">';
+    pts.forEach((p, idx) => {
+      const x = 10 + idx * step + (step - barW) / 2;
+      const hTot = (p.total / maxVal) * (chartH - 8);
+      const hCon = (p.contrib / maxVal) * (chartH - 8);
+      const hInt = Math.max(0, hTot - hCon);
+      svg += '<rect x="' + x.toFixed(1) + '" y="' + (chartH - hTot).toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + hInt.toFixed(1) + '" rx="2" fill="var(--accent)"/>';
+      svg += '<rect x="' + x.toFixed(1) + '" y="' + (chartH - hCon).toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + hCon.toFixed(1) + '" rx="2" fill="var(--primary)"/>';
+      if (pts.length <= 15 || idx === 0 || idx === pts.length - 1 || (idx + 1) % Math.ceil(pts.length / 8) === 0) {
+        svg += '<text x="' + (x + barW/2).toFixed(1) + '" y="' + (H - 5) + '" text-anchor="middle" font-size="10" fill="var(--text-muted)">Y' + p.y + '</text>';
+      }
+    });
+    svg += '</svg>';
+    document.getElementById('ci-chart').innerHTML = svg;
   }
   ['ci-principal','ci-monthly','ci-rate','ci-years','ci-freq'].forEach(id => {
     document.getElementById(id).addEventListener('input', calc);
