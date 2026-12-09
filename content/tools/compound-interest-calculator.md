@@ -37,6 +37,7 @@ weight: 1
   </div>
   <div class="btn-row">
     <button class="btn" id="ci-calc">Calculate Growth</button>
+    <button class="btn btn-secondary" id="ci-share">Copy Shareable Link</button>
     <button class="btn btn-secondary" id="ci-reset">Reset Defaults</button>
   </div>
   <div class="result-grid">
@@ -132,6 +133,27 @@ weight: 1
     document.getElementById(id).addEventListener('input', calc);
   });
   document.getElementById('ci-calc').addEventListener('click', calc);
+  document.getElementById('ci-share').addEventListener('click', function(){
+    const q = new URLSearchParams({
+      p: document.getElementById('ci-principal').value,
+      m: document.getElementById('ci-monthly').value,
+      r: document.getElementById('ci-rate').value,
+      y: document.getElementById('ci-years').value,
+      n: document.getElementById('ci-freq').value
+    });
+    const url = location.origin + location.pathname + '?' + q.toString();
+    navigator.clipboard.writeText(url);
+    this.textContent = 'Link Copied!';
+    setTimeout(() => { this.textContent = 'Copy Shareable Link'; }, 1800);
+  });
+  (function loadParams(){
+    const sp = new URLSearchParams(location.search);
+    if (sp.has('p')) document.getElementById('ci-principal').value = sp.get('p');
+    if (sp.has('m')) document.getElementById('ci-monthly').value = sp.get('m');
+    if (sp.has('r')) document.getElementById('ci-rate').value = sp.get('r');
+    if (sp.has('y')) document.getElementById('ci-years').value = sp.get('y');
+    if (sp.has('n')) document.getElementById('ci-freq').value = sp.get('n');
+  })();
   document.getElementById('ci-reset').addEventListener('click', function(){
     document.getElementById('ci-principal').value = 10000;
     document.getElementById('ci-monthly').value = 500;

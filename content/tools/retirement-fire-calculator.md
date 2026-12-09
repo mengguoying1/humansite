@@ -16,6 +16,9 @@ weight: 6
     <div class="field"><label for="fr-ret">Expected Real Return (% / yr)</label><input type="number" id="fr-ret" value="6.0" min="1" max="15" step="0.2"></div>
     <div class="field"><label for="fr-swr">Safe Withdrawal Rate (%)</label><input type="number" id="fr-swr" value="4.0" min="2" max="6" step="0.1"></div>
   </div>
+  <div class="btn-row">
+    <button type="button" class="btn btn-secondary" id="fr-share">Copy Shareable Plan Link</button>
+  </div>
   <div class="result-grid">
     <div class="result-card highlight"><div class="result-label">FIRE Target Number</div><div class="result-value" id="fr-target">$0</div></div>
     <div class="result-card highlight"><div class="result-label">Years to FIRE</div><div class="result-value" id="fr-years">-</div></div>
@@ -67,6 +70,23 @@ weight: 6
     document.getElementById('fr-bar').style.width = pct.toFixed(1) + '%';
   }
   ['fr-age','fr-port','fr-inc','fr-exp','fr-ret','fr-swr'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+  document.getElementById('fr-share').addEventListener('click', function(){
+    const q = new URLSearchParams({
+      age: document.getElementById('fr-age').value,
+      port: document.getElementById('fr-port').value,
+      inc: document.getElementById('fr-inc').value,
+      exp: document.getElementById('fr-exp').value,
+      ret: document.getElementById('fr-ret').value,
+      swr: document.getElementById('fr-swr').value
+    });
+    navigator.clipboard.writeText(location.origin + location.pathname + '?' + q.toString());
+    this.textContent = 'Plan Link Copied!';
+    setTimeout(() => { this.textContent = 'Copy Shareable Plan Link'; }, 1800);
+  });
+  (function(){
+    const sp = new URLSearchParams(location.search);
+    ['age','port','inc','exp','ret','swr'].forEach(k => { if (sp.has(k)) document.getElementById('fr-' + k).value = sp.get(k); });
+  })();
   calc();
 })();
 </script>
