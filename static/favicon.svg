@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mrm-bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="55%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="mrm-shine" x1="8" y1="6" x2="48" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#mrm-bg)"/>
+  <rect x="3" y="3" width="58" height="58" rx="15" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path d="M18 4 46 4C54 4 60 10 60 18L60 28C42 22 22 26 4 36L4 18C4 10 10 4 18 4Z" fill="url(#mrm-shine)"/>
+  <!-- Precision geometric M prism -->
+  <path d="M16 46V21.5C16 19.6 18.2 18.5 19.7 19.7L32 30.2L44.3 19.7C45.8 18.5 48 19.6 48 21.5V46" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Accent precision node -->
+  <circle cx="32" cy="43.5" r="3.4" fill="#38bdf8"/>
+  <circle cx="32" cy="43.5" r="1.6" fill="#ffffff"/>
+</svg>

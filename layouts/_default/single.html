@@ -1,0 +1,47 @@
+{{ define "main" }}
+{{ $isTool := eq .Section "tools" }}
+<header class="page-header">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      {{ if .Section }}
+        / <a href="/{{ .Section }}/">{{ .Section | title }}</a>
+      {{ end }}
+      / <span>{{ .Title }}</span>
+    </nav>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.description }}<p class="page-subtitle">{{ . }}</p>{{ end }}
+    <div class="page-meta">
+      {{ if not .Lastmod.IsZero }}<span>Updated: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "January 2, 2006" }}</time></span>{{ end }}
+      {{ if gt .ReadingTime 0 }}<span>· {{ .ReadingTime }} min read</span>{{ end }}
+      {{ if $isTool }}<span>· 100% Client-Side (No Uploads)</span>{{ end }}
+    </div>
+  </div>
+</header>
+
+<div class="{{ if $isTool }}tool-wrap{{ else }}content-wrap{{ end }}">
+  <article class="prose">
+    {{ .Content }}
+  </article>
+
+  {{ if or $isTool (eq .Section "guides") }}
+  <section class="related-box">
+    <h2>More Free Tools &amp; Guides</h2>
+    <div class="card-grid">
+      {{ $pool := where .Site.RegularPages "Section" .Section }}
+      {{ $shown := 0 }}
+      {{ range $pool }}
+        {{ if and (ne .RelPermalink $.RelPermalink) (lt $shown 3) }}
+          {{ $shown = add $shown 1 }}
+          <a class="card" href="{{ .RelPermalink }}">
+            {{ with .Params.category }}<span class="card-tag {{ . }}">{{ . }}</span>{{ else }}<span class="card-tag guide">Guide</span>{{ end }}
+            <h3>{{ .Title }}</h3>
+            <p>{{ .Params.description }}</p>
+          </a>
+        {{ end }}
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+</div>
+{{ end }}

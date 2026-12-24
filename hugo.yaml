@@ -1,0 +1,21 @@
+baseURL: "https://www.mrm777.win/"
+locale: "en-us"
+title: "MRM777 Tools — Free Privacy-First Calculators & Web Utilities"
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+disableKinds: ["taxonomy", "term", "RSS"]
+
+params:
+  brandName: "MRM777 Tools"
+  tagline: "Fast, free, privacy-first browser calculators, image optimizers, and developer utilities."
+  description: "Free online financial calculators, client-side image compressors, and developer tools that run 100% locally in your browser with zero file uploads."
+  email: "support@mrm777.win"
+  adsenseClient: "ca-pub-5803262792097019"
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
