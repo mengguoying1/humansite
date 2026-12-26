@@ -2,9 +2,16 @@
 title: "JSON Formatter, Validator & Minifier"
 description: "Format, pretty-print, validate, and minify JSON locally in your browser with instant syntax error detection and one-click copy."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "dev"
 weight: 8
+faqs:
+  - q: "Is it safe to paste private API responses or config files here?"
+    a: "Yes. Formatting, minifying, and syntax validation run 100% inside your browser's native `JSON.parse` / `JSON.stringify` engine with zero network transmission."
+  - q: "Why does my JavaScript object fail validation?"
+    a: "JSON (RFC 8259) is stricter than JavaScript: all keys and strings must use double quotes (`\"`), trailing commas are forbidden, and comments (`//`) are not allowed."
+  - q: "How do I compare two formatted JSON files quickly?"
+    a: "Prettify both payloads here with 2-space indentation, then paste them into our Text Diff Checker to highlight every added, removed, or changed key."
 ---
 
 <div class="tool-box">
@@ -64,3 +71,12 @@ API responses, webhook payloads, and configuration files frequently contain bear
 - **Comments:** Standard RFC 8259 JSON does not allow `//` or `/* */` comments.
 
 Need to debug a tricky parser failure? Read our [10 Most Common JSON Syntax Errors Guide](/guides/json-syntax-errors-fix/).
+
+## Quick Checklist When JSON Fails to Parse
+
+1. **Remove trailing commas** after the last key in an object or last item in an array.
+2. **Switch single quotes (`'`) to double quotes (`"`)** on all keys and string values.
+3. **Escape backslashes** in Windows paths (`C:\Users\...`) and remove raw multi-line breaks inside strings.
+4. **Check for HTML error responses:** If the error says `Unexpected token <`, your API returned an HTML 404/502 error page rather than JSON.
+
+Walk through all 7 common bugs with real before/after fixes in our [How to Fix Common JSON Syntax Errors Guide](/guides/json-syntax-errors-fix/).

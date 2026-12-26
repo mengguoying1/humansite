@@ -2,9 +2,16 @@
 title: "Free Invoice Generator (Print-Ready PDF)"
 description: "Create clean, professional freelancer and small business invoices with automatic tax, discounts, and 1-click PDF export — 100% locally in your browser."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "finance"
 weight: 5
+faqs:
+  - q: "Does this invoice generator add a watermark or logo to my PDF?"
+    a: "Never. Your exported PDF is completely clean, print-ready (`@media print` optimized), and free for unlimited commercial client billing."
+  - q: "Are my client names, tax IDs, and line items stored on a server?"
+    a: "No. Everything stays strictly inside your local browser tab — once you close or refresh the page, nothing is sent to any cloud database."
+  - q: "How do I save the invoice as a crisp PDF file?"
+    a: "Click **Print / Save as PDF**, set Destination to **Save as PDF**, enable **Background graphics** if you want subtle header shading, and turn off browser Headers/Footers in the print dialog."
 ---
 
 <div class="tool-box">
@@ -162,3 +169,11 @@ To get paid on time and keep clean bookkeeping records, every invoice should inc
 - Itemized **descriptions, quantities, and unit rates** rather than a single vague lump sum.
 
 Read our full [Freelancer Invoicing & Payment Terms Guide](/guides/how-to-create-professional-invoice/) to avoid late payments.
+
+## Clean PDF Export Checklist
+
+1. **Verify the exact Due Date:** Spell out the calendar due date right next to your payment terms (e.g., `Net 15 — Due Jan 10, 2027`) so accounts payable puts you in the right check run.
+2. **Disable browser print headers/footers:** In Chrome or Edge's Print dialog, uncheck **Headers and footers** so the page URL and timestamp don't appear in the margins.
+3. **Name the file clearly:** Save as `INV-2027-001-YourName-Client.pdf` so finance teams can archive it without renaming.
+
+Read our full checklist on getting freelance and agency bills paid faster in [How to Create a Professional Invoice](/guides/how-to-create-professional-invoice/).

@@ -2,10 +2,17 @@
 title: "Passport, Visa & ID Photo Cropper + 4×6 Printable Sheet Maker"
 description: "Crop your real photo to exact US Passport (2x2 in), Schengen/UK (35x45mm), or 1-inch/2-inch ID dimensions and export a 300 DPI 4x6 printable sheet — 100% locally."
 date: 2026-12-10T00:00:00Z
-lastmod: 2026-12-10T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "image"
 featured: true
 weight: 3
+faqs:
+  - q: "Does this tool output true 300 DPI dimensions for printing?"
+    a: "Yes. US 2×2 inch exports at exact `600 × 600 px`, Schengen 35×45 mm at `413 × 531 px`, and China 1-inch/2-inch presets at exact 300 DPI pixel grids — plus a ready-to-print 4×6 inch (`1200 × 1800 px`) 6-up/8-up collage sheet."
+  - q: "What if the online visa portal rejects files over 200 KB?"
+    a: "After cropping your ID photo here, run the exported JPEG through our [Image Compressor](/tools/image-compressor/) and click **Under 200 KB** (or **Under 100 KB**) to hit the portal limit without cropping again."
+  - q: "Is my face photo sent to any AI cloud server?"
+    a: "Never. Cropping, alignment guides, and 4×6 sheet tiling execute 100% locally via HTML5 Canvas."
 ---
 
 <div class="tool-box">

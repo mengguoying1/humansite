@@ -2,10 +2,17 @@
 title: "CSS Glassmorphism & Mesh Gradient Studio"
 description: "Design frosted glassmorphism UI cards interactively with live blur, opacity, saturation, and gradient controls — 1-click production CSS copy."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "dev"
 featured: true
 weight: 4
+faqs:
+  - q: "Why doesn't backdrop-filter blur show up in my CSS?"
+    a: "Two common reasons: either the element's background is 100% opaque (use `rgba(...)` with alpha between `0.12` and `0.35`), or Safari requires the `-webkit-backdrop-filter` prefix alongside standard `backdrop-filter`."
+  - q: "Does backdrop-filter hurt scrolling performance on mobile?"
+    a: "Stacking 15+ full-screen blurred cards with large blur radii (`> 30px`) can drop frame rates on older phones. Keep blur values between `10px` and `20px` and reserve glassmorphism for headers, modals, and hero cards."
+  - q: "How do I keep text readable on top of frosted glass?"
+    a: "Test the brightest spot behind your card and ensure the text-to-scrim ratio passes at least 4.5:1 AA using our WCAG Color Contrast Checker."
 ---
 
 <div class="tool-box">
@@ -92,3 +99,16 @@ weight: 4
 - **Always pair translucent surfaces with crisp 1px light borders** (`rgba(255, 255, 255, 0.25)`) to mimic the physical light edge of frosted glass.
 - **Include `-webkit-backdrop-filter`** for full Safari and iOS compatibility.
 - **Verify text contrast** on busy backgrounds using our [WCAG Color Contrast Checker](/tools/color-contrast-checker/).
+
+## Anatomy of Clean Glassmorphism CSS
+
+Believable frosted glass relies on four subtle layers working together — not just cranking `blur()` to maximum:
+
+1. **Translucent tint (`background: rgba(...)`):** Keep opacity between `0.12` and `0.28` on dark gradients, or `0.55` to `0.75` on light surfaces so underlying shapes stay softly visible.
+2. **Real-time backdrop blur (`backdrop-filter: blur(14px)`):** Always include `-webkit-backdrop-filter` right above it for full Safari and iOS WebKit compatibility.
+3. **Specular 1px edge highlight (`border: 1px solid rgba(255,255,255,0.22)`):** This hairline rim catches light like cut glass and separates the card from noisy backgrounds.
+4. **Soft ambient drop shadow:** A wide, low-opacity shadow (`0 12px 32px rgba(0,0,0,0.18)`) lifts the pane off the background without looking muddy.
+
+## Accessibility & Browser Fallback Tip
+
+Always wrap glass panels in a readable base fallback for browsers with reduced transparency enabled (`@media (prefers-reduced-transparency: reduce)`), and verify that foreground text clears WCAG AA **4.5:1** with our [WCAG Color Contrast Checker](/tools/color-contrast-checker/) and [WCAG Contrast Guide](/guides/wcag-color-contrast-guide/).

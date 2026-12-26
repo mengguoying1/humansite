@@ -2,9 +2,16 @@
 title: "Image Compressor (JPG, PNG, WebP + Compress to 50KB / 100KB / 200KB)"
 description: "Compress JPG, PNG, and WebP images right inside your browser or auto-compress under 50KB, 100KB, 200KB, or 500KB — 100% private with zero file uploads."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "image"
 weight: 5
+faqs:
+  - q: "How does the 'Under 100 KB / 200 KB' auto-fit work without ruining the image?"
+    a: "Our local engine runs a fast binary search over encoder quality (`12%`–`94%`) and only scales down oversized dimensions if quality alone cannot meet your byte cap — guaranteeing the sharpest image that stays strictly under the portal's limit."
+  - q: "Why did PNG compression not shrink my photograph?"
+    a: "PNG is strictly lossless and cannot drop photographic noise. Switch the Output Format dropdown to **JPEG** (for visa/exam portals) or **WebP** (for websites) before hitting an auto-fit KB button."
+  - q: "Are my passport photos or documents uploaded anywhere?"
+    a: "No. Decoding, canvas scaling, and binary-search encoding run 100% locally in your browser's RAM."
 ---
 
 <div class="tool-box">

@@ -2,9 +2,16 @@
 title: "Image Resizer & Format Converter"
 description: "Resize images to exact pixel dimensions with aspect-ratio lock and convert between WebP, PNG, and JPG locally in your browser."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "image"
 weight: 6
+faqs:
+  - q: "Will resizing an image distort its proportions?"
+    a: "Not when **Lock Aspect Ratio** is enabled — entering a new width automatically computes the exact proportional height so portraits and product photos never look stretched."
+  - q: "What happens to transparent PNG backgrounds when converting to JPEG?"
+    a: "JPEG does not support alpha transparency. This converter fills transparent pixels with clean solid white (`#FFFFFF`) instead of turning them black."
+  - q: "Should I resize before or after compressing?"
+    a: "Always **resize dimensions first**. Shrinking a 4000px phone photo down to 1400px cuts 88% of raw pixels before compression even runs."
 ---
 
 <div class="tool-box">
@@ -154,3 +161,15 @@ weight: 6
 - **Always scale down, not up:** Enlarging a 400 px thumbnail to 1600 px makes pixels blurry. Start from the highest-resolution source available.
 - **Keep Aspect Ratio locked** unless you intentionally want to stretch the image into a fixed social card.
 - Need smaller file size without changing dimensions? Pair this with our [Image Compressor](/tools/image-compressor/).
+
+## Common Target Pixel Dimensions (Cheat Sheet)
+
+| Destination | Recommended Size (px) | Preferred Format |
+| :--- | :--- | :--- |
+| **Blog Hero / Article Image** | `1200 – 1600 px` wide | WebP (80% quality) |
+| **OpenGraph / Social Share Card** | `1200 × 630 px` | PNG or WebP |
+| **YouTube Thumbnail** | `1280 × 720 px` (16:9) | JPG or PNG (< 2 MB) |
+| **E-Commerce Square Product** | `1000 × 1000 px` (1:1) | WebP or JPG |
+| **Avatar / Profile Picture** | `400 × 400 px` | PNG or WebP |
+
+Need to hit a strict government or form file-size cap (like under 100 KB or 200 KB)? Use our [Image Compressor (Auto-Fit Target KB)](/tools/image-compressor/) or read our [WebP vs. PNG vs. JPG Benchmark Guide](/guides/webp-vs-png-vs-jpg/).

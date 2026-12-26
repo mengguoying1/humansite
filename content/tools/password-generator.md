@@ -2,9 +2,16 @@
 title: "Strong Password & Passphrase Generator"
 description: "Generate cryptographically random passwords locally using window.crypto with live entropy calculation and strength ratings."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "dev"
 weight: 9
+faqs:
+  - q: "How does this generator guarantee true randomness?"
+    a: "It calls your browser's `window.crypto.getRandomValues()` API, which reads cryptographically secure entropy directly from your operating system (CSPRNG) — never predictable `Math.random()`."
+  - q: "How long should a strong password be in 2026?"
+    a: "Use at least **16 random characters** (~105 bits of entropy) for important accounts (email, banking, cloud consoles, SSH), and store them in a password manager so you never reuse a password across two sites."
+  - q: "Why is there an option to exclude ambiguous characters?"
+    a: "Characters like `l`, `1`, `I`, `0`, and `O` look nearly identical in many fonts — excluding them saves frustration when typing a Wi-Fi or server password manually."
 ---
 
 <div class="tool-box">
@@ -96,3 +103,13 @@ Weak online generators rely on `Math.random()`, which is predictable and not des
 - **12 characters** (mixed case + numbers + symbols) ≈ 78 bits of entropy — fine for low-risk logins.
 - **16–20 characters** ≈ 105–130 bits of entropy — recommended baseline for email, banking, and password manager vaults.
 - **Never reuse passwords across sites:** Credential-stuffing attacks test leaked email/password pairs automatically across thousands of websites. Read our full [Password Security Guide](/guides/password-security-guide/) for best practices.
+
+## Entropy Quick Reference
+
+Password resistance against offline GPU cracking grows exponentially with length (`Entropy = Length × log2(Pool Size)`):
+
+- **12 random characters** (upper + lower + digits + symbols): `~78 bits` — strong minimum baseline.
+- **16 random characters**: `~105 bits` — effectively uncrackable by brute force.
+- **20+ random characters**: `~131 bits` — ideal for API secrets, database keys, and encryption passphrases.
+
+Learn why length crushes clever symbol substitutions and why NIST retired 90-day password resets in our [Password Security Guide](/guides/password-security-guide/).

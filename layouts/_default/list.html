@@ -4,20 +4,23 @@
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="/">Home</a> / <span>{{ .Title }}</span>
     </nav>
-    <h1>{{ .Title }}</h1>
+    <h1>{{ .Title }} ({{ len .Pages }})</h1>
     {{ with .Params.description }}<p class="page-subtitle">{{ . }}</p>{{ end }}
   </div>
 </header>
 
 <div class="container section">
   {{ with .Content }}
-  <div class="prose" style="max-width:780px; margin-bottom:2rem;">{{ . }}</div>
+  <div class="prose" style="max-width:820px; margin-bottom:2rem;">{{ . }}</div>
   {{ end }}
 
   <div class="card-grid">
     {{ range sort .Pages "Weight" "asc" }}
     <a class="card" href="{{ .RelPermalink }}">
-      {{ with .Params.category }}<span class="card-tag {{ . }}">{{ . }}</span>{{ else }}<span class="card-tag guide">{{ $.Title }}</span>{{ end }}
+      <div class="card-top">
+        {{ with .Params.category }}<span class="card-tag {{ . }}">{{ . }}</span>{{ else }}<span class="card-tag guide">Guide</span>{{ end }}
+        <span class="card-arrow">→</span>
+      </div>
       <h3>{{ .Title }}</h3>
       <p>{{ .Params.description }}</p>
     </a>

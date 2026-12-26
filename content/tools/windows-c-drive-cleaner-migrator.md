@@ -2,10 +2,17 @@
 title: "Windows C: Drive Cleanup & Folder Migration Script Generator"
 description: "Safely free 20-80 GB on your Windows 10/11 C: drive: generate audited PowerShell scripts to clear junk caches and seamlessly move heavy folders (Downloads, AI models, WSL2, App caches) to D: or E: using NTFS junctions."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "dev"
 featured: true
 weight: 2
+faqs:
+  - q: "Why generate a PowerShell script instead of offering a downloadable .exe cleaner?"
+    a: "Compiled `.exe` cleaners are black boxes that often bundle adware or delete files silently. A plain-text `.ps1` script lets you inspect every single line, run in **Dry-Run preview mode** first, and audit exactly what moves."
+  - q: "Will moving folders with mklink /J break WeChat, Steam, or CapCut?"
+    a: "No. An NTFS Directory Junction is transparent to Windows and applications — the app still reads `C:\\Users\\...` while the actual gigabytes live on `D:` or `F:`. See our [Windows C: Drive Cleanup & Migration Guide](/guides/windows-c-drive-cleanup-migration-guide/) for full steps."
+  - q: "What if PowerShell blocks running a local .ps1 script?"
+    a: "Windows defaults to Restricted execution policy. Run the script safely for a single session with `powershell -ExecutionPolicy Bypass -File .\\mrm777-c-drive-tool.ps1` from an Administrator terminal."
 ---
 
 <div class="tool-box">

@@ -2,10 +2,17 @@
 title: "Online Mic, Webcam, Monitor Hz & Keyboard Tester"
 description: "Test your microphone (live waveform + playback), webcam resolution, monitor refresh rate (Hz) & dead pixels, and keyboard keys 100% locally in your browser."
 date: 2026-12-10T00:00:00Z
-lastmod: 2026-12-10T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "dev"
 featured: true
 weight: 1
+faqs:
+  - q: "Why does my browser ask for microphone or camera permission?"
+    a: "Web browsers block sites from reading hardware devices unless you click Allow. Your audio and video streams stay strictly inside your local browser tab (`MediaDevices.getUserMedia`) and are never recorded or sent over the network."
+  - q: "How do I spot dead or stuck pixels during the monitor test?"
+    a: "Click Fullscreen and cycle through pure Red, Green, Blue, White, and Black. A dead pixel stays permanently black on white/color screens; a stuck pixel glows a single color on black."
+  - q: "Why does the Hz estimator fluctuate slightly?"
+    a: "Browser `requestAnimationFrame` timestamps can jitter if background tabs or battery-saver mode throttle frame pacing. Close heavy tabs and keep the laptop plugged in for an accurate 60Hz / 120Hz / 144Hz reading."
 ---
 
 <div class="tool-box">

@@ -2,9 +2,16 @@
 title: "Percentage, Discount & Profit Margin Calculator"
 description: "All-in-one percentage calculator for percentage of a number, percent increase/decrease, retail discounts, and gross profit margin vs. markup."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "finance"
 weight: 4
+faqs:
+  - q: "What is the quickest way to convert a desired profit margin into a selling price?"
+    a: "Divide your unit cost by `(1 − Target Margin)`. For example, to earn a **40% gross margin** on a `$60` product, calculate `$60 ÷ (1 − 0.40) = $100`."
+  - q: "Why is a 50% markup only a 33.3% profit margin?"
+    a: "Because markup divides profit (`$50`) by cost (`$100`), while margin divides that same `$50` profit by the final selling price (`$150`)."
+  - q: "How do I calculate percentage increase vs. percentage change?"
+    a: "Subtract the old value from the new value, divide by the old value, and multiply by 100: `((New − Old) ÷ Old) × 100%`."
 ---
 
 <div class="tool-box">
@@ -97,3 +104,12 @@ For example, if an item costs **$40** and sells for **$65**:
 - Your **profit margin** is `$25 ÷ $65 = 38.46%`.
 
 Notice that **margin is always lower than markup** (and can never exceed 100%). If you want a true 50% gross margin on a $40 product, you need a **100% markup** (selling price = $80). For a full reference chart of margin-to-markup conversions, read our [Gross Profit Margin vs. Markup Pricing Guide](/guides/profit-margin-vs-markup/).
+
+## Essential Business Percentage Formulas
+
+- **Gross Profit Margin:** `(Price − Cost) ÷ Price × 100%`
+- **Markup on Cost:** `(Price − Cost) ÷ Cost × 100%`
+- **Target Margin Pricing:** `Price = Cost ÷ (1 − Target Margin)`
+- **Percentage Change:** `(New − Old) ÷ Old × 100%`
+
+Remember that **discounts come 100% out of profit**, not cost — a 10% promo code on a 30%-margin product cuts your profit by a full third. Read our full conversion table and discount breakeven math in the [Profit Margin vs. Markup Guide](/guides/profit-margin-vs-markup/).

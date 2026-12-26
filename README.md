@@ -15,9 +15,11 @@
 
 ---
 
-## Included Tools (28)
+## Included Tools (30)
 
 ### Featured & Hardware / Privacy Utilities
+- [Local PDF Merger, Splitter & Page Extractor](https://www.mrm777.win/tools/pdf-merge-split/) — Merge PDFs & JPG/PNG scans, extract custom page ranges (`1-3, 5`), rotate sideways scans, or reverse page order strictly in browser RAM.
+- [Permanent Static QR Code & Wi-Fi QR Studio](https://www.mrm777.win/tools/qr-code-generator/) — Non-expiring static QR codes for URLs, Wi-Fi logins, vCards, and email with live contrast checks and Vector SVG / HD PNG downloads.
 - [Online Mic, Webcam, Screen & Keyboard Tester](https://www.mrm777.win/tools/hardware-mic-camera-screen-test/) — Live audio waveform & 4s loopback playback, webcam resolution test, monitor Hz & dead-pixel cycler, keyboard rollover test.
 - [Image Privacy Redact & EXIF Stripper](https://www.mrm777.win/tools/image-privacy-redact-exif/) — Paste or drag any image to paint mosaic/blur/blackout redactions and strip GPS/camera EXIF metadata locally.
 - [Passport & ID Photo Maker](https://www.mrm777.win/tools/passport-id-photo-maker/) — Deterministic 300 DPI cropper for US 2×2 in, Schengen 35×45 mm, and 1-inch/2-inch IDs, plus printable 4×6" sheets.
@@ -55,10 +57,12 @@
 
 ---
 
-## Editorial Guides (8)
+## Editorial Guides (10)
 
 Practical, reference-backed documentation accompanying the tools:
 
+- [How to Remove EXIF GPS Metadata & Redact Sensitive Screenshots Safely](https://www.mrm777.win/guides/exif-privacy-redaction-guide/)
+- [Windows 11 C: Drive Full? Safe Cleanup & Lossless Folder Migration (mklink /J)](https://www.mrm777.win/guides/windows-c-drive-cleanup-migration-guide/)
 - [Compound Interest Explained](https://www.mrm777.win/guides/compound-interest-explained/)
 - [The FIRE 4% Rule Guide](https://www.mrm777.win/guides/fire-retirement-4-percent-rule/)
 - [Profit Margin vs. Markup](https://www.mrm777.win/guides/profit-margin-vs-markup/)

@@ -2,9 +2,16 @@
 title: "Mortgage & Loan Payment Calculator"
 description: "Estimate monthly mortgage or loan payments, total interest cost, and how much time and money extra monthly principal payments save."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "finance"
 weight: 2
+faqs:
+  - q: "How does an extra $200/month principal payment save tens of thousands in interest?"
+    a: "Every extra dollar applied directly to principal permanently reduces the balance that accrues interest in every single remaining month — shaving years off the tail of a 30-year amortization schedule."
+  - q: "Does this calculator include property taxes, PMI, and homeowners insurance?"
+    a: "The core payment calculates Principal & Interest (P&I) using standard fixed-rate amortization. Remember to add monthly property tax, insurance, HOA dues, and PMI (if down payment is under 20%) to estimate total escrow cash outflow."
+  - q: "Is a 15-year mortgage always better than a 30-year mortgage?"
+    a: "A 15-year loan carries a lower interest rate and far less total interest, but locks you into a higher mandatory monthly payment. Taking a 30-year loan and voluntarily paying extra toward principal gives you flexibility during emergencies."
 ---
 
 <div class="tool-box">

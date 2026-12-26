@@ -2,10 +2,17 @@
 title: "Real Hourly Wage & Commute Cost Calculator (What Do You Actually Earn?)"
 description: "Discover your TRUE hourly wage after taxes, daily commute time, unpaid overtime, and work-related expenses — plus how many hours of your life go to commuting."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "finance"
 featured: true
 weight: 2
+faqs:
+  - q: "Why is my real hourly wage so much lower than Salary ÷ 2,080?"
+    a: "Dividing gross salary by 2,080 ignores income/payroll taxes, unpaid commute hours, unpaid overtime, work wardrobe/lunch expenses, and fuel or transit costs. Once you subtract real work costs from net pay and divide by total work-consumed hours, many jobs drop 30%–45%."
+  - q: "How does the Remote Work simulator help compare job offers?"
+    a: "A $95,000 remote role with zero commute often pays a **higher real hourly wage** than a $115,000 in-office offer requiring 90 minutes of daily commuting plus parking and gas."
+  - q: "Should I include employer 401(k) match or bonuses?"
+    a: "Include guaranteed annual bonuses in gross compensation if they are reliable; keep variable equity separate so you don't overestimate baseline cash flow."
 ---
 
 <div class="tool-box">
@@ -94,3 +101,16 @@ Imagine choosing between two job offers:
 On paper, Job B pays $10,000 more. In reality, once you subtract taxes on that extra $10k, pay $4,800/year in commuting costs, and give up **250 extra unpaid hours per year** sitting in traffic, Job B often yields a **lower true hourly wage** than Job A.
 
 Use the **Simulate Full Remote** button above to compare remote vs. hybrid vs. in-office offers objectively before signing your next contract.
+
+## The Real Hourly Wage Formula
+
+`	ext
+Real Hourly Wage = (Net After-Tax Income - Annual Work Costs) / (Paid Hours + Unpaid Overtime + Commute & Prep Hours)
+`
+
+### Eye-Opening Comparison: Remote vs. 1-Hour Commute
+Consider a **$90,000/year** job (25% effective tax → `$67,500` net):
+- **Headline rate (`÷ 2,080`):** `$43.27 / hr`
+- **With 1.5 hrs/day commute + $350/mo fuel/parking/lunches:** Net cash drops to `$63,300` across `2,375` total work-consumed hours → **$26.65 / hr real pay** (a **38% drop**).
+
+Want to see how converting commute savings into investments pulls your retirement date forward? Plug the monthly savings into our [FIRE Retirement Calculator](/tools/retirement-fire-calculator/) or [Salary to Hourly Calculator](/tools/salary-to-hourly-calculator/).

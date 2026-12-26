@@ -2,9 +2,16 @@
 title: "FIRE & Retirement Independence Calculator"
 description: "Calculate your FIRE target number (25x rule), savings rate, and exact years to financial independence based on spending and investment returns."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "finance"
 weight: 6
+faqs:
+  - q: "How is the FIRE Target Number calculated?"
+    a: "Your target portfolio equals `Annual Retirement Spending ÷ Safe Withdrawal Rate`. At the classic 4% withdrawal rate, that is `Annual Spending × 25`. At a more conservative 3.5% rate for 40+ year retirements, it is `Annual Spending × 28.6`."
+  - q: "Should I use nominal (9%) or real inflation-adjusted (6%) returns?"
+    a: "Use **real (inflation-adjusted) returns** — typically `5.5%` to `7%` for a diversified equity-heavy portfolio — so your projected FIRE target stays expressed in today's dollars rather than inflated future dollars."
+  - q: "Can I share my FIRE scenario with a partner?"
+    a: "Yes. Click **Copy Shareable Link** to encode your inputs directly into the URL query string — no account or cloud database required."
 ---
 
 <div class="tool-box">
@@ -96,3 +103,21 @@ weight: 6
 In Financial Independence, Retire Early (**FIRE**) math, cutting $5,000 from annual living expenses helps twice: it increases your annual savings by $5,000 **and** reduces your 25× FIRE target by **$125,000**.
 
 Read our deep dive into [The 4% Rule & FIRE Retirement Planning](/guides/fire-retirement-4-percent-rule/) to see how inflation and sequence-of-returns risk affect early retirement.
+
+## How the FIRE Math Works Behind the Scenes
+
+Financial Independence happens the moment your invested portfolio can cover your annual living expenses indefinitely without requiring active paycheck income:
+
+`	ext
+FIRE Target = Annual Expenses / Safe Withdrawal Rate (SWR)
+`
+
+Every dollar you cut from recurring annual spending pulls your retirement date closer from **both sides**: it increases the cash you invest every month *and* permanently shrinks the 25×–28.6× finish line.
+
+### Common FIRE Variants
+
+- **Lean FIRE:** Covering bare-essentials living costs (often $30,000–$45,000/yr → $750k–$1.12M target).
+- **Regular FIRE:** Replacing a comfortable middle-class budget ($60,000–$85,000/yr → $1.5M–$2.1M target).
+- **Coast FIRE:** Investing enough early so compound growth alone carries you to a traditional retirement age with zero additional contributions.
+
+Read our full deep dive on sequence-of-returns risk and 3.5% vs. 4% survival rates in the [FIRE 4% Rule Guide](/guides/fire-retirement-4-percent-rule/), or test long-term portfolio growth in our [Compound Interest Calculator](/tools/compound-interest-calculator/).

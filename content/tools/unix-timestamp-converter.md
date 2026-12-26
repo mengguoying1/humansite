@@ -2,9 +2,16 @@
 title: "Unix Timestamp & Date Converter"
 description: "Convert Unix epoch timestamps (seconds or milliseconds) to human-readable UTC and local dates, or convert any date back to Unix epoch."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "dev"
 weight: 12
+faqs:
+  - q: "How can I tell if a timestamp is in seconds or milliseconds?"
+    a: "Count the digits. A current Unix timestamp in **seconds** has **10 digits** (e.g., `1798252800`), whereas JavaScript `Date.now()` in **milliseconds** has **13 digits** (`1798252800000`). Microseconds have 16 digits."
+  - q: "Does Unix time include leap seconds?"
+    a: "No. POSIX Unix time treats every day as strictly `86,400` seconds and smears or steps leap seconds at the OS clock layer rather than incrementing the epoch counter."
+  - q: "What is the Year 2038 problem?"
+    a: "Legacy systems that store Unix seconds in a signed 32-bit integer overflow at `2,147,483,647` (January 19, 2038 at 03:14:07 UTC). Modern 64-bit systems and JavaScript `Number` safely represent dates millions of years ahead."
 ---
 
 <div class="tool-box">
@@ -100,3 +107,15 @@ weight: 12
 - **13-digit Unix timestamps** (like `1765238400000`) count **milliseconds** (used by JavaScript `Date.now()`, Java `System.currentTimeMillis()`, and most browser APIs).
 
 Our converter automatically detects whether you entered seconds or milliseconds so you never get stuck staring at a date in the year `57000`.
+
+## Understanding Unix Epoch Time
+
+**Unix time** (POSIX time) counts the exact number of seconds elapsed since **January 1, 1970 at 00:00:00 UTC** — completely independent of local time zones or Daylight Saving Time shifts. That is why APIs, JWT `exp`/`iat` claims, database audit logs, and Stripe webhooks store integers instead of ambiguous strings like `03/04/2026`.
+
+| Unit | Digits (2026) | Where You See It |
+| :--- | :--- | :--- |
+| **Seconds (`s`)** | 10 digits | Linux `date +%s`, JWT `exp`/`iat`, Python `time.time()`, Stripe |
+| **Milliseconds (`ms`)** | 13 digits | JavaScript `Date.now()`, Java `System.currentTimeMillis()`, MongoDB |
+| **ISO 8601 String** | `2026-12-26T12:00:00Z` | REST JSON payloads, PostgreSQL `timestamptz`, Sitemaps |
+
+Debugging an API payload or JWT token? Format the surrounding response in our [JSON Formatter & Validator](/tools/json-formatter/) or decode Base64Url token segments locally in our [Base64 & URL Encoder/Decoder](/tools/base64-url-encoder/).

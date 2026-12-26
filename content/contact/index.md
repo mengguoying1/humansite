@@ -1,18 +1,20 @@
 ---
 title: "Contact Us"
-description: "Contact the MRM777 Tools team for bug reports, calculator requests, corrections, or privacy inquiries."
+description: "Contact the MRM777 Tools team for bug reports, calculator formula questions, feature requests, or privacy inquiries."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 ---
 
-Have a question, found a bug in one of our browser tools, or want to request a new calculator? We read every message and aim to respond within 2 business days.
+Found a calculation edge case, hit a browser compatibility quirk on mobile Safari or Firefox, or have an idea for a client-side utility that would save you time? We read every email directly and aim to reply within **1–2 business days**.
 
-## Email
+## Direct Email
 
 **support@mrm777.win**
 
-## How to Get the Fastest Help
+## What to Include for Fast Troubleshooting
 
-- **Bug reports or rounding issues:** Include the tool URL, the exact inputs you entered, and your browser name (for example, Chrome on Windows or Safari on iOS).
-- **New tool requests:** Tell us what calculation or conversion you run frequently and which fields matter most.
-- **Privacy or legal inquiries:** Please include `[PRIVACY]` or `[LEGAL]` in your subject line.
+- **Calculator or formula discrepancy:** Share the page URL, the exact numbers you entered, the result you expected, and which compounding or rounding convention you are comparing against.
+- **Image, PDF, or hardware tool issue:** Let us know your operating system, browser version (e.g., Chrome 131 on Windows 11 or Safari on iOS), and file format/size — do **not** attach sensitive personal documents; a description of the file type is plenty.
+- **Privacy, GDPR/CCPA, or policy inquiries:** Include `[PRIVACY]` or `[POLICY]` in the email subject line so we can prioritize your request.
+
+Before writing in about how file uploads are handled, remember that MRM777 Tools processes files strictly in your local browser memory — see our [Privacy Policy](/privacy/) and [About Page](/about/) for technical verification steps.

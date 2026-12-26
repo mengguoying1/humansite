@@ -2,9 +2,16 @@
 title: "All-in-One Unit Converter"
 description: "Convert length, weight, temperature, and digital data storage (KB, MB, GB, TB) accurately in real time."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "dev"
 weight: 15
+faqs:
+  - q: "Why does 1 GB sometimes show as 0.93 GiB in Windows?"
+    a: "Storage drive manufacturers sell drives in decimal SI gigabytes (1 GB = 1,000,000,000 bytes), while Windows reports binary gibibytes (1 GiB = 1,073,741,824 bytes). A 1,000 GB SSD therefore appears as roughly 931 GiB in File Explorer."
+  - q: "Are imperial and US customary units identical?"
+    a: "For length (inches, feet, miles) and weight (ounces, pounds), yes — both follow the 1959 International Yard and Pound Agreement (1 inch = exactly 25.4 mm, 1 lb = 0.45359237 kg). Liquid volume differs: a US gallon is 3.785 L while an Imperial gallon is 4.546 L."
+  - q: "How exact are the temperature formulas?"
+    a: "Temperature conversions use exact affine formulas rather than simple scaling: °F = (°C × 9/5) + 32, and K = °C + 273.15."
 ---
 
 <div class="tool-box">
@@ -84,3 +91,20 @@ weight: 15
 - **1 kilogram** = `2.20462 lb`
 - **1 GB (binary / GiB)** = `1,024 MB` = `1,073,741,824 bytes`
 - **Celsius to Fahrenheit:** `(°C × 9/5) + 32`
+
+## Exact Reference Constants Used by This Converter
+
+Every factor in this utility is pinned to official **NIST / BIPM SI** definitions rather than rounded two-decimal shortcuts:
+
+| Category | Exact Definition | Practical Sanity Check |
+| :--- | :--- | :--- |
+| **Length** | `1 inch = 25.4 mm` (exact); `1 mile = 1,609.344 m` | A 5K race is `3.107 miles`; 6 feet is `182.88 cm`. |
+| **Mass / Weight** | `1 lb = 0.45359237 kg` (exact); `1 oz = 28.3495 g` | A 23 kg airline checked bag limit equals `50.71 lb`. |
+| **Temperature** | `°F = (°C × 1.8) + 32`; `K = °C + 273.15` | `-40°C` and `-40°F` are the exact crossover point. |
+| **Data Size** | Decimal `1 KB = 1,000 B` vs. Binary `1 KiB = 1,024 B` | Useful for checking SSD capacity, RAM specs, and image KB limits. |
+| **Speed** | `1 mph = 1.609344 km/h`; `1 knot = 1.852 km/h` | `100 km/h` highway speed is `62.14 mph`. |
+
+## Common Conversion Traps to Avoid
+
+- **Mixing up `MB` (megabytes) and `Mbps` (megabits per second):** Internet plans advertise megabits (`Mbps`), while browser downloads show megabytes (`MB/s`). Divide `Mbps` by **8** to get your real peak download speed (a 100 Mbps fiber line tops out around `12.5 MB/s`).
+- **Rounding too early in multi-step calculations:** Always convert using full precision and round only the final displayed figure, especially in engineering tolerances, cooking ratios, and shipping freight quotes.

@@ -1,5 +1,6 @@
 {{ define "main" }}
 {{ $isTool := eq .Section "tools" }}
+{{ $isGuide := eq .Section "guides" }}
 <header class="page-header">
   <div class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -13,8 +14,9 @@
     {{ with .Params.description }}<p class="page-subtitle">{{ . }}</p>{{ end }}
     <div class="page-meta">
       {{ if not .Lastmod.IsZero }}<span>Updated: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "January 2, 2006" }}</time></span>{{ end }}
-      {{ if gt .ReadingTime 0 }}<span>· {{ .ReadingTime }} min read</span>{{ end }}
-      {{ if $isTool }}<span>· 100% Client-Side (No Uploads)</span>{{ end }}
+      {{ if $isGuide }}<span>· {{ .ReadingTime }} min read ({{ .WordCount }} words)</span>{{ end }}
+      {{ if $isTool }}<span>· 100% Client-Side (Zero Server Uploads)</span>{{ end }}
+      {{ if or $isTool $isGuide }}<span>· <a href="/editorial-policy/">Formula &amp; Accuracy Verified</a></span>{{ end }}
     </div>
   </div>
 </header>
@@ -22,26 +24,105 @@
 <div class="{{ if $isTool }}tool-wrap{{ else }}content-wrap{{ end }}">
   <article class="prose">
     {{ .Content }}
+
+    {{ with .Params.faqs }}
+    <section class="faq-section" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        {{ range $idx, $item := . }}
+        <details class="faq-item"{{ if eq $idx 0 }} open{{ end }}>
+          <summary>{{ $item.q }}</summary>
+          <div class="faq-ans">{{ $item.a | markdownify }}</div>
+        </details>
+        {{ end }}
+      </div>
+    </section>
+    {{ end }}
   </article>
 
-  {{ if or $isTool (eq .Section "guides") }}
-  <section class="related-box">
-    <h2>More Free Tools &amp; Guides</h2>
-    <div class="card-grid">
-      {{ $pool := where .Site.RegularPages "Section" .Section }}
-      {{ $shown := 0 }}
-      {{ range $pool }}
-        {{ if and (ne .RelPermalink $.RelPermalink) (lt $shown 3) }}
-          {{ $shown = add $shown 1 }}
-          <a class="card" href="{{ .RelPermalink }}">
-            {{ with .Params.category }}<span class="card-tag {{ . }}">{{ . }}</span>{{ else }}<span class="card-tag guide">Guide</span>{{ end }}
-            <h3>{{ .Title }}</h3>
-            <p>{{ .Params.description }}</p>
-          </a>
+  {{ if or $isTool $isGuide }}
+  {{ $allTools := sort (where .Site.RegularPages "Section" "tools") "Title" "asc" }}
+  {{ $allGuides := sort (where .Site.RegularPages "Section" "guides") "Title" "asc" }}
+  {{ $seed := len .Title }}
+  {{ if .File }}{{ $seed = add $seed (mul 7 (len .File.ContentBaseName)) }}{{ end }}
+
+  {{ if $isTool }}
+    {{ $otherTools := where $allTools "RelPermalink" "ne" .RelPermalink }}
+    {{ $sameCat := where $otherTools "Params.category" (.Params.category | default "none") }}
+    {{ $pickedTools := slice }}
+    {{ if gt (len $sameCat) 0 }}
+      {{ $off := mod $seed (len $sameCat) }}
+      {{ $rotCat := (after $off $sameCat) | union (first $off $sameCat) }}
+      {{ $pickedTools = first 4 ($rotCat | union $otherTools) }}
+    {{ else if gt (len $otherTools) 0 }}
+      {{ $off := mod $seed (len $otherTools) }}
+      {{ $pickedTools = first 4 ((after $off $otherTools) | union (first $off $otherTools)) }}
+    {{ end }}
+
+    {{ $catGuides := where $allGuides "Params.category" (.Params.category | default "none") }}
+    {{ $pickedGuides := slice }}
+    {{ if gt (len $allGuides) 0 }}
+      {{ $goff := mod $seed (len $allGuides) }}
+      {{ $rotGuides := (after $goff $allGuides) | union (first $goff $allGuides) }}
+      {{ $pickedGuides = first 2 ($catGuides | union $rotGuides) }}
+    {{ end }}
+
+    <section class="related-box">
+      <h2>Related Tools &amp; Reference Guides</h2>
+      <div class="card-grid">
+        {{ range $pickedTools }}
+        <a class="card" href="{{ .RelPermalink }}">
+          <div class="card-top"><span class="card-tag {{ .Params.category }}">{{ .Params.category | upper }}</span><span class="card-arrow">→</span></div>
+          <h3>{{ .Title }}</h3>
+          <p>{{ .Params.description }}</p>
+        </a>
         {{ end }}
-      {{ end }}
-    </div>
-  </section>
+        {{ range $pickedGuides }}
+        <a class="card" href="{{ .RelPermalink }}">
+          <div class="card-top"><span class="card-tag guide">Reference Guide</span><span class="card-arrow">→</span></div>
+          <h3>{{ .Title }}</h3>
+          <p>{{ .Params.description }}</p>
+        </a>
+        {{ end }}
+      </div>
+    </section>
+  {{ else if $isGuide }}
+    {{ $catTools := where $allTools "Params.category" (.Params.category | default "none") }}
+    {{ $featTools := where $allTools "Params.featured" true }}
+    {{ $pickedTools := slice }}
+    {{ if gt (len $allTools) 0 }}
+      {{ $toff := mod $seed (len $allTools) }}
+      {{ $rotTools := (after $toff $allTools) | union (first $toff $allTools) }}
+      {{ $pickedTools = first 3 ($catTools | union $featTools | union $rotTools) }}
+    {{ end }}
+
+    {{ $otherGuides := where $allGuides "RelPermalink" "ne" .RelPermalink }}
+    {{ $pickedGuides := slice }}
+    {{ if gt (len $otherGuides) 0 }}
+      {{ $goff := mod $seed (len $otherGuides) }}
+      {{ $pickedGuides = first 3 ((after $goff $otherGuides) | union (first $goff $otherGuides)) }}
+    {{ end }}
+
+    <section class="related-box">
+      <h2>Try Matching Calculators &amp; Further Reading</h2>
+      <div class="card-grid">
+        {{ range $pickedTools }}
+        <a class="card" href="{{ .RelPermalink }}">
+          <div class="card-top"><span class="card-tag {{ .Params.category }}">Interactive Tool</span><span class="card-arrow">→</span></div>
+          <h3>{{ .Title }}</h3>
+          <p>{{ .Params.description }}</p>
+        </a>
+        {{ end }}
+        {{ range $pickedGuides }}
+        <a class="card" href="{{ .RelPermalink }}">
+          <div class="card-top"><span class="card-tag guide">Guide</span><span class="card-arrow">→</span></div>
+          <h3>{{ .Title }}</h3>
+          <p>{{ .Params.description }}</p>
+        </a>
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
   {{ end }}
 </div>
 {{ end }}

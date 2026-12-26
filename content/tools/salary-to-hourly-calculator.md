@@ -2,9 +2,16 @@
 title: "Salary to Hourly Pay Calculator"
 description: "Convert annual salary to hourly, daily, weekly, biweekly, and monthly pay — or convert an hourly wage into annual income with custom hours."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "finance"
 weight: 3
+faqs:
+  - q: "Why is 2,080 hours used as the standard full-time year?"
+    a: "A standard 40-hour workweek multiplied by 52 weeks equals `2,080` paid hours per year (assuming paid time off is included in your annual salary)."
+  - q: "How do I compare a W-2 salary against a 1099 freelance hourly rate?"
+    a: "As a rule of thumb, freelancers should charge **1.35× to 1.5×** the equivalent W-2 hourly rate to cover self-employment taxes, health insurance, unpaid PTO, and non-billable admin hours. Check your true net rate in our [Real Hourly Wage Calculator](/tools/real-hourly-wage-calculator/)."
+  - q: "What is the difference between biweekly and semi-monthly paychecks?"
+    a: "Biweekly pays every two weeks (**26 paychecks/year**, with two 3-paycheck months), while semi-monthly pays twice a month on fixed dates like the 1st and 15th (**24 paychecks/year**)."
 ---
 
 <div class="tool-box">

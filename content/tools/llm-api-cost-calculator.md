@@ -2,9 +2,16 @@
 title: "LLM API Token & Cost Calculator (GPT, Claude, Gemini, DeepSeek)"
 description: "Estimate LLM token counts and compare monthly API costs across GPT-4.1, GPT-4o, Claude Sonnet, Gemini 2.5 Pro/Flash, and DeepSeek V3/R1."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "dev"
 weight: 8
+faqs:
+  - q: "How many tokens equal 1,000 English words?"
+    a: "Roughly **1,300–1,400 tokens** for English prose (about 0.75 words per token). Source code, JSON, and Chinese/Japanese characters typically consume more tokens per word."
+  - q: "Why do output tokens cost 3× to 5× more than input tokens?"
+    a: "Generating each output token requires a sequential autoregressive forward pass through the model weights (memory-bandwidth bound), whereas input prompt tokens are processed in parallel during prefill — and can often be discounted 50%–90% with prompt caching."
+  - q: "How can I cut monthly LLM API bills quickly?"
+    a: "Route classification and extraction tasks to fast lightweight models, enable prompt caching for long system instructions, and trim redundant JSON keys before sending requests."
 ---
 
 <div class="tool-box">

@@ -2,9 +2,16 @@
 title: "Compound Interest Calculator"
 description: "Calculate compound interest growth with monthly contributions, custom compounding frequency, and a full year-by-year breakdown table."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "finance"
 weight: 1
+faqs:
+  - q: "What is the difference between monthly and annual compounding?"
+    a: "Monthly compounding folds earned interest back into principal 12 times per year (`n = 12`) instead of once (`n = 1`). At 8% nominal APR, monthly compounding produces an effective annual yield (APY) of **8.30%**."
+  - q: "How do I adjust my projection for inflation?"
+    a: "Subtract expected annual inflation (typically `2.5%–3%`) from your expected nominal market return — for example, enter `6%` instead of `9%` — so the final balance reflects today's purchasing power."
+  - q: "Can I bookmark or share my exact calculation?"
+    a: "Yes. Use the shareable URL parameters or read our [Compound Interest Explained Guide](/guides/compound-interest-explained/) for the Rule of 72 and fee-drag benchmarks."
 ---
 
 <div class="tool-box">

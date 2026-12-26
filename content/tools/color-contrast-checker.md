@@ -2,9 +2,16 @@
 title: "Color Converter & WCAG Contrast Checker"
 description: "Convert HEX, RGB, and HSL colors and test foreground/background contrast ratios against WCAG 2.1 AA and AAA accessibility standards."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "dev"
 weight: 13
+faqs:
+  - q: "What contrast ratio is required for ADA and WCAG 2.1 AA compliance?"
+    a: "**4.5:1** for normal body text, **3.0:1** for large text (24px+ regular or 18.66px+ bold), and **3.0:1** for UI controls like input borders, buttons, and focus rings."
+  - q: "Why do two colors that look fine on my MacBook fail WCAG AA?"
+    a: "High-brightness Retina displays mask subtle contrast deficits. Readers on older monitors, phones in outdoor sunlight, or users with low vision/color deficiency struggle below 4.5:1."
+  - q: "What is a safe muted gray on a white background?"
+    a: "On `#FFFFFF`, `#64748B` hits **4.76:1** (passes AA) and `#475569` hits **7.58:1** (passes AAA). Lighter grays like `#94A3B8` (2.56:1) fail for readable text."
 ---
 
 <div class="tool-box">
@@ -93,3 +100,17 @@ weight: 13
 - **WCAG AAA Enhanced:** Requires **7.0 : 1** for normal text — ideal for long-form reading and high-glare mobile screens.
 
 Read our full [Practical Guide to WCAG Color Contrast](/guides/wcag-color-contrast-guide/) for accessible color-palette pairs.
+
+## Quick WCAG 2.1 Reference Thresholds
+
+| Standard | Normal Text | Large Text (≥24px or ≥18.66px Bold) | UI Components & Icons |
+| :--- | :--- | :--- | :--- |
+| **WCAG AA (Target Baseline)** | `≥ 4.5 : 1` | `≥ 3.0 : 1` | `≥ 3.0 : 1` |
+| **WCAG AAA (Gold Standard)** | `≥ 7.0 : 1` | `≥ 4.5 : 1` | N/A |
+
+## Practical Palette Fixes
+
+- **Darken bright brand accents slightly for text/buttons:** Shift vibrant indigo/blue/green shades down 10%–15% in lightness so white button labels pass 4.5:1 cleanly without losing brand identity.
+- **Avoid pure `#FFFFFF` on `#000000` in dark mode:** Pairing `#F1F5F9` text with `#0B1120` slate surfaces delivers **17.4:1** contrast while reducing eye strain and halation.
+
+Read the full relative luminance formula and dark-mode tips in our [WCAG Color Contrast Guide](/guides/wcag-color-contrast-guide/).

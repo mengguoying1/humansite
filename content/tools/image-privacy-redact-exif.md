@@ -2,10 +2,17 @@
 title: "Image Privacy Redact, Mosaic Blur & EXIF GPS Scrubber"
 description: "Paint mosaic, blur, or blackout bars over sensitive text, faces, and license plates while stripping hidden EXIF GPS & camera metadata — 100% locally in your browser."
 date: 2026-12-10T00:00:00Z
-lastmod: 2026-12-10T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "image"
 featured: true
 weight: 2
+faqs:
+  - q: "Does this tool upload my unredacted photo to remove EXIF data?"
+    a: "Never. Your image is decoded into a local HTML5 `<canvas>` strictly in your device's RAM. Re-exporting from canvas discards all `APP1`/EXIF GPS, camera model, and embedded thumbnail headers locally."
+  - q: "Which redaction brush is safest for bank numbers, emails, and IDs?"
+    a: "Always choose **Solid Blackout** for text and numbers. Light blur and small-block mosaic can sometimes be partially reversed using character-width matching; solid blackout destroys the underlying pixels permanently."
+  - q: "Can I paste a screenshot straight from my clipboard?"
+    a: "Yes — press `Ctrl+V` (Windows) or `Cmd+V` (macOS) anywhere on this page to load your clipboard screenshot immediately."
 ---
 
 <div class="tool-box">
@@ -217,3 +224,14 @@ weight: 2
 Before sharing a bank screenshot, contract, chat log, or smartphone photo online, two hidden privacy leaks catch people off guard:
 1. **Hidden EXIF Metadata:** Smartphone photos embed exact **GPS latitude/longitude coordinates**, device model, and capture timestamps inside the JPEG header. Re-encoding through our local Canvas engine strips 100% of EXIF tags automatically.
 2. **Reversible Blur vs. True Redaction:** For maximum security on passwords, account numbers, or personal IDs, use **Solid Blackout Bar** or high-block-size **Pixelate / Mosaic** — once flattened into PNG/JPEG pixels, the original characters are permanently destroyed.
+
+## Why Local Canvas Redaction Beats Cloud "EXIF Removers"
+
+Uploading an **unredacted** photo of your ID, home, or financial dashboard to a remote "privacy scrubber" defeats the entire point of privacy — the raw file with GPS coordinates and sensitive numbers just crossed a third-party server. Running the scrub inside your local browser guarantees the sensitive pixels never leave your machine.
+
+### Quick Privacy Checklist Before Sharing Screenshots
+- **Use Solid Blackout** over phone numbers, account IDs, email addresses, QR codes, and license plates.
+- **Check browser chrome:** Crop or black out open tab titles, bookmark bars, and desktop notifications.
+- **Export a fresh file** so hidden EXIF GPS coordinates and uncropped camera thumbnails are stripped cleanly.
+
+Learn more about what smartphones hide inside JPEGs in our [EXIF Privacy & Safe Screenshot Redaction Guide](/guides/exif-privacy-redaction-guide/).

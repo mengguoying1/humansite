@@ -2,9 +2,16 @@
 title: "BMI, BMR & Daily Calorie (TDEE) Calculator"
 description: "Calculate Body Mass Index (BMI), Basal Metabolic Rate (BMR), and daily calorie needs (TDEE) for weight loss, maintenance, or muscle gain."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-09T00:00:00Z
+lastmod: 2026-12-26T00:00:00Z
 category: "health"
 weight: 7
+faqs:
+  - q: "Which calorie equation does this calculator use?"
+    a: "It uses the **Mifflin-St Jeor equation** (1990), widely validated by the Academy of Nutrition and Dietetics as the most reliable general-population estimator for Basal Metabolic Rate (BMR)."
+  - q: "Why can BMI be misleading for muscular or athletic people?"
+    a: "BMI only compares total mass against height squared (`kg / m²`) and cannot distinguish lean muscle tissue from adipose fat. Pair BMI with waist-to-height ratio (keeping waist under half your height) for a clearer health signal."
+  - q: "How big should a sustainable calorie deficit be?"
+    a: "A daily deficit of **300–500 kcal** below TDEE typically yields steady fat loss of roughly `0.3–0.5 kg (0.6–1.0 lb)` per week while preserving muscle mass and energy levels."
 ---
 
 <div class="tool-box">
@@ -74,3 +81,14 @@ This calculator uses the **Mifflin-St Jeor equation**, widely validated by regis
 - **TDEE (Total Daily Energy Expenditure)** = `BMR × Activity Multiplier`
 
 > **Medical Note:** BMI and TDEE are population-level screening estimates and do not measure body fat percentage directly (muscular athletes often score in the "Overweight" BMI band). Consult a qualified healthcare provider before starting any restrictive diet.
+
+## Understanding BMR vs. TDEE
+
+- **BMR (Basal Metabolic Rate)** is the energy your body burns at complete rest just to keep organs, brain, and circulation running.
+- **TDEE (Total Daily Energy Expenditure)** multiplies your BMR by an activity factor (`1.2×` sedentary desk job up to `1.9×` heavy athletic training) to estimate real daily maintenance calories.
+
+### Mifflin-St Jeor Formula
+- **Men:** `BMR = (10 × weight_kg) + (6.25 × height_cm) − (5 × age) + 5`
+- **Women:** `BMR = (10 × weight_kg) + (6.25 × height_cm) − (5 × age) − 161`
+
+Treat any formula as a **starting estimate**, not gospel: track your 14-day rolling morning weight average and adjust intake by `±150–200 kcal` if real weight trends faster or slower than expected. *Informational use only — consult a registered dietitian or physician for medical nutrition advice.*
