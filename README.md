@@ -15,10 +15,11 @@
 
 ---
 
-## Included Tools (30)
+## Included Tools (32)
 
 ### Featured & Hardware / Privacy Utilities
 - [Local PDF Merger, Splitter & Page Extractor](https://www.mrm777.win/tools/pdf-merge-split/) — Merge PDFs & JPG/PNG scans, extract custom page ranges (`1-3, 5`), rotate sideways scans, or reverse page order strictly in browser RAM.
+- [Free Online Screen Recorder (No Watermark)](https://www.mrm777.win/tools/screen-recorder/) — Record desktop, window, or browser tab with optional microphone voiceover and system audio directly to local WebM/MP4 with zero uploads.
 - [Permanent Static QR Code & Wi-Fi QR Studio](https://www.mrm777.win/tools/qr-code-generator/) — Non-expiring static QR codes for URLs, Wi-Fi logins, vCards, and email with live contrast checks and Vector SVG / HD PNG downloads.
 - [Online Mic, Webcam, Screen & Keyboard Tester](https://www.mrm777.win/tools/hardware-mic-camera-screen-test/) — Live audio waveform & 4s loopback playback, webcam resolution test, monitor Hz & dead-pixel cycler, keyboard rollover test.
 - [Image Privacy Redact & EXIF Stripper](https://www.mrm777.win/tools/image-privacy-redact-exif/) — Paste or drag any image to paint mosaic/blur/blackout redactions and strip GPS/camera EXIF metadata locally.
@@ -35,6 +36,7 @@
 - [WCAG Color Contrast Checker](https://www.mrm777.win/tools/color-contrast-checker/) — Check AA / AAA contrast ratios for normal and large text.
 
 ### Finance, Career & Business
+- [Debt Payoff Calculator (Snowball vs. Avalanche)](https://www.mrm777.win/tools/debt-payoff-calculator/) — Compare Debt Avalanche vs. Debt Snowball across multiple credit cards and loans with exact months to debt-free and interest saved.
 - [Real Hourly Wage Calculator](https://www.mrm777.win/tools/real-hourly-wage-calculator/) — Calculate true hourly pay after taxes, commute time, overtime, and work expenses, with a remote-work simulator.
 - [Compound Interest Calculator](https://www.mrm777.win/tools/compound-interest-calculator/) — Interactive growth chart with shareable URL parameters.
 - [Mortgage & Loan Calculator](https://www.mrm777.win/tools/mortgage-loan-calculator/) — Principal/interest breakdown and extra-payment savings estimator.
@@ -57,10 +59,12 @@
 
 ---
 
-## Editorial Guides (10)
+## Editorial Guides (12)
 
 Practical, reference-backed documentation accompanying the tools:
 
+- [Debt Snowball vs. Debt Avalanche: Real Math & Worked Example](https://www.mrm777.win/guides/debt-snowball-vs-avalanche/)
+- [How to Verify Any Online PDF or Image Tool Is Truly 100% Client-Side](https://www.mrm777.win/guides/local-pdf-and-browser-privacy-guide/)
 - [How to Remove EXIF GPS Metadata & Redact Sensitive Screenshots Safely](https://www.mrm777.win/guides/exif-privacy-redaction-guide/)
 - [Windows 11 C: Drive Full? Safe Cleanup & Lossless Folder Migration (mklink /J)](https://www.mrm777.win/guides/windows-c-drive-cleanup-migration-guide/)
 - [Compound Interest Explained](https://www.mrm777.win/guides/compound-interest-explained/)

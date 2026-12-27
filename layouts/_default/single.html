@@ -12,14 +12,39 @@
     </nav>
     <h1>{{ .Title }}</h1>
     {{ with .Params.description }}<p class="page-subtitle">{{ . }}</p>{{ end }}
-    <div class="page-meta">
+    <div class="page-meta" style="align-items:center;">
       {{ if not .Lastmod.IsZero }}<span>Updated: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "January 2, 2006" }}</time></span>{{ end }}
       {{ if $isGuide }}<span>· {{ .ReadingTime }} min read ({{ .WordCount }} words)</span>{{ end }}
       {{ if $isTool }}<span>· 100% Client-Side (Zero Server Uploads)</span>{{ end }}
       {{ if or $isTool $isGuide }}<span>· <a href="/editorial-policy/">Formula &amp; Accuracy Verified</a></span>{{ end }}
+      {{ if or $isTool $isGuide }}<button type="button" class="share-pill no-print" id="copyPageUrlBtn" aria-label="Copy link to this page">Share Link</button>{{ end }}
     </div>
   </div>
 </header>
+{{ if or $isTool $isGuide }}
+<script>
+(function(){
+  var btn = document.getElementById('copyPageUrlBtn');
+  if (btn && navigator.clipboard) {
+    btn.addEventListener('click', function(){
+      navigator.clipboard.writeText(window.location.href).then(function(){
+        btn.textContent = 'Copied ✓';
+        setTimeout(function(){ btn.textContent = 'Share Link'; }, 1800);
+      });
+    });
+  }
+  {{ if $isTool }}
+  try {
+    var key = 'mrm-recent-tools';
+    var item = { title: {{ .Title | jsonify | safeJS }}, url: {{ .RelPermalink | jsonify | safeJS }} };
+    var arr = JSON.parse(localStorage.getItem(key) || '[]').filter(function(x){ return x && x.url !== item.url; });
+    arr.unshift(item);
+    localStorage.setItem(key, JSON.stringify(arr.slice(0, 4)));
+  } catch(e) {}
+  {{ end }}
+})();
+</script>
+{{ end }}
 
 <div class="{{ if $isTool }}tool-wrap{{ else }}content-wrap{{ end }}">
   <article class="prose">

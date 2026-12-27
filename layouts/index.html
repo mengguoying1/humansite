@@ -31,6 +31,8 @@
     <div class="stat-tile"><div><div class="stat-num">&lt;100ms</div><div class="stat-lbl">Local Execution</div></div><span class="card-tag image">Fast</span></div>
   </div>
 
+  <div id="recentToolsBar" class="recent-bar" style="display:none;"></div>
+
   <div id="noResultsBox" class="empty-search" style="display:none;">
     <p><strong>No tools matched your filter.</strong> Try searching for <em>PDF</em>, <em>QR</em>, <em>compress</em>, <em>mortgage</em>, <em>EXIF</em>, or <em>JSON</em>.</p>
     <button type="button" class="btn btn-secondary" id="resetFilterBtn">Show All {{ len $tools }} Tools</button>
@@ -240,6 +242,27 @@
       input.blur();
     }
   });
+
+  // Render Recently Used Tools from localStorage
+  try {
+    var recent = JSON.parse(localStorage.getItem('mrm-recent-tools') || '[]');
+    var bar = document.getElementById('recentToolsBar');
+    if (bar && recent.length > 0) {
+      var lbl = document.createElement('span');
+      lbl.className = 'recent-label';
+      lbl.textContent = 'Recently Used:';
+      bar.appendChild(lbl);
+      recent.slice(0, 4).forEach(function(item) {
+        if (!item || !item.url || !item.title) return;
+        var a = document.createElement('a');
+        a.className = 'recent-chip';
+        a.href = item.url;
+        a.textContent = item.title.split('(')[0].trim();
+        bar.appendChild(a);
+      });
+      bar.style.display = 'flex';
+    }
+  } catch(e) {}
 })();
 </script>
 {{ end }}

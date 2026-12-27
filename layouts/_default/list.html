@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{ $isTools := eq .Section "tools" }}
 <header class="page-header">
   <div class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -11,12 +12,28 @@
 
 <div class="container section">
   {{ with .Content }}
-  <div class="prose" style="max-width:820px; margin-bottom:2rem;">{{ . }}</div>
+  <div class="prose" style="max-width:820px; margin-bottom:1.5rem;">{{ . }}</div>
   {{ end }}
 
-  <div class="card-grid">
+  {{ if $isTools }}
+  <div style="margin-bottom:1.65rem; display:flex; flex-direction:column; gap:0.85rem;">
+    <div class="hero-search" style="margin:0; max-width:520px;">
+      <input type="search" id="dirFilter" placeholder="Filter all {{ len .Pages }} tools (PDF, QR, recorder, debt, JSON, EXIF)..." aria-label="Filter tools">
+      <span class="search-kbd">/</span>
+    </div>
+    <div class="filter-bar" style="justify-content:flex-start;" role="tablist" aria-label="Filter tools by category">
+      <button type="button" class="filter-pill active" data-cat="all">All ({{ len .Pages }})</button>
+      <button type="button" class="filter-pill" data-cat="finance">Finance &amp; Business</button>
+      <button type="button" class="filter-pill" data-cat="image">Image, PDF &amp; Video</button>
+      <button type="button" class="filter-pill" data-cat="dev">Developer, QR &amp; System</button>
+      <button type="button" class="filter-pill" data-cat="health">Health &amp; Fitness</button>
+    </div>
+  </div>
+  {{ end }}
+
+  <div class="card-grid" id="dirGrid">
     {{ range sort .Pages "Weight" "asc" }}
-    <a class="card" href="{{ .RelPermalink }}">
+    <a class="card dir-item" href="{{ .RelPermalink }}" data-cat="{{ .Params.category | default "guide" }}" data-keywords="{{ lower .Title }} {{ lower .Params.description }} {{ lower (.Params.category | default "guide") }}">
       <div class="card-top">
         {{ with .Params.category }}<span class="card-tag {{ . }}">{{ . }}</span>{{ else }}<span class="card-tag guide">Guide</span>{{ end }}
         <span class="card-arrow">→</span>
@@ -26,5 +43,53 @@
     </a>
     {{ end }}
   </div>
+
+  {{ if $isTools }}
+  <div id="dirEmpty" class="empty-search" style="display:none;">
+    <p><strong>No tools matched your search.</strong> Try <em>PDF</em>, <em>QR</em>, <em>screen</em>, <em>debt</em>, or <em>JSON</em>.</p>
+    <button type="button" class="btn btn-secondary" id="dirReset">Show All {{ len .Pages }} Tools</button>
+  </div>
+  <script>
+  (function(){
+    var inp = document.getElementById('dirFilter');
+    var pills = document.querySelectorAll('.filter-pill');
+    var items = document.querySelectorAll('.dir-item');
+    var empty = document.getElementById('dirEmpty');
+    var reset = document.getElementById('dirReset');
+    var cat = 'all';
+    function run() {
+      var q = inp.value.trim().toLowerCase();
+      var shown = 0;
+      items.forEach(function(el) {
+        var cMatch = (cat === 'all' || el.getAttribute('data-cat') === cat);
+        var qMatch = (!q || (el.getAttribute('data-keywords') || '').indexOf(q) !== -1);
+        var ok = cMatch && qMatch;
+        el.style.display = ok ? 'flex' : 'none';
+        if (ok) shown++;
+      });
+      if (empty) empty.style.display = shown === 0 ? 'block' : 'none';
+    }
+    inp.addEventListener('input', run);
+    pills.forEach(function(p) {
+      p.addEventListener('click', function() {
+        pills.forEach(function(x) { x.classList.remove('active'); });
+        p.classList.add('active');
+        cat = p.getAttribute('data-cat');
+        run();
+      });
+    });
+    if (reset) reset.addEventListener('click', function() {
+      inp.value = ''; cat = 'all';
+      pills.forEach(function(x) { x.classList.toggle('active', x.getAttribute('data-cat') === 'all'); });
+      run();
+    });
+    document.addEventListener('keydown', function(e) {
+      if (e.key === '/' && document.activeElement !== inp && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+        e.preventDefault(); inp.focus();
+      }
+    });
+  })();
+  </script>
+  {{ end }}
 </div>
 {{ end }}
