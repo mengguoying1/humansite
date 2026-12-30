@@ -2,7 +2,7 @@
 title: "JSON Formatter, Validator & Minifier"
 description: "Format, pretty-print, validate, and minify JSON locally in your browser with instant syntax error detection and one-click copy."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "dev"
 weight: 8
 faqs:
@@ -17,7 +17,7 @@ faqs:
 <div class="tool-box">
   <div class="field">
     <label for="jf-in">Input JSON</label>
-    <textarea id="jf-in" rows="9" placeholder='{"name":"MRM777","active":true,"tools":["JSON","Image","Finance"]}'>{"site":"mrm777.win","privacy":"client-side","toolsCount":16,"active":true}</textarea>
+    <textarea id="jf-in" rows="9" placeholder='{"name":"MRM777","active":true,"tools":["JSON","Image","Finance"]}'>{"site":"mrm777.win","privacy":"client-side","tools":["PDF","QR"],"active":true}</textarea>
   </div>
   <div class="btn-row">
     <button class="btn" id="jf-pretty2">Format (2 Spaces)</button>
@@ -26,7 +26,7 @@ faqs:
     <button class="btn btn-secondary" id="jf-copy">Copy Output</button>
     <button class="btn btn-secondary" id="jf-clear">Clear</button>
   </div>
-  <div id="jf-status" style="margin-bottom:0.75rem; font-size:0.9rem; font-weight:600;"></div>
+  <div id="jf-status" role="status" style="margin-bottom:0.75rem; font-size:0.9rem; font-weight:600;"></div>
   <div class="field">
     <label for="jf-out">Output</label>
     <textarea id="jf-out" rows="9" readonly></textarea>
@@ -46,7 +46,7 @@ faqs:
       st.innerHTML = '<span class="status-pill status-pass">Valid JSON</span> (' + out.value.length.toLocaleString() + ' chars)';
     } catch (e) {
       out.value = '';
-      st.innerHTML = '<span class="status-pill status-fail">Invalid JSON</span> ' + e.message;
+      st.textContent = 'Invalid JSON — ' + e.message;
     }
   }
   document.getElementById('jf-pretty2').addEventListener('click', () => run(2));
@@ -63,6 +63,8 @@ faqs:
 ## Why Format & Validate JSON Locally?
 
 API responses, webhook payloads, and configuration files frequently contain bearer tokens, user IDs, or internal URLs. Pasting production JSON into a server-backed formatter can log sensitive data on a third-party server. This validator executes `JSON.parse()` strictly inside your own browser tab.
+
+**Before copying the result:** JavaScript keeps the last value of a duplicate key. For example, `{"qty":1,"qty":2}` becomes `{"qty":2}`. Keep long identifiers in quotes to avoid rounding large integers.
 
 ## Most Common JSON Syntax Errors
 

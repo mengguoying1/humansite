@@ -1,8 +1,8 @@
 ---
-title: "Local PDF Merger, Splitter & Page Extractor (100% Private)"
+title: "Local PDF Merger, Splitter & Page Extractor"
 description: "Merge multiple PDFs, extract specific page ranges, rotate or delete pages, and convert JPG/PNG scans into a single PDF — strictly in your browser with zero file uploads."
 date: 2026-12-26T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "image"
 featured: true
 weight: 1
@@ -19,6 +19,7 @@ faqs:
 
 <script src="/js/vendor/pdf-lib.min.js"></script>
 
+{{< tool-ui >}}
 <div class="tool-box">
   <div class="btn-row" style="margin-top:0; border-bottom:1px solid var(--border); padding-bottom:0.85rem;">
     <button type="button" class="btn" id="pdf-tab-merge">Merge PDFs &amp; Images</button>
@@ -111,6 +112,7 @@ faqs:
     <div id="pdf-split-status" style="margin-top:0.5rem; font-size:0.86rem; font-weight:600; color:var(--success);"></div>
   </div>
 </div>
+{{< /tool-ui >}}
 
 <script>
 (function(){
@@ -302,18 +304,15 @@ faqs:
 
   function parsePageRange(str, max) {
     const indices = [];
-    const tokens = str.split(',').map(s => s.trim()).filter(Boolean);
-    for (const tok of tokens) {
-      if (tok.includes('-')) {
-        const [a, b] = tok.split('-').map(n => parseInt(n.trim(), 10));
-        if (isNaN(a) || isNaN(b)) continue;
-        const step = a <= b ? 1 : -1;
-        for (let p = a; step > 0 ? p <= b : p >= b; p += step) {
-          if (p >= 1 && p <= max) indices.push(p - 1);
-        }
-      } else {
-        const p = parseInt(tok, 10);
-        if (!isNaN(p) && p >= 1 && p <= max) indices.push(p - 1);
+    for (const part of str.split(',')) {
+      const match = part.trim().match(/^(\d+)(?:\s*-\s*(\d+))?$/);
+      if (!match) return [];
+      const a = Number(match[1]), b = Number(match[2] || match[1]);
+      if (a < 1 || b < 1 || a > max || b > max) return [];
+      const step = a <= b ? 1 : -1;
+      for (let i = a; ; i += step) {
+        indices.push(i - 1);
+        if (i === b) break;
       }
     }
     return indices;
@@ -336,7 +335,7 @@ faqs:
     const indices = parsePageRange(rangeEl.value, splitTotal);
     if (!indices.length) {
       splitStatus.style.color = 'var(--danger)';
-      splitStatus.textContent = 'Enter at least one valid page number between 1 and ' + splitTotal + '.';
+      splitStatus.textContent = 'Check every range. Use whole page numbers from 1 to ' + splitTotal + '.';
       return;
     }
     try {
@@ -364,11 +363,13 @@ faqs:
 })();
 </script>
 
-## Why You Should Never Upload Sensitive PDFs to Random Web Servers
+## Extract a packet in a different order
 
-Merging a signed lease with a bank statement, or pulling three pages out of a 40-page tax return, takes five seconds — yet most top search results for "merge PDF online" upload your entire file to third-party cloud buckets just to concatenate two byte streams. Even services that promise "automatic deletion after 2 hours" still transmit unencrypted personal data (addresses, SSNs, signatures, account numbers) across remote infrastructure you cannot audit.
+Suppose a five-page scan has a cover on page 1, receipts on pages 2 and 3, a private note on page 4 and a summary on page 5. Choose **Split / Extract / Rotate** and enter `5, 1-3`. Open the download and check for four pages with the summary first. Page numbers count from the first sheet, even when the printed numbering starts later.
 
-This utility eliminates the upload step completely. When you drop files above, your browser parses the PDF object tree directly in local RAM via `pdf-lib`, copies the requested page dictionaries into a fresh `PDFDocument`, and triggers a local `Blob` download. Open **DevTools → Network** before clicking Merge and you will see zero outbound file requests.
+If the scanner saved the receipts backwards, use `5, 1, 3-2`. An entry like `5, 1-6` stops the export for this file so you can correct it before anything is omitted.
+
+This tool copies whole pages. It cannot hide text on a retained page or preserve the validity of a digital signature. Keep the signed original and review the exported copy before sharing it.
 
 ## Practical Workflows Supported Out of the Box
 

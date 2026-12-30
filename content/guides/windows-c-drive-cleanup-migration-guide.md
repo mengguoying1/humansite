@@ -1,52 +1,31 @@
 ---
-title: "Windows 11 C: Drive Full? Safe Cleanup & Lossless Folder Migration (mklink /J)"
-description: "Where Windows C: drive space actually disappears (hiberfil.sys, WinSxS, caches, WeChat/Steam/Docker folders), how NTFS Directory Junctions move 50GB+ to D: or F: without breaking apps, and what never to delete."
+title: "Plan a Windows C: drive cleanup without losing your files"
+description: "Measure space, choose files to move and verify a copy before reclaiming storage."
 date: 2026-12-26T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "dev"
-faqs:
-  - q: "What is the difference between a Windows shortcut (.lnk) and an NTFS Directory Junction (mklink /J)?"
-    a: "A `.lnk` shortcut only works when a human double-clicks it in File Explorer — programs cannot read through it. An NTFS **Directory Junction (`mklink /J`)** operates at the filesystem level, so Windows and every installed app read and write to `C:\\Users\\...` seamlessly while the actual bytes live on `D:` or `F:`."
-  - q: "Will migrating folders with robocopy and mklink /J delete my files if something goes wrong?"
-    a: "Not when done safely: copy first with `robocopy /E /COPY:DAT`, verify the destination size matches, rename the old C: folder to `.bak` (instead of deleting it immediately), create the junction, test that the app opens normally, and only then remove the `.bak` folder."
-  - q: "Is it safe to disable hiberfil.sys on a laptop?"
-    a: "Disabling hibernation (`powercfg /h off`) immediately frees 6–12 GB on a 16 GB RAM machine, and normal Sleep still works — however, you lose Hibernate and Windows Fast Startup. If you never use Hibernate, it is one of the safest instant space wins."
 ---
 
-Watching your Windows `C:` drive bar turn red on a 256 GB or 512 GB laptop SSD is maddening — especially when you barely keep movies or photos on `C:`. In reality, modern Windows apps silently dump **tens of gigabytes** into hidden `%LocalAppData%`, chat histories, package caches (`npm`, `pip`, `uv`, `NuGet`), and system files like `hiberfil.sys` that Windows Disk Cleanup barely touches.
+## Start with the drive that is full
 
-Instead of downloading sketchy "PC Booster" `.exe` cleaners loaded with adware, you can generate a 100% transparent, auditable PowerShell script (with built-in **Dry-Run preview mode**) in our [Windows C: Drive Cleaner & Folder Migrator](/tools/windows-c-drive-cleaner-migrator/).
+Open **Settings → System → Storage** and note the free space on C:. If temporary files dominate, inspect the categories Windows offers. Leave Downloads and the Recycle Bin unchecked until you have reviewed their contents. If installed apps dominate, sort them by size and look for a move option in the app or its launcher.
 
-## Where 40–100 GB of C: Drive Space Usually Hides
+For personal files, start with a folder you recognize, such as exported videos. In File Explorer, check its properties and write down both Size and Size on disk. A cloud placeholder may take little local space but require a full download when copied. Check the free space on the destination volume too.
 
-| Folder / File | Typical Size | Safe Action |
-| :--- | :--- | :--- |
-| `%TEMP%` & `C:\Windows\Temp` | 2 – 15 GB | Safe to delete temp files not currently locked |
-| `C:\Windows\SoftwareDistribution\Download` | 2 – 8 GB | Safe to clear after Windows Update finishes |
-| `C:\hiberfil.sys` | 40%–75% of RAM (6–12 GB) | `powercfg /h off` (if you don't use Hibernate) |
-| Developer caches (`npm`, `pip`, `cargo`, `Gradle`) | 5 – 30 GB | Safe to prune or move cache env vars to `D:` |
-| Chat & Creative Apps (WeChat, Telegram, CapCut, Adobe Media Cache) | 15 – 80 GB | **Losslessly migrate** to `D:` / `F:` via `mklink /J` |
-| `WinSxS` Component Store | 8 – 18 GB | **Never delete manually** — only run `DISM /Online /Cleanup-Image /StartComponentCleanup` |
+## Work out whether the copy fits
 
-## How Lossless NTFS Junction Migration Works
+Say you have 8 GB free on C: and want to move 25 GB of exports to D:. With 40 GB free on D:, the copy leaves about 15 GB there. While both copies exist, C: still has only 8 GB free. If you also need 20 GB free on D: for your next project, move at most 20 GB now.
 
-Many stubborn apps hardcode their data path inside `C:\Users\<You>\AppData\Local\...` and offer no setting to move it to your larger `D:` or `F:` drive. An **NTFS Directory Junction** solves this cleanly at the OS filesystem layer:
+Use the [drive planner](/tools/windows-c-drive-cleaner-migrator/) to try your own sizes. Allow extra room for files that may grow during the transfer.
 
-1. **Close the target app completely** (including its system tray icon).
-2. **Mirror the folder to your secondary drive** using Windows' built-in `robocopy` (which preserves timestamps and handles long paths far better than drag-and-drop):
-   ```powershell
-   robocopy "C:\Users\You\AppData\Local\BigApp" "D:\C_Migrate\BigApp" /E /COPY:DAT /R:2 /W:2
-   ```
-3. **Rename the original folder as a safety backup** (`BigApp` → `BigApp.bak`) instead of deleting it blindly.
-4. **Create the transparent Junction link** back at the original C: path:
-   ```cmd
-   cmd /c mklink /J "C:\Users\You\AppData\Local\BigApp" "D:\C_Migrate\BigApp"
-   ```
-5. **Launch the app and verify everything loads normally.** Once confirmed, delete `BigApp.bak` to reclaim the entire C: space instantly.
+## Verify the copy before reclaiming space
 
-## Two Gotchas to Watch Out For
+1. Keep an independent backup of important work. Close programs that write to the folder.
+2. Copy a small batch to a new, empty destination folder. Check for skipped files or permission errors.
+3. Compare file counts and sizes. Open several files directly from the new location, including the largest one. For a video project, check linked media and try a short export.
+4. Point the relevant app at the new location and reopen it. If files are missing, keep the original and resolve the problem first.
+5. Only remove redundant originals once you have a verified copy and a backup. Recheck available space after reviewing the Recycle Bin.
 
-- **Never junction core Windows system folders:** Do not move `C:\Windows`, `C:\Program Files`, or `C:\Users\You\AppData` as a whole — Windows Update and Store apps rely on strict ACLs on those root paths. Only migrate **specific heavy app subfolders** inside `AppData` or `Documents`.
-- **App auto-updates can occasionally recreate a real folder:** After a major app update, some installers overwrite a junction with a fresh real directory on `C:`. Checking your migrated junctions once every few months (with `dir /AL`) takes five seconds and keeps `C:` permanently lean.
+## When to stop
 
-Ready to build a clean, copy-and-review `.ps1` script tailored to your exact target drive letter? Launch our [Windows C: Drive Cleaner & Folder Migrator](/tools/windows-c-drive-cleaner-migrator/).
+Avoid manually moving Windows, Program Files, entire user profiles or active application databases. Use the application's own relocation or backup feature. A directory junction redirects access to a different location. It offers no backup, and deleting files through the link can affect the destination.

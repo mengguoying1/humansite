@@ -2,7 +2,7 @@
 title: "Permanent Static QR Code & Wi-Fi QR Studio (SVG / HD PNG)"
 description: "Generate permanent, non-expiring QR codes for URLs, Wi-Fi networks, vCard contacts, and plain text. Custom colors, error correction levels, and crisp SVG/PNG downloads — 100% client-side."
 date: 2026-12-26T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "dev"
 featured: true
 weight: 2
@@ -19,6 +19,7 @@ faqs:
 
 <script src="/js/vendor/qrcode.min.js"></script>
 
+{{< tool-ui >}}
 <div class="tool-box">
   <div class="btn-row" style="margin-top:0; border-bottom:1px solid var(--border); padding-bottom:0.85rem;">
     <button type="button" class="btn" data-qr-mode="url">URL / Text</button>
@@ -122,6 +123,7 @@ faqs:
     </div>
   </div>
 </div>
+{{< /tool-ui >}}
 
 <script>
 (function(){

@@ -2,7 +2,7 @@
 title: "Free Invoice Generator (Print-Ready PDF)"
 description: "Create clean, professional freelancer and small business invoices with automatic tax, discounts, and 1-click PDF export — 100% locally in your browser."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "finance"
 weight: 5
 faqs:
@@ -14,6 +14,7 @@ faqs:
     a: "Click **Print / Save as PDF**, set Destination to **Save as PDF**, enable **Background graphics** if you want subtle header shading, and turn off browser Headers/Footers in the print dialog."
 ---
 
+{{< tool-ui >}}
 <div class="tool-box">
   <div class="no-print">
     <div class="tool-grid">
@@ -80,6 +81,7 @@ faqs:
     </div>
   </div>
 </div>
+{{< /tool-ui >}}
 
 <script>
 (function(){
@@ -95,9 +97,9 @@ faqs:
       const row = document.createElement('div');
       row.style.cssText = 'display:grid; grid-template-columns:2fr 80px 110px 42px; gap:0.5rem; align-items:center;';
       row.innerHTML =
-        '<input type="text" value="' + it.desc.replace(/"/g,'&quot;') + '" data-k="desc" data-i="' + idx + '" placeholder="Item description">' +
-        '<input type="number" value="' + it.qty + '" min="0" step="0.5" data-k="qty" data-i="' + idx + '">' +
-        '<input type="number" value="' + it.rate + '" min="0" step="1" data-k="rate" data-i="' + idx + '">' +
+        '<input type="text" value="' + it.desc.replace(/"/g,'&quot;') + '" aria-label="Item description" data-k="desc" data-i="' + idx + '" placeholder="Item description">' +
+        '<input type="number" value="' + it.qty + '" min="0" step="0.5" aria-label="Quantity" data-k="qty" data-i="' + idx + '">' +
+        '<input type="number" value="' + it.rate + '" min="0" step="1" aria-label="Unit price" data-k="rate" data-i="' + idx + '">' +
         '<button type="button" class="btn btn-secondary" style="padding:0.55rem;" data-del="' + idx + '" aria-label="Remove">×</button>';
       wrap.appendChild(row);
     });

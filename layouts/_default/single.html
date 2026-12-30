@@ -15,8 +15,8 @@
     <div class="page-meta" style="align-items:center;">
       {{ if not .Lastmod.IsZero }}<span>Updated: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "January 2, 2006" }}</time></span>{{ end }}
       {{ if $isGuide }}<span>· {{ .ReadingTime }} min read ({{ .WordCount }} words)</span>{{ end }}
-      {{ if $isTool }}<span>· 100% Client-Side (Zero Server Uploads)</span>{{ end }}
-      {{ if or $isTool $isGuide }}<span>· <a href="/editorial-policy/">Formula &amp; Accuracy Verified</a></span>{{ end }}
+      {{ if $isTool }}<span>· Runs in your browser</span>{{ end }}
+      {{ if or $isTool $isGuide }}<span>· <a href="/editorial-policy/">Editorial policy</a></span>{{ end }}
       {{ if or $isTool $isGuide }}<button type="button" class="share-pill no-print" id="copyPageUrlBtn" aria-label="Copy link to this page">Share Link</button>{{ end }}
     </div>
   </div>

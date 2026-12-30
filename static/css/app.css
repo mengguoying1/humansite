@@ -749,3 +749,12 @@ html[data-theme="dark"] .card-tag.guide { color: #38bdf8; }
   .tool-wrap { max-width: 100% !important; padding: 0 !important; }
   .tool-box { border: none !important; box-shadow: none !important; padding: 0 !important; }
 }
+
+#tt-prompt, #inv-sheet { overflow-wrap: anywhere; }
+#inv-items input { min-width: 0; }
+@media screen and (max-width: 640px) {
+  #inv-items > div { grid-template-columns: minmax(0,1fr) minmax(0,1fr) 44px !important; }
+  #inv-items [data-k="desc"] { grid-column: 1 / -1; }
+  #inv-sheet { padding: .75rem !important; }
+  #inv-sheet table { display: block; overflow-x: auto; }
+}

@@ -4,10 +4,9 @@
 
 <section class="hero">
   <div class="container">
-    <div class="hero-pill"><span class="hero-dot"></span> 100% Local Browser Engine · Zero File Uploads</div>
-    <h1>Precision Calculators &amp; <span class="hero-gradient">Privacy-First Web Tools</span></h1>
-    <p>Financial planners, local PDF merger, static QR studio, client-side image optimizers, and developer utilities engineered to run instantaneously inside your browser — no signups, no cloud uploads.</p>
-
+    <div class="hero-pill"><span class="hero-dot"></span> No account needed</div>
+    <h1>What do you want to <span class="hero-gradient">get done?</span></h1>
+    <p>Combine scans, prepare an image for upload or compare loan payments. Your files are processed in this browser.</p>
     <div class="hero-search">
       <input type="search" id="toolFilter" placeholder="Search {{ len $tools }} free tools &amp; {{ len $guides }} guides (PDF, QR, invoice, FIRE, EXIF, C: drive, JSON)..." aria-label="Search tools and guides">
       <span class="search-kbd">/</span>
@@ -25,16 +24,16 @@
 
 <div class="container">
   <div class="stats-strip">
-    <div class="stat-tile"><div><div class="stat-num">{{ len $tools }}</div><div class="stat-lbl">Interactive Utilities</div></div><span class="card-tag dev">Live</span></div>
-    <div class="stat-tile"><div><div class="stat-num">{{ len $guides }}</div><div class="stat-lbl">Reference Guides</div></div><span class="card-tag guide">Original</span></div>
-    <div class="stat-tile"><div><div class="stat-num">0 KB</div><div class="stat-lbl">Uploaded to Cloud</div></div><span class="card-tag finance">Private</span></div>
-    <div class="stat-tile"><div><div class="stat-num">&lt;100ms</div><div class="stat-lbl">Local Execution</div></div><span class="card-tag image">Fast</span></div>
+    <a class="stat-tile" href="/tools/pdf-merge-split/"><div><div class="stat-num">Merge PDFs</div><div class="stat-lbl">Reorder or extract pages</div></div><span aria-hidden="true">↗</span></a>
+    <a class="stat-tile" href="/tools/image-compressor/"><div><div class="stat-num">Shrink a photo</div><div class="stat-lbl">Set a target file size</div></div><span aria-hidden="true">↗</span></a>
+    <a class="stat-tile" href="/tools/invoice-generator/"><div><div class="stat-num">Build an invoice</div><div class="stat-lbl">Print or save as PDF</div></div><span aria-hidden="true">↗</span></a>
+    <a class="stat-tile" href="/tools/qr-code-generator/"><div><div class="stat-num">Create a QR code</div><div class="stat-lbl">For a link or Wi-Fi</div></div><span aria-hidden="true">↗</span></a>
   </div>
 
   <div id="recentToolsBar" class="recent-bar" style="display:none;"></div>
 
   <div id="noResultsBox" class="empty-search" style="display:none;">
-    <p><strong>No tools matched your filter.</strong> Try searching for <em>PDF</em>, <em>QR</em>, <em>compress</em>, <em>mortgage</em>, <em>EXIF</em>, or <em>JSON</em>.</p>
+    <p><strong>No tools or guides matched your filter.</strong> Try searching for <em>PDF</em>, <em>QR</em>, <em>compress</em>, <em>mortgage</em>, <em>EXIF</em>, or <em>JSON</em>.</p>
     <button type="button" class="btn btn-secondary" id="resetFilterBtn">Show All {{ len $tools }} Tools</button>
   </div>
 
@@ -44,7 +43,7 @@
   <section class="section" id="featured">
     <div class="section-header">
       <h2>Featured — Try Right Now</h2>
-      <p>Our most popular zero-upload studios, hardware diagnostics &amp; instant calculators</p>
+      <p>Choose a tool to see instructions and examples.</p>
     </div>
     <div class="card-grid">
       {{ range sort $featured "Weight" "asc" }}
@@ -116,7 +115,7 @@
   <section class="section cat-section" id="dev" data-section-cat="dev">
     <div class="section-header">
       <h2>Developer, QR, Hardware &amp; System Utilities</h2>
-      <p>Permanent static QR studio, Windows C: drive migrator, hardware testers, Web Crypto passwords, and JSON/LLM utilities</p>
+      <p>Permanent static QR studio, Windows C: drive planner, hardware testers, Web Crypto passwords, and JSON/LLM utilities</p>
     </div>
     <div class="card-grid">
       {{ range sort (where $tools "Params.category" "dev") "Weight" "asc" }}

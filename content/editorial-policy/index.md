@@ -1,26 +1,26 @@
 ---
-title: "Editorial & Accuracy Policy"
-description: "How MRM777 Tools verifies financial formulas, audits client-side file encoders, and maintains editorial independence."
+title: "Editorial policy and corrections"
+description: "How to interpret results, reproduce examples and report errors in MRM777 Tools."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 ---
 
-Every calculator and technical explainer on **MRM777 Tools** is built to be auditable. When someone uses a financial model to compare a mortgage refinance or uses an image scrubber to strip GPS coordinates before posting online, "close enough" is not acceptable.
+## What a result means
 
-## 1. Formula & Specification Standards
+Calculator outputs depend on the inputs, units and assumptions shown on each page. A loan estimate may differ from a lender's schedule because of fees, payment dates and rounding. Compare the first payment and the final balance before relying on a projection.
 
-- **Financial & Career Calculators:** Compounding, loan amortization, real hourly wage, profit margin, and retirement withdrawal models are cross-checked against standard actuarial and banking equations. Every calculator is tested against boundary conditions including `0%` interest rates, single-period terms, asymmetric extra payments, and long-horizon inflation adjustments.
-- **File, Image & Document Utilities:** Client-side encoders and parsers adhere to published technical specifications — including ISO/IEC 18004 (QR Code error-correction Reed-Solomon matrices), RFC 8259 (JSON), WCAG 2.1 relative luminance contrast ratios, Exif 2.32 JPEG/APP1 segment rules, and SI/IEC binary-vs-decimal unit definitions.
-- **Cryptographic & System Tools:** Password generation relies exclusively on browser-native OS entropy (`window.crypto.getRandomValues`) rather than predictable `Math.random()` PRNGs. System scripts (such as our [Windows C: Drive Cleaner & Migrator](/tools/windows-c-drive-cleaner-migrator/)) generate human-readable PowerShell code with a non-destructive Dry-Run mode rather than opaque compiled binaries.
+For file tools, keep your original until you have opened the output. The [PDF page selection example](/tools/pdf-merge-split/) shows how to check order and page count. The [drive planner](/tools/windows-c-drive-cleaner-migrator/) uses the numbers you enter and cannot inspect your computer.
 
-## 2. Human-First Documentation
+## Reporting an error
 
-Our [Reference Guides](/guides/) and tool documentation focus on real operational pitfalls: why a 1% ETF expense ratio quietly eats six figures over 30 years, why social apps don't always strip EXIF GPS tags when files are sent as originals, or why confusing markup with gross margin wipes out retail profit. We avoid padded filler so you can verify the math and get back to work.
+[Contact us](/contact/) with the page URL, browser, a small fictional example, the expected result and what appeared instead. Do not send passwords, personal documents or financial records.
 
-## 3. Advertising & Editorial Independence
+## Changes on December 30, 2026
 
-MRM777 Tools is supported by display advertising (including Google AdSense) so that every utility remains free without paywalls or watermarks. Advertising never influences calculator outputs, default presets, format comparisons, or editorial recommendations.
+- Fixed missing controls on the PDF, QR and invoice pages.
+- PDF extraction now stops if any page number is outside the document.
+- Replaced Windows cleanup commands with a capacity planner. Previously downloaded scripts are independent of this update. Do not run old copies.
 
-## 4. Corrections & Revision Log
+## Advertising
 
-When a reader reports a valid rounding discrepancy, specification update, or browser compatibility regression via our [Contact Page](/contact/) (`support@mrm777.win`), we reproduce the issue, patch the tool or guide, and update the page's visible `Updated` timestamp.
+Advertising may appear on this site. Ads do not determine tool results or recommendations. See the [privacy policy](/privacy/) for details.
