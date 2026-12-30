@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   {{ with .Site.Params.googleVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
-  {{ with .Site.Params.bingVerification }}<meta name="msvalidate.01" content="{{ . }}">{{ end }}
+  {{ with (.Site.Params.bingVerification | default "C3769BD04E19C28493A051F9D763D78B") }}<meta name="msvalidate.01" content="{{ . }}">{{ end }}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Params.brandName }}{{ end }}</title>
   {{- $desc := .Params.description | default .Site.Params.description -}}
