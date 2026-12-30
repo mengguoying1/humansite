@@ -1,0 +1,75 @@
+<button type="button" id="analytics-settings" class="theme-btn" hidden>Analytics settings</button>
+<aside id="analytics-choice" hidden aria-label="Optional analytics">
+  <div>Allow Google Analytics cookies to measure visits and tool use? <a href="/privacy/#analytics">Details</a></div>
+  <div class="choices"><button class="theme-btn" type="button" id="analytics-no">Decline</button><button class="theme-btn" type="button" id="analytics-yes">Allow</button></div>
+</aside>
+<style>
+#analytics-choice:not([hidden]){position:fixed;z-index:110;bottom:12px;right:12px;max-width:min(390px,calc(100vw - 24px));padding:14px 18px;color:var(--text);background:var(--surface);border:1px solid var(--border-strong);border-radius:16px;box-shadow:var(--shadow-lg);font-size:14px;line-height:1.45}
+#analytics-choice .choices{display:flex;justify-content:flex-end;gap:10px;margin-top:10px}
+#analytics-choice button{min-height:38px;padding:6px 20px}
+#analytics-settings[hidden],#analytics-choice[hidden]{display:none}
+@media print{#analytics-choice,#analytics-settings{display:none!important}}
+</style>
+<script>
+(() => {
+  const id = 'G-4ZRTFWC57R';
+  const key = 'mrm-analytics-v1';
+  const panel = document.getElementById('analytics-choice');
+  const settings = document.getElementById('analytics-settings');
+  const block = 'ga-disable-' + id;
+  let loaded = false;
+  function start(){
+    if (loaded){window[block]=false;return}
+    if (location.hostname !== 'www.mrm777.win') return;
+    loaded = true;
+    window[block] = false;
+    window.dataLayer = window.dataLayer || [];
+    function tag(){ window.dataLayer.push(arguments); }
+    tag('js',new Date());
+    let source = '';
+    try { source = new URL(document.referrer).origin + '/'; } catch {}
+    tag('config',id,{
+      page_location: document.querySelector('link[rel="canonical"]').href,
+      page_referrer: source,
+      allow_google_signals:false,
+      allow_ad_personalization_signals:false
+    });
+    const script = document.createElement('script');
+    script.async = true;
+    script.referrerPolicy = 'origin';
+    script.src = 'https://www.googletagmanager.com/gtag/js?id='+id;
+    document.head.appendChild(script);
+    document.addEventListener('click', e => {
+      if(window[block] || !e.isTrusted)return;
+      const el=e.target.closest('button,a');
+      if(!el)return;
+      if(el.id==='favorite' && el.getAttribute('aria-pressed')==='true')tag('event','save_tool');
+      if(el.matches('a[download][href],#pdf-merge-go,#pdf-split-go,#id-dl-single,#id-dl-sheet,#rd-dl,#sb-download'))tag('event','export_click');
+    });
+  }
+  function choose(value){
+    panel.hidden=true;
+    try {localStorage.setItem(key,value)} catch {}
+    if(value==='yes')start();
+    else {
+      window[block]=true;
+      for(const name of ['_ga','_ga_'+id.slice(2)]){
+        for(const domain of ['', ';domain=mrm777.win',';domain=www.mrm777.win'])
+          document.cookie=name+'=;Max-Age=0;path=/'+domain;
+      }
+
+    }
+  }
+  settings.hidden=false;
+  settings.onclick=()=>{panel.hidden=false;document.getElementById('analytics-no').focus()};
+  document.getElementById('analytics-no').onclick=()=>choose('no');
+  document.getElementById('analytics-yes').onclick=()=>choose('yes');
+  let pref;
+  try{pref=localStorage.getItem(key)}catch{}
+  if(pref==='yes')start();
+  else if(pref!=='no')panel.hidden=false;
+  window.addEventListener('storage',e=>{
+    if((e.key===key || e.key===null) && e.newValue!=='yes')window[block]=true;
+  });
+})();
+</script>

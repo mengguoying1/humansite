@@ -21,6 +21,12 @@ The standard share button copies the page address. **Copy link with inputs** on 
 
 Public GitHub issue reports are visible to others. Do not post personal information. External resources such as Google Fonts and advertising scripts can receive page requests independently of local file processing.
 
+## Optional Google Analytics {#analytics}
+
+If you choose **Allow**, Google Analytics uses cookies to count visits, returning browsers and interactions such as saving a tool or clicking an export button. Export clicks do not confirm that a file was saved. The site sends the canonical page address and referring origin. Our analytics events omit tool inputs, file names and URL parameters. Google receives technical data such as device and browser information.
+
+Choose **Decline** to keep using the tools without this measurement. You can change your choice under **Analytics settings** in the footer. Declining stops further measurement on this page. Your choice is stored in this browser. These controls cover analytics only. Advertising is described separately below. [How Google uses data](https://policies.google.com/technologies/partner-sites).
+
 ## 2. Server Log Data
 
 Like standard static websites, our hosting and DNS providers may process basic technical request logs — including IP address, browser user-agent, referring URL, and timestamps — strictly for security, DDoS protection, and content delivery.
