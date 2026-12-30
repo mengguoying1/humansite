@@ -234,6 +234,8 @@ faqs:
 })();
 </script>
 
+[Check size and format before submitting](/guides/fit-a-photo-to-an-upload-form/).
+
 ## Check the size before printing
 
 Choose the 35 × 45 mm preset to make a 413 × 531 pixel portrait. The sheet fits four columns and two rows. Print at 6 × 4 inches, turn off automatic enlargement, then measure one portrait with a ruler before cutting the rest.

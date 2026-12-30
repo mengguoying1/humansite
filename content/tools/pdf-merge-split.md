@@ -381,6 +381,8 @@ faqs:
 })();
 </script>
 
+[Try the three-page PDF order test](/guides/prepare-a-private-document-packet/).
+
 ## Extract a packet in a different order
 
 Suppose a five-page scan has a cover on page 1, receipts on pages 2 and 3, a private note on page 4 and a summary on page 5. Choose **Split / Extract / Rotate** and enter `5, 1-3`. Open the download and check for four pages with the summary first. Page numbers count from the first sheet, even when the printed numbering starts later.

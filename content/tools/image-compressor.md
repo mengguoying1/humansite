@@ -180,13 +180,13 @@ faqs:
 })();
 </script>
 
+[Troubleshoot an upload limit](/guides/fit-a-photo-to-an-upload-form/).
+
 ## Fit a batch under a strict upload limit
 
 Select up to ten still images. For a form that accepts JPEG under 100 KB, select JPEG and click **Under 100 KB**. Each successful download is smaller than 100,000 bytes. A file of 101,000 bytes can appear smaller than 100 KiB in a file manager and still fail this check.
 
 The tool tries several quality settings before reducing dimensions. Check each output against the minimum width and height on the form. If your image must remain exactly 600 × 600, check the dimensions after compression. Manual quality or width changes reset the target. Click the size button again to reapply it.
-
-[Troubleshoot a rejected 100 KB photo with a worked example](/guides/fit-a-photo-to-an-upload-form/).
 
 ## Recommended Settings for Websites & Forms
 

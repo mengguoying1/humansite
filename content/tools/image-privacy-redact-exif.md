@@ -248,6 +248,8 @@ faqs:
 })();
 </script>
 
+[Prepare a screenshot for sharing](/guides/screenshot-to-share-card/).
+
 ## Check a photo before sharing it
 
 The scan checks the first 1 MB of a JPEG for a standard EXIF GPS directory pointer. It does not read coordinates, check every metadata format or detect street signs in the picture.

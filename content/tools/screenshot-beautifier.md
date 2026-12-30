@@ -253,6 +253,8 @@ faqs:
 })();
 </script>
 
+[Compare three tested export sizes](/guides/screenshot-to-share-card/).
+
 ## Fit a screenshot to a post
 
 For a link preview, choose 1200 × 630. A tall phone capture will appear narrow because the whole screenshot stays visible. Switch to Story for a portrait post or crop to the relevant section before framing. Use Square to show a single chart.

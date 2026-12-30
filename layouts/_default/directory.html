@@ -1,0 +1,23 @@
+{{ define "main" }}
+<div class="container section">
+  <h1>Site map</h1>
+  <p><a href="/">Home</a> · <a href="/tools/">All tools</a> · <a href="/guides/">All guides</a></p>
+  <div class="card-grid">
+    {{ range slice (slice "image" "Images, PDF & media") (slice "dev" "Developer & device tools") (slice "finance" "Finance & business") (slice "health" "Health & fitness") (slice "guides" "Practical guides") (slice "site" "About this site") }}
+      {{ $key := index . 0 }}
+      <section class="tool-box">
+        <h2>{{ index . 1 }}</h2>
+        <ul style="padding-left:1rem;line-height:1.55">
+        {{ range $.Site.RegularPages.ByTitle }}
+          {{ $group := "site" }}
+          {{ if eq .Section "tools" }}{{ $group = .Params.category }}{{ else if eq .Section "guides" }}{{ $group = "guides" }}{{ end }}
+          {{ if and (eq $key $group) (ne .RelPermalink $.RelPermalink) }}
+          <li style="margin:.65rem 0"><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+          {{ end }}
+        {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+  </div>
+</div>
+{{ end }}
