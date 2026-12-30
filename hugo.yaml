@@ -19,3 +19,8 @@ markup:
   goldmark:
     renderer:
       unsafe: true
+
+minify:
+  tdewolff:
+    html:
+      keepQuotes: true
