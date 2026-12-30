@@ -2,7 +2,7 @@
 title: "FIRE & Retirement Independence Calculator"
 description: "Calculate your FIRE target number (25x rule), savings rate, and exact years to financial independence based on spending and investment returns."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "finance"
 weight: 6
 faqs:
@@ -11,7 +11,7 @@ faqs:
   - q: "Should I use nominal (9%) or real inflation-adjusted (6%) returns?"
     a: "Use **real (inflation-adjusted) returns** — typically `5.5%` to `7%` for a diversified equity-heavy portfolio — so your projected FIRE target stays expressed in today's dollars rather than inflated future dollars."
   - q: "Can I share my FIRE scenario with a partner?"
-    a: "Yes. Click **Copy Shareable Link** to encode your inputs directly into the URL query string — no account or cloud database required."
+    a: "Yes. Click **Copy link with inputs** to encode your inputs directly into the URL fragment — no account or cloud database required."
 ---
 
 <div class="tool-box">
@@ -24,7 +24,7 @@ faqs:
     <div class="field"><label for="fr-swr">Safe Withdrawal Rate (%)</label><input type="number" id="fr-swr" value="4.0" min="2" max="6" step="0.1"></div>
   </div>
   <div class="btn-row">
-    <button type="button" class="btn btn-secondary" id="fr-share">Copy Shareable Plan Link</button>
+    <button type="button" class="btn btn-secondary" id="fr-share">Copy link with inputs</button>
   </div>
   <div class="result-grid">
     <div class="result-card highlight"><div class="result-label">FIRE Target Number</div><div class="result-value" id="fr-target">$0</div></div>
@@ -86,12 +86,12 @@ faqs:
       ret: document.getElementById('fr-ret').value,
       swr: document.getElementById('fr-swr').value
     });
-    navigator.clipboard.writeText(location.origin + location.pathname + '?' + q.toString());
+    navigator.clipboard.writeText(location.origin + location.pathname + '#' + q.toString());
     this.textContent = 'Plan Link Copied!';
-    setTimeout(() => { this.textContent = 'Copy Shareable Plan Link'; }, 1800);
+    setTimeout(() => { this.textContent = 'Copy link with inputs'; }, 1800);
   });
   (function(){
-    const sp = new URLSearchParams(location.search);
+    const sp = new URLSearchParams(location.hash.slice(1) || location.search);
     ['age','port','inc','exp','ret','swr'].forEach(k => { if (sp.has(k)) document.getElementById('fr-' + k).value = sp.get(k); });
   })();
   calc();

@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  {{ with .Site.Params.googleVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
+  {{ with .Site.Params.bingVerification }}<meta name="msvalidate.01" content="{{ . }}">{{ end }}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Params.brandName }}{{ end }}</title>
   {{- $desc := .Params.description | default .Site.Params.description -}}
@@ -53,7 +55,7 @@
 
   {{- /* Bulletproof JSON-LD Structured Data */ -}}
   {{- $logoObj := dict "@type" "ImageObject" "url" ("/favicon-512.png" | absURL) "width" 512 "height" 512 -}}
-  {{- $orgObj := dict "@type" "Organization" "name" .Site.Params.brandName "url" .Site.BaseURL "email" .Site.Params.email "logo" $logoObj -}}
+  {{- $orgObj := dict "@type" "Organization" "name" .Site.Params.brandName "url" .Site.BaseURL "logo" $logoObj -}}
   {{- $graph := slice -}}
   {{- if .IsHome -}}
     {{- $ws := dict "@type" "WebSite" "name" .Site.Params.brandName "url" .Site.BaseURL "description" $desc "publisher" $orgObj -}}

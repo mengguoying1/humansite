@@ -2,7 +2,7 @@
 title: "Compound Interest Calculator"
 description: "Calculate compound interest growth with monthly contributions, custom compounding frequency, and a full year-by-year breakdown table."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "finance"
 weight: 1
 faqs:
@@ -44,7 +44,7 @@ faqs:
   </div>
   <div class="btn-row">
     <button class="btn" id="ci-calc">Calculate Growth</button>
-    <button class="btn btn-secondary" id="ci-share">Copy Shareable Link</button>
+    <button class="btn btn-secondary" id="ci-share">Copy link with inputs</button>
     <button class="btn btn-secondary" id="ci-reset">Reset Defaults</button>
   </div>
   <div class="result-grid">
@@ -62,7 +62,7 @@ faqs:
     </div>
     <div class="result-card">
       <div class="result-label">Interest Share</div>
-      <div class="result-value" id="ci-share">0%</div>
+      <div class="result-value" id="ci-interest-share">0%</div>
     </div>
   </div>
   <div class="chart-box">
@@ -113,7 +113,7 @@ faqs:
     document.getElementById('ci-final').textContent = fmt(balance);
     document.getElementById('ci-contrib').textContent = fmt(totalContrib);
     document.getElementById('ci-interest').textContent = fmt(totalInt);
-    document.getElementById('ci-share').textContent = share;
+    document.getElementById('ci-interest-share').textContent = share;
     document.getElementById('ci-table-wrap').innerHTML = rows;
 
     // Render crisp SVG stacked bar chart
@@ -148,13 +148,13 @@ faqs:
       y: document.getElementById('ci-years').value,
       n: document.getElementById('ci-freq').value
     });
-    const url = location.origin + location.pathname + '?' + q.toString();
+    const url = location.origin + location.pathname + '#' + q.toString();
     navigator.clipboard.writeText(url);
     this.textContent = 'Link Copied!';
-    setTimeout(() => { this.textContent = 'Copy Shareable Link'; }, 1800);
+    setTimeout(() => { this.textContent = 'Copy link with inputs'; }, 1800);
   });
   (function loadParams(){
-    const sp = new URLSearchParams(location.search);
+    const sp = new URLSearchParams(location.hash.slice(1) || location.search);
     if (sp.has('p')) document.getElementById('ci-principal').value = sp.get('p');
     if (sp.has('m')) document.getElementById('ci-monthly').value = sp.get('m');
     if (sp.has('r')) document.getElementById('ci-rate').value = sp.get('r');

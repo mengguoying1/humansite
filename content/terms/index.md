@@ -23,4 +23,4 @@ Original guides, site design, and custom client-side utility code published on M
 
 ## 4. Changes to These Terms
 
-We may update these Terms of Use periodically as we add new utilities. Questions can be sent to `support@mrm777.win`.
+We may update these Terms of Use periodically as we add new utilities. See our [contact options](/contact/).

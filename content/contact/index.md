@@ -2,19 +2,15 @@
 title: "Contact Us"
 description: "Contact the MRM777 Tools team for bug reports, calculator formula questions, feature requests, or privacy inquiries."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 ---
 
-Found a calculation edge case, hit a browser compatibility quirk on mobile Safari or Firefox, or have an idea for a client-side utility that would save you time? We read every email directly and aim to reply within **1–2 business days**.
+## Report a bug or request a feature
 
-## Direct Email
+[Open a public issue on GitHub](https://github.com/mengguoying1/humansite/issues/new) or [check existing reports](https://github.com/mengguoying1/humansite/issues). A GitHub account is required to post. Reports are public.
 
-**support@mrm777.win**
+Include the tool name, device, browser and a fictional example. For example, “On the image compressor, I chose a 50 KB target for two photos in Edge. Only the first download appeared.” Include the result you expected.
 
-## What to Include for Fast Troubleshooting
+Never post personal files, account details, screenshots containing private information or calculator links with your inputs. For private inquiries, the listed email is support@mrm777.win. Delivery to this address is currently unverified. Send only a general inquiry until you receive a reply.
 
-- **Calculator or formula discrepancy:** Share the page URL, the exact numbers you entered, the result you expected, and which compounding or rounding convention you are comparing against.
-- **Image, PDF, or hardware tool issue:** Let us know your operating system, browser version (e.g., Chrome 131 on Windows 11 or Safari on iOS), and file format/size — do **not** attach sensitive personal documents; a description of the file type is plenty.
-- **Privacy, GDPR/CCPA, or policy inquiries:** Include `[PRIVACY]` or `[POLICY]` in the email subject line so we can prioritize your request.
-
-Before writing in about how file uploads are handled, remember that MRM777 Tools processes files strictly in your local browser memory — see our [Privacy Policy](/privacy/) and [About Page](/about/) for technical verification steps.
+[Read how files and browser preferences are handled](/privacy/).

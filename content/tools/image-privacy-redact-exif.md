@@ -2,7 +2,7 @@
 title: "Image Privacy Redact, Mosaic Blur & EXIF GPS Scrubber"
 description: "Paint mosaic, blur, or blackout bars over sensitive text, faces, and license plates while stripping hidden EXIF GPS & camera metadata — 100% locally in your browser."
 date: 2026-12-10T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "image"
 featured: true
 weight: 2
@@ -18,7 +18,7 @@ faqs:
 <div class="tool-box">
   <div class="dropzone" id="rd-drop" style="padding:1.35rem 1rem; margin-bottom:1.1rem;">
     <strong>Press Ctrl+V (Cmd+V) to paste a screenshot</strong>, or click / drag any JPG, PNG, or WebP photo here<br>
-    <span style="font-size:0.83rem; color:var(--text-muted);">Strips 100% of hidden EXIF GPS coordinates &amp; camera metadata automatically · Zero server uploads</span>
+    <span style="font-size:0.83rem; color:var(--text-muted);">Export a fresh copy and check it before sharing · Zero server uploads</span>
     <input type="file" id="rd-file" accept="image/*" style="display:none;">
   </div>
 
@@ -26,8 +26,8 @@ faqs:
     <div class="field">
       <label for="rd-mode">Redaction Style</label>
       <select id="rd-mode">
-        <option value="mosaic" selected>Pixelate / Mosaic (Irreversible)</option>
-        <option value="black">Solid Blackout Bar (Legal / Secure)</option>
+        <option value="mosaic">Mosaic (visual effect only)</option>
+        <option value="black" selected>Solid blackout (recommended for text)</option>
         <option value="blur">Heavy Blur</option>
       </select>
     </div>
@@ -50,6 +50,7 @@ faqs:
     <button type="button" class="btn btn-secondary" id="rd-reset" disabled>Reset All</button>
   </div>
 
+  <div id="gps-check" role="status"></div>
   <div id="rd-info" style="font-size:0.86rem; color:var(--success); font-weight:600; margin-bottom:0.75rem;"></div>
 
   <div style="background:var(--surface-alt); border:1px solid var(--border); border-radius:12px; padding:0.75rem; text-align:center; overflow:auto;">
@@ -74,13 +75,41 @@ faqs:
 
   strEl.addEventListener('input', () => { document.getElementById('rd-str-v').textContent = strEl.value; });
 
+  let revision=0;
+  function checkGps(bytes) {
+    const v = new DataView(bytes);
+    if(v.byteLength<4 || v.getUint16(0)!==0xffd8) return 'GPS scan supports JPEG only.';
+    try {
+      for(let p=2;p+4<=v.byteLength;){
+        const tag=v.getUint16(p), len=v.getUint16(p+2);
+        if(tag===0xffda || tag===0xffd9) break;
+        const end=p+2+len;
+        if(len<2 || end>v.byteLength || tag<0xff00) throw Error();
+        if(tag===0xffe1 && len>=16 && v.getUint32(p+4)===0x45786966){
+          const t=p+10, le=v.getUint16(t)===0x4949;
+          if(v.getUint16(t+2,le)!==42) throw Error();
+          const dir=t+v.getUint32(t+4,le);
+          const n=v.getUint16(dir,le);
+          if(dir+2+n*12>end) throw Error();
+          for(let i=0;i<n;i++) if(v.getUint16(dir+2+i*12,le)===0x8825) return 'JPEG GPS metadata pointer detected. Avoid sharing the original.';
+        }
+        p=end;
+      }
+      return 'No standard JPEG EXIF GPS pointer found. Other location clues may remain.';
+    } catch {return 'Could not verify EXIF. Review the exported copy.'}
+  }
   function loadFile(file) {
     if (!file) return;
+    const token=++revision;
+    const gps=document.getElementById('gps-check');
+    gps.textContent='Checking JPEG metadata…';
+    file.slice(0,1048576).arrayBuffer().then(buf=>{if(token===revision)gps.textContent=checkGps(buf)});
     fileName = file.name ? file.name.replace(/\.[^.]+$/, '') : 'screenshot';
     const r = new FileReader();
     r.onload = ev => {
       const img = new Image();
       img.onload = () => {
+        if(token!==revision)return;
         baseImg = img;
         boxes = [];
         canvas.width = img.width;
@@ -90,7 +119,7 @@ faqs:
         document.getElementById('rd-dl').disabled = false;
         document.getElementById('rd-undo').disabled = true;
         document.getElementById('rd-reset').disabled = false;
-        info.textContent = 'Loaded ' + img.width + '×' + img.height + ' — Drag across any area to redact. Export automatically strips all EXIF GPS & camera metadata.';
+        info.textContent = 'Loaded ' + img.width + '×' + img.height + ' — Drag across any area to redact. Review the exported copy.';
         render();
       };
       img.src = ev.target.result;
@@ -219,19 +248,10 @@ faqs:
 })();
 </script>
 
-## Why You Should Never Upload Sensitive Photos to Cloud Tools or AI Chats
+## Check a photo before sharing it
 
-Before sharing a bank screenshot, contract, chat log, or smartphone photo online, two hidden privacy leaks catch people off guard:
-1. **Hidden EXIF Metadata:** Smartphone photos embed exact **GPS latitude/longitude coordinates**, device model, and capture timestamps inside the JPEG header. Re-encoding through our local Canvas engine strips 100% of EXIF tags automatically.
-2. **Reversible Blur vs. True Redaction:** For maximum security on passwords, account numbers, or personal IDs, use **Solid Blackout Bar** or high-block-size **Pixelate / Mosaic** — once flattened into PNG/JPEG pixels, the original characters are permanently destroyed.
+The scan checks the first 1 MB of a JPEG for a standard EXIF GPS directory pointer. It does not read coordinates, check every metadata format or detect street signs in the picture.
 
-## Why Local Canvas Redaction Beats Cloud "EXIF Removers"
+Use solid blackout over names, addresses and QR codes. Cover a margin beyond the text. Blur and mosaic can leave recognizable patterns. Export a new image and reopen that file here to review the pixels at full size. Keep the original private.
 
-Uploading an **unredacted** photo of your ID, home, or financial dashboard to a remote "privacy scrubber" defeats the entire point of privacy — the raw file with GPS coordinates and sensitive numbers just crossed a third-party server. Running the scrub inside your local browser guarantees the sensitive pixels never leave your machine.
-
-### Quick Privacy Checklist Before Sharing Screenshots
-- **Use Solid Blackout** over phone numbers, account IDs, email addresses, QR codes, and license plates.
-- **Check browser chrome:** Crop or black out open tab titles, bookmark bars, and desktop notifications.
-- **Export a fresh file** so hidden EXIF GPS coordinates and uncropped camera thumbnails are stripped cleanly.
-
-Learn more about what smartphones hide inside JPEGs in our [EXIF Privacy & Safe Screenshot Redaction Guide](/guides/exif-privacy-redaction-guide/).
+[Read the screenshot redaction checklist](/guides/exif-privacy-redaction-guide/).

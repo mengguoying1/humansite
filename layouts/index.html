@@ -32,6 +32,7 @@
     <a href="/tools/invoice-generator/"><svg style="color:#00876d" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h14v20l-4-2-3 2-3-2-4 2zM9 7h6M9 11h6M12 15h3"/></svg><div><b>Create an invoice</b><small>Save a printable PDF</small></div><span>↗</span></a>
     <a href="/tools/json-formatter/"><svg style="color:#286fd8" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H7Q5 3 5 6v3q0 3-3 3 3 0 3 3v3q0 3 2 3h2M15 3h2q2 0 2 3v3q0 3 3 3-3 0-3 3v3q0 3-2 3h-2"/></svg><div><b>Format JSON</b><small>Check syntax</small></div><span>↗</span></a>
   </div>
+  <div class="recent-bar" id="savedTools" style="display:none">Saved tools</div>
   <div id="recentToolsBar" class="recent-bar" style="display:none;"></div>
 
   <div id="noResultsBox" class="empty-search" style="display:none;">
@@ -219,6 +220,19 @@
 
   // Render Recently Used Tools from localStorage
   try {
+    const savedBar=document.getElementById('savedTools');
+    function syncSaved(){
+      savedBar.textContent='Saved tools';
+      JSON.parse(localStorage.getItem('mrm-saved')||'[]').forEach(url=>{
+        const tool=Array.from(document.querySelectorAll('.tool-item')).find(a=>a.pathname===url);
+        if(!tool)return;
+        const chip=document.createElement('a');chip.href=url;chip.className='recent-chip';
+        chip.textContent=tool.querySelector('h3').textContent.split('(')[0];savedBar.append(chip);
+      });
+      savedBar.style.display=savedBar.children.length?'flex':'none';
+    }
+    window.addEventListener('pageshow',syncSaved);
+    syncSaved();
     var recent = JSON.parse(localStorage.getItem('mrm-recent-tools') || '[]');
     var bar = document.getElementById('recentToolsBar');
     if (bar && recent.length > 0) {

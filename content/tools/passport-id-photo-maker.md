@@ -1,14 +1,14 @@
 ---
 title: "Passport, Visa & ID Photo Cropper + 4×6 Printable Sheet Maker"
-description: "Crop your real photo to exact US Passport (2x2 in), Schengen/UK (35x45mm), or 1-inch/2-inch ID dimensions and export a 300 DPI 4x6 printable sheet — 100% locally."
+description: "Crop your real photo to exact US Passport (2x2 in), Schengen/UK (35x45mm), or 1-inch/2-inch ID dimensions and export an 1800 × 1200 pixel print sheet — 100% locally."
 date: 2026-12-10T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "image"
 featured: true
 weight: 3
 faqs:
   - q: "Does this tool output true 300 DPI dimensions for printing?"
-    a: "Yes. US 2×2 inch exports at exact `600 × 600 px`, Schengen 35×45 mm at `413 × 531 px`, and China 1-inch/2-inch presets at exact 300 DPI pixel grids — plus a ready-to-print 4×6 inch (`1200 × 1800 px`) 6-up/8-up collage sheet."
+    a: "The sheet is 1800 × 1200 pixels. Select 6 × 4 inches in print settings for 300 pixels per inch. File metadata alone does not set the print size."
   - q: "What if the online visa portal rejects files over 200 KB?"
     a: "After cropping your ID photo here, run the exported JPEG through our [Image Compressor](/tools/image-compressor/) and click **Under 200 KB** (or **Under 100 KB**) to hit the portal limit without cropping again."
   - q: "Is my face photo sent to any AI cloud server?"
@@ -18,7 +18,7 @@ faqs:
 <div class="tool-box">
   <div class="dropzone" id="id-drop" style="padding:1.35rem 1rem; margin-bottom:1.1rem;">
     <strong>Click to select a portrait photo</strong> or drag &amp; drop here<br>
-    <span style="font-size:0.83rem; color:var(--text-muted);">Never alters your face with AI (zero visa rejection risk) · Exports 300 DPI single photo &amp; 4×6 printable sheet</span>
+    <span style="font-size:0.83rem; color:var(--text-muted);">Check the issuing authority’s requirements. Cropping alone cannot guarantee acceptance.</span>
     <input type="file" id="id-file" accept="image/*" style="display:none;">
   </div>
 
@@ -48,8 +48,9 @@ faqs:
   </div>
 
   <div class="btn-row">
-    <button type="button" class="btn" id="id-dl-single" disabled>Download Single 300 DPI Photo</button>
-    <button type="button" class="btn" id="id-dl-sheet" disabled>Download 4×6" Printable Sheet (6–8 Photos)</button>
+    <output id="print-spec" style="width:100%"></output>
+    <button type="button" class="btn" id="id-dl-single" disabled>Download single JPEG</button>
+    <button type="button" class="btn" id="id-dl-sheet" disabled>Download 4×6" Printable Sheet</button>
     <button type="button" class="btn btn-secondary" id="id-center" disabled>Re-Center</button>
   </div>
 
@@ -143,7 +144,7 @@ faqs:
     drawSingleToCanvas(single, false);
 
     const pw = sp.w * scale, ph = sp.h * scale;
-    const gap = Math.max(2, Math.round(14 * scale));
+    const gap = Math.max(0, Math.min(14 * scale, (SW - sp.cols * pw)/(sp.cols-1), (SH - sp.rows * ph)/(sp.rows-1)));
     const totalW = sp.cols * pw + (sp.cols - 1) * gap;
     const totalH = sp.rows * ph + (sp.rows - 1) * gap;
     const startX = (SW - totalW) / 2;
@@ -156,7 +157,7 @@ faqs:
         g.drawImage(single, px, py, pw, ph);
         g.strokeStyle = '#cbd5e1';
         g.lineWidth = Math.max(1, scale * 2);
-        g.strokeRect(px, py, pw, ph);
+        if (gap > 2) g.strokeRect(px-1, py-1, pw+2, ph+2);
       }
     }
     return c;
@@ -165,6 +166,7 @@ faqs:
   function refresh() {
     const sp = getSpec();
     document.getElementById('id-zv').textContent = zoomEl.value;
+    document.getElementById('print-spec').textContent = sp.w+' × '+sp.h+' px per photo · '+(sp.cols*sp.rows)+' copies on a 6 × 4 inch sheet'+(sp.w===600?' · Edge-to-edge printing required':'');
     const dispH = 320;
     const dispW = Math.round(dispH * (sp.w / sp.h));
     cPrev.width = dispW; cPrev.height = dispH;
@@ -232,12 +234,10 @@ faqs:
 })();
 </script>
 
-## Why Real Cropping Beats AI Photo Generators for Passports
+## Check the size before printing
 
-Consulates and passport offices use automated biometric checks — any AI-generated or AI-beautified portrait that alters skin texture, eye spacing, or jawlines risks **automatic visa rejection**. Taking a well-lit photo in front of a plain white wall and cropping it deterministically to exact **300 DPI** pixel geometry guarantees your biometrics remain 100% authentic.
+Choose the 35 × 45 mm preset to make a 413 × 531 pixel portrait. The sheet fits four columns and two rows. Print at 6 × 4 inches, turn off automatic enlargement, then measure one portrait with a ruler before cutting the rest.
 
-## How to Print 6–8 Passport Photos for Under $0.50
+Six 600 × 600 pixel portraits use the entire sheet. If your printer adds margins or enlarges borderless prints, use the single JPEG and set its physical size in your print application instead. The background selector fills empty canvas only. It cannot remove the background behind a person.
 
-1. Upload your portrait, choose your standard (**US 2×2 in**, **Schengen 35×45 mm**, or **1-inch / 2-inch**), and drag your face so your eyes align with the horizontal blue guide.
-2. Click **Download 4×6" Printable Sheet**.
-3. Print the downloaded `1800×1200` JPEG as a standard **4×6 inch glossy photo** at any local photo kiosk, CVS, Walgreens, or home photo printer (select "Actual Size / Do Not Fit-to-Page") and cut along the light gray border lines.
+For online submission, check both dimensions and file size. After [compressing a copy](/tools/image-compressor/), compare the output dimensions with the original crop.

@@ -72,7 +72,7 @@ API responses, webhook payloads, and configuration files frequently contain bear
 - **Single quotes:** Keys and strings must use double quotes (`"key"`), never single quotes (`'key'`).
 - **Comments:** Standard RFC 8259 JSON does not allow `//` or `/* */` comments.
 
-Need to debug a tricky parser failure? Read our [10 Most Common JSON Syntax Errors Guide](/guides/json-syntax-errors-fix/).
+Need to debug a tricky parser failure? Read our [JSON syntax troubleshooting guide](/guides/json-syntax-errors-fix/).
 
 ## Quick Checklist When JSON Fails to Parse
 

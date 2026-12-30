@@ -2,7 +2,7 @@
 title: "Screenshot Beautifier & Mockup Studio (Free, No Watermark)"
 description: "Paste (Ctrl+V) or drop any screenshot to wrap it in macOS window frames, studio mesh gradients, rounded corners, and deep shadows — 100% local HD PNG export."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "image"
 featured: true
 weight: 1
@@ -24,6 +24,8 @@ faqs:
 
   <div class="tool-grid">
     <div class="field">
+      <label for="sb-size">Output canvas</label>
+      <select id="sb-size"><option value="0">Fit screenshot</option><option value="1200x630">Link preview · 1200 × 630</option><option value="1080x1080">Square · 1080 × 1080</option><option value="1080x1920">Story · 1080 × 1920</option></select>
       <label for="sb-bg">Background Preset</label>
       <select id="sb-bg">
         <option value="linear-1" selected>Indigo Pulse (Linear)</option>
@@ -123,8 +125,8 @@ faqs:
   function render() {
     if (!srcImg) return;
     const pad = parseInt(document.getElementById('sb-pad').value) || 64;
-    const rad = parseInt(document.getElementById('sb-rad').value) || 16;
-    const sh = parseInt(document.getElementById('sb-shadow').value) || 45;
+    const rad = parseInt(document.getElementById('sb-rad').value);
+    const sh = parseInt(document.getElementById('sb-shadow').value);
     const frame = document.getElementById('sb-frame').value;
     const title = document.getElementById('sb-title').value || '';
     const bgKey = document.getElementById('sb-bg').value;
@@ -133,14 +135,13 @@ faqs:
     document.getElementById('sb-rad-v').textContent = rad;
     document.getElementById('sb-sh-v').textContent = sh;
 
-    const maxW = 1280;
-    const scale = srcImg.width > maxW ? (maxW / srcImg.width) : 1;
-    const iw = Math.round(srcImg.width * scale);
-    const ih = Math.round(srcImg.height * scale);
+    const [W,H] = document.getElementById('sb-size').value.split('x').map(Number);
     const barH = frame === 'none' ? 0 : 38;
-
-    const cw = iw + pad * 2;
-    const ch = ih + barH + pad * 2;
+    const scale = W ? Math.min((W-2*pad)/srcImg.width,(H-2*pad-barH)/srcImg.height) : Math.min(1,1280/srcImg.width,4096/srcImg.height);
+    const iw = Math.max(1,Math.round(srcImg.width * scale));
+    const ih = Math.max(1,Math.round(srcImg.height * scale));
+    const cw = W || iw + pad * 2;
+    const ch = H || ih + barH + pad * 2;
     canvas.width = cw;
     canvas.height = ch;
 
@@ -160,6 +161,8 @@ faqs:
     ctx.fillStyle = radG;
     ctx.fillRect(0, 0, cw, ch);
 
+    ctx.save();
+    ctx.translate(Math.round((cw-iw)/2)-pad,Math.round((ch-ih-barH)/2)-pad);
     // Shadow box
     ctx.save();
     ctx.shadowColor = 'rgba(15, 23, 42, 0.45)';
@@ -195,6 +198,7 @@ faqs:
     }
     ctx.drawImage(srcImg, pad, pad + barH, iw, ih);
     ctx.restore();
+    ctx.restore();
   }
 
   function loadFile(f) {
@@ -222,7 +226,7 @@ faqs:
     }
   });
 
-  ['sb-bg','sb-frame','sb-pad','sb-rad','sb-shadow','sb-title'].forEach(id => {
+  ['sb-size','sb-bg','sb-frame','sb-pad','sb-rad','sb-shadow','sb-title'].forEach(id => {
     document.getElementById(id).addEventListener('input', render);
   });
   document.getElementById('sb-demo').addEventListener('click', makeDemoImg);
@@ -249,17 +253,8 @@ faqs:
 })();
 </script>
 
-## Why Creators & Developers Beautify Screenshots
+## Fit a screenshot to a post
 
-Raw cropped screenshots look flat and cluttered in blog posts, X/Twitter threads, LinkedIn launches, and product documentation. Wrapping a UI capture in a balanced gradient canvas with soft drop shadows and a clean macOS title bar immediately raises perceived product quality — and boosts social engagement.
+For a link preview, choose 1200 × 630. A tall phone capture will appear narrow because the whole screenshot stays visible. Switch to Story for a portrait post or crop to the relevant section before framing. Use Square to show a single chart.
 
-Unlike subscription mockup tools that stamp watermarks on free exports or upload your confidential internal dashboards to a remote server, **MRM777 Screenshot Studio** renders everything locally using HTML5 Canvas. Just hit `Ctrl+V` (or `Cmd+V` on Mac) after taking a screenshot, pick your gradient, and copy the finished PNG straight back to your clipboard.
-
-## Why Framed Screenshots Get Higher Engagement
-
-Raw, uncropped desktop captures look cramped in Twitter/X feeds, LinkedIn carousels, GitHub READMEs, and changelog posts. Adding a balanced padding frame, subtle macOS window chrome, soft elevation shadow, and a cohesive mesh gradient immediately gives your UI breathing room and makes small interface labels easier to scan on mobile screens.
-
-### Pro Tips for Crisp Product Mockups
-- **Capture at 2× Retina / HiDPI** whenever possible so text stays razor-sharp after social platforms recompress your upload.
-- **Redact private emails or API keys first** in our [Image Privacy Redact & EXIF Stripper](/tools/image-privacy-redact-exif/) before beautifying a live dashboard capture.
-- **Convert blog mockups to WebP** afterward in our [Image Compressor](/tools/image-compressor/) to cut file size by 70%+ without losing sharpness.
+[Cover sensitive details](/tools/image-privacy-redact-exif/) first. Check the exported PNG at phone width. If the text is hard to read, reduce padding and capture a smaller area. For a lighter web version, [convert a copy to WebP](/tools/image-compressor/).

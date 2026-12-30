@@ -17,6 +17,7 @@
       {{ if $isGuide }}<span>· {{ .ReadingTime }} min read ({{ .WordCount }} words)</span>{{ end }}
       {{ if $isTool }}<span>· Runs in your browser</span>{{ end }}
       {{ if or $isTool $isGuide }}<span>· <a href="/editorial-policy/">Editorial policy</a></span>{{ end }}
+      {{ if $isTool }}<button type="button" class="share-pill no-print" id="favorite" aria-pressed="false">☆ Save tool</button>{{ end }}
       {{ if or $isTool $isGuide }}<button type="button" class="share-pill no-print" id="copyPageUrlBtn" aria-label="Copy link to this page">Share Link</button>{{ end }}
     </div>
   </div>
@@ -27,7 +28,7 @@
   var btn = document.getElementById('copyPageUrlBtn');
   if (btn && navigator.clipboard) {
     btn.addEventListener('click', function(){
-      navigator.clipboard.writeText(window.location.href).then(function(){
+      navigator.clipboard.writeText(location.origin + location.pathname).then(function(){
         btn.textContent = 'Copied ✓';
         setTimeout(function(){ btn.textContent = 'Share Link'; }, 1800);
       });
@@ -37,6 +38,16 @@
   try {
     var key = 'mrm-recent-tools';
     var item = { title: {{ .Title | jsonify | safeJS }}, url: {{ .RelPermalink | jsonify | safeJS }} };
+    const fav = document.getElementById('favorite');
+    function updateSaved(toggle){
+      const saved=JSON.parse(localStorage.getItem('mrm-saved')||'[]');
+      const next=toggle?(saved.includes(item.url)?saved.filter(x=>x!==item.url):[item.url,...saved]):saved;
+      if(toggle)localStorage.setItem('mrm-saved',JSON.stringify(next));
+      fav.setAttribute('aria-pressed',String(next.includes(item.url)));
+      fav.textContent=next.includes(item.url)?'★ Saved':'☆ Save tool';
+    }
+    fav.onclick=()=>updateSaved(true);
+    updateSaved(false);
     var arr = JSON.parse(localStorage.getItem(key) || '[]').filter(function(x){ return x && x.url !== item.url; });
     arr.unshift(item);
     localStorage.setItem(key, JSON.stringify(arr.slice(0, 4)));

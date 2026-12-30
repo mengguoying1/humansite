@@ -2,12 +2,12 @@
 title: "Image Compressor (JPG, PNG, WebP + Compress to 50KB / 100KB / 200KB)"
 description: "Compress JPG, PNG, and WebP images right inside your browser or auto-compress under 50KB, 100KB, 200KB, or 500KB — 100% private with zero file uploads."
 date: 2026-12-09T00:00:00Z
-lastmod: 2026-12-26T00:00:00Z
+lastmod: 2026-12-30T00:00:00Z
 category: "image"
 weight: 5
 faqs:
   - q: "How does the 'Under 100 KB / 200 KB' auto-fit work without ruining the image?"
-    a: "Our local engine runs a fast binary search over encoder quality (`12%`–`94%`) and only scales down oversized dimensions if quality alone cannot meet your byte cap — guaranteeing the sharpest image that stays strictly under the portal's limit."
+    a: "Our local engine runs a fast binary search over encoder quality (`12%`–`94%`) and only scales down oversized dimensions if quality alone cannot meet your byte cap. Check the size and dimensions before submission."
   - q: "Why did PNG compression not shrink my photograph?"
     a: "PNG is strictly lossless and cannot drop photographic noise. Switch the Output Format dropdown to **JPEG** (for visa/exam portals) or **WebP** (for websites) before hitting an auto-fit KB button."
   - q: "Are my passport photos or documents uploaded anywhere?"
@@ -16,16 +16,16 @@ faqs:
 
 <div class="tool-box">
   <div class="dropzone" id="ic-drop">
-    <strong>Click to select an image</strong> or drag and drop JPG, PNG, or WebP here<br>
+    <strong>Choose up to 10 images</strong> or drag and drop JPG, PNG, or WebP here<br>
     <span style="font-size:0.84rem; color:var(--text-muted);">Processed 100% locally in your browser — never uploaded to any server.</span>
-    <input type="file" id="ic-file" accept="image/jpeg,image/png,image/webp" style="display:none;">
+    <input type="file" multiple id="ic-file" accept="image/jpeg,image/png,image/webp" style="display:none;">
   </div>
 
   <div class="tool-grid" style="margin-top:1.1rem;">
     <div class="field">
       <label for="ic-format">Output Format</label>
       <select id="ic-format">
-        <option value="image/webp" selected>WebP (Smallest Size)</option>
+        <option value="image/webp" selected>WebP</option>
         <option value="image/jpeg">JPEG (Best for Forms / Visas)</option>
         <option value="image/png">PNG (Lossless)</option>
       </select>
@@ -50,9 +50,10 @@ faqs:
       <input type="number" id="ic-custom-kb" placeholder="Custom KB" min="10" max="5000" style="width:115px; padding:0.5rem 0.65rem; border:1.5px solid var(--border-strong); border-radius:8px; background:var(--bg); color:var(--text);">
       <button type="button" class="btn" id="ic-custom-go">Fit KB</button>
     </div>
-    <div id="ic-target-msg" style="margin-top:0.5rem; font-size:0.84rem; color:var(--success); font-weight:600;"></div>
+    <div role="status" id="ic-target-msg" style="margin-top:0.5rem; font-size:0.84rem; color:var(--success); font-weight:600;"></div>
   </div>
 
+  <div id="batch-links" style="display:grid;gap:8px;overflow-wrap:anywhere"></div>
   <div id="ic-results" style="display:none; margin-top:1rem;">
     <div class="result-grid">
       <div class="result-card">
@@ -90,32 +91,19 @@ faqs:
   const qvalEl = document.getElementById('ic-qval');
   const maxwEl = document.getElementById('ic-maxw');
   const msgEl = document.getElementById('ic-target-msg');
-  let currentImg = null, origSize = 0, origName = 'image';
-
-  const fmtKB = b => b >= 1048576 ? (b / 1048576).toFixed(2) + ' MB' : (b / 1024).toFixed(1) + ' KB';
-
-  drop.addEventListener('click', () => fileInput.click());
-  drop.addEventListener('dragover', e => { e.preventDefault(); drop.style.borderColor = 'var(--primary)'; });
-  drop.addEventListener('dragleave', () => { drop.style.borderColor = ''; });
-  drop.addEventListener('drop', e => {
-    e.preventDefault(); drop.style.borderColor = '';
-    if (e.dataTransfer.files && e.dataTransfer.files[0]) loadFile(e.dataTransfer.files[0]);
-  });
-  fileInput.addEventListener('change', e => { if (e.target.files[0]) loadFile(e.target.files[0]); });
-
-  function loadFile(file) {
-    origSize = file.size;
-    origName = file.name.replace(/\.[^.]+$/, '');
-    msgEl.textContent = '';
-    const reader = new FileReader();
-    reader.onload = ev => {
-      const img = new Image();
-      img.onload = () => { currentImg = img; compress(); };
-      img.src = ev.target.result;
-    };
-    reader.readAsDataURL(file);
+  let files=[], revision=0, urls=[];
+  const links=document.getElementById('batch-links');
+  const results=document.getElementById('ic-results');
+  const fmtKB=b=>b.toLocaleString()+' bytes';
+  drop.onclick=()=>fileInput.click();
+  drop.ondragover=e=>e.preventDefault();
+  drop.ondrop=e=>{e.preventDefault();select(e.dataTransfer.files)};
+  fileInput.onchange=()=>{select(fileInput.files);fileInput.value=''};
+  function select(list){
+    files=Array.from(list);
+    if(files.length>10){files=[];run();msgEl.textContent='Choose up to 10 files per batch.';return}
+    run();
   }
-
   function encodeBlob(img, fmt, q, w, h) {
     return new Promise(resolve => {
       const canvas = document.createElement('canvas');
@@ -127,89 +115,78 @@ faqs:
     });
   }
 
-  function showBlob(blob, fmt, w, h) {
-    if (!blob) return;
-    const url = URL.createObjectURL(blob);
-    const ext = fmt === 'image/webp' ? 'webp' : fmt === 'image/jpeg' ? 'jpg' : 'png';
-    document.getElementById('ic-orig').textContent = fmtKB(origSize);
-    document.getElementById('ic-new').textContent = fmtKB(blob.size);
-    const pct = origSize > 0 ? (((origSize - blob.size) / origSize) * 100).toFixed(1) : '0';
-    document.getElementById('ic-saved').textContent = (parseFloat(pct) >= 0 ? '-' : '+') + Math.abs(parseFloat(pct)) + '%';
-    document.getElementById('ic-dims').textContent = w + ' × ' + h;
-    const dl = document.getElementById('ic-download');
-    dl.href = url; dl.download = origName + '-compressed.' + ext;
-    document.getElementById('ic-preview').src = url;
-    document.getElementById('ic-results').style.display = 'block';
-  }
-
-  async function compress() {
-    if (!currentImg) return;
-    msgEl.textContent = '';
-    const fmt = formatEl.value;
-    const q = parseInt(qualityEl.value) / 100;
-    qvalEl.textContent = qualityEl.value;
-    let w = currentImg.width, h = currentImg.height;
-    const maxW = parseInt(maxwEl.value);
-    if (maxW && w > maxW) { h = Math.round(h * (maxW / w)); w = maxW; }
-    const blob = await encodeBlob(currentImg, fmt, q, w, h);
-    showBlob(blob, fmt, w, h);
-  }
-
-  async function compressToTargetKB(targetKB) {
-    if (!currentImg) { msgEl.textContent = 'Please select an image first.'; return; }
-    if (formatEl.value === 'image/png') formatEl.value = 'image/jpeg';
-    const fmt = formatEl.value;
-    const targetBytes = targetKB * 1024;
-    let scale = 1.0, bestBlob = null, bestW = currentImg.width, bestH = currentImg.height, bestQ = 0.8;
-
-    for (let pass = 0; pass < 5; pass++) {
-      const w = Math.max(120, Math.round(currentImg.width * scale));
-      const h = Math.max(120, Math.round(currentImg.height * scale));
-      let lo = 0.12, hi = 0.94, fitBlob = null, fitQ = lo;
-      for (let i = 0; i < 7; i++) {
-        const mid = (lo + hi) / 2;
-        const b = await encodeBlob(currentImg, fmt, mid, w, h);
-        if (b && b.size <= targetBytes) {
-          fitBlob = b; fitQ = mid; lo = mid;
-        } else {
-          hi = mid;
+  async function run(kb=0){
+    const token=++revision;
+    urls.forEach(u=>URL.revokeObjectURL(u));urls=[];
+    links.replaceChildren();results.style.display='none';
+    qvalEl.textContent=qualityEl.value;
+    msgEl.textContent='';
+    if(!files.length){if(kb)msgEl.textContent='Select images first.';return}
+    if(!maxwEl.checkValidity()){msgEl.textContent='Use a width from 100 to 8000 px or leave it blank.';return}
+    const fmt=formatEl.value;
+    if(kb && fmt==='image/png'){msgEl.textContent='Choose JPEG or WebP for a byte limit.';return}
+    let count=0;
+    for(const file of files){
+      if(token!==revision)return;
+      msgEl.textContent='Processing '+file.name;
+      let img;
+      try{
+        if(!['image/jpeg','image/png','image/webp'].includes(file.type) || file.size>25000000)throw Error('Choose a JPG, PNG or WebP under 25 MB.');
+        img=await createImageBitmap(file);
+        if(img.width*img.height>32000000)throw Error('Use an image up to 32 MP.');
+        let scale=Math.min(1,(+maxwEl.value||img.width)/img.width);
+        let blob,w,h;
+        for(let pass=0;pass<(kb?9:1) && !blob;pass++){
+          w=Math.max(1,Math.round(img.width*scale));h=Math.max(1,Math.round(img.height*scale));
+          let lo=.12,hi=.94;
+          for(let n=0;n<(kb?7:1);n++){
+            if(token!==revision)return;
+            const q=kb?(lo+hi)/2:+qualityEl.value/100;
+            const attempt=await encodeBlob(img,fmt,q,w,h);
+            if(token!==revision)return;
+            if(!attempt || attempt.type!==fmt)throw Error('Format unavailable. Try JPEG.');
+            if(!kb || attempt.size<kb*1000){blob=attempt;lo=q}else hi=q;
+          }
+          scale*=.72;
         }
-      }
-      if (fitBlob) {
-        bestBlob = fitBlob; bestW = w; bestH = h; bestQ = fitQ;
-        break;
-      }
-      scale *= 0.72;
+        if(!blob)throw Error('Could not meet the limit. Try a smaller width.');
+        const url=URL.createObjectURL(blob);urls.push(url);
+        const name=file.name.replace(/\.[^.]+$/,'')+'-compressed.'+(fmt==='image/jpeg'?'jpg':fmt.slice(6));
+        const a=document.createElement('a');
+        a.href=url;a.download=name;a.textContent='↓ '+name+' · '+w+' × '+h+' · '+fmtKB(blob.size);
+        if(files.length>1)links.append(a);
+        if(!count++){
+          const el=id=>document.getElementById('ic-'+id);
+          el('orig').textContent=fmtKB(file.size);el('new').textContent=fmtKB(blob.size);
+          el('saved').textContent=((1-blob.size/file.size)*100).toFixed(1)+'%';
+          el('dims').textContent=w+' × '+h;
+          el('download').href=url;el('download').download=name;
+          el('preview').src=url;results.style.display='block';
+        }
+      }catch(e){
+        if(token!==revision)return;
+        const warning=document.createElement('span');warning.textContent=file.name+' — '+e.message;links.append(warning);
+      }finally{if(img)img.close()}
     }
-
-    if (!bestBlob) {
-      bestW = Math.max(120, Math.round(currentImg.width * 0.25));
-      bestH = Math.max(120, Math.round(currentImg.height * 0.25));
-      bestBlob = await encodeBlob(currentImg, fmt, 0.15, bestW, bestH);
-      bestQ = 0.15;
-    }
-    qualityEl.value = Math.round(bestQ * 100);
-    qvalEl.textContent = qualityEl.value;
-    showBlob(bestBlob, fmt, bestW, bestH);
-    msgEl.textContent = 'Auto-fitted to ' + fmtKB(bestBlob.size) + ' (Target: under ' + targetKB + ' KB) at ' + qualityEl.value + '% quality.';
+    if(token===revision)msgEl.textContent=count+' of '+files.length+' ready'+(kb?' under '+kb+' KB each':'')+(files.length>1 && count?'. Preview shows the first successful file.':'');
   }
-
-  document.querySelectorAll('[data-target-kb]').forEach(btn => {
-    btn.addEventListener('click', () => compressToTargetKB(parseInt(btn.getAttribute('data-target-kb'))));
-  });
-  document.getElementById('ic-custom-go').addEventListener('click', () => {
-    const kb = parseInt(document.getElementById('ic-custom-kb').value);
-    if (kb >= 10) compressToTargetKB(kb);
-  });
-  [formatEl, qualityEl, maxwEl].forEach(el => el.addEventListener('input', compress));
+  document.querySelectorAll('[data-target-kb]').forEach(btn=>btn.onclick=()=>run(+btn.dataset.targetKb));
+  document.getElementById('ic-custom-go').onclick=()=>{
+    const input=document.getElementById('ic-custom-kb');
+    if(input.value && input.reportValidity())run(+input.value);
+    else msgEl.textContent='Enter a whole number from 10 to 5000 KB.';
+  };
+  [formatEl,qualityEl,maxwEl].forEach(el=>el.oninput=()=>run());
 })();
 </script>
 
-## How "Compress Under 100 KB / 200 KB" Works
+## Fit a batch under a strict upload limit
 
-Many passport applications, government portals, exam registrations, and job boards enforce strict file-size caps (such as **under 50 KB, 100 KB, or 200 KB**). Guessing JPEG quality sliders manually wastes time.
+Select up to ten still images. For a form that accepts JPEG under 100 KB, select JPEG and click **Under 100 KB**. Each successful download is smaller than 100,000 bytes. A file of 101,000 bytes can appear smaller than 100 KiB in a file manager and still fail this check.
 
-When you click any **One-Click Target File Size** button above, our browser runs a fast binary search over encoder quality (and gently scales down oversized dimensions only if needed) to find the **highest possible visual quality that stays strictly beneath your KB limit** — all locally in RAM with zero server uploads.
+The tool tries several quality settings before reducing dimensions. Check each output against the minimum width and height on the form. If your image must remain exactly 600 × 600, check the dimensions after compression. Manual quality or width changes reset the target. Click the size button again to reapply it.
+
+[Troubleshoot a rejected 100 KB photo with a worked example](/guides/fit-a-photo-to-an-upload-form/).
 
 ## Recommended Settings for Websites & Forms
 

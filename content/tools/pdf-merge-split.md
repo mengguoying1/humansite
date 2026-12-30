@@ -109,6 +109,7 @@ faqs:
         <button type="button" class="btn btn-secondary" id="pdf-split-rev">Reverse All Pages</button>
       </div>
     </div>
+    <div id="page-order" role="status" style="overflow-wrap:anywhere"></div>
     <div id="pdf-split-status" style="margin-top:0.5rem; font-size:0.86rem; font-weight:600; color:var(--success);"></div>
   </div>
 </div>
@@ -186,10 +187,21 @@ faqs:
   }
 
   function renderQueue() {
-    mergeList.innerHTML = '';
+    mergeList.textContent = queue.length ? 'Drag rows or use the arrows · '+queue.reduce((n,x)=>n+x.pages,0)+' pages total' : '';
+    mergeStatus.textContent = '';
     queue.forEach((item, idx) => {
       const row = document.createElement('div');
       row.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:0.75rem;padding:0.65rem 0.9rem;background:var(--surface-alt);border:1px solid var(--border);border-radius:10px;flex-wrap:wrap;';
+      row.draggable = true;
+      row.ondragstart = e => e.dataTransfer.setData('application/x-mrm-item',String(idx));
+      row.ondragover = e => e.preventDefault();
+      row.ondrop = e => {
+        e.preventDefault();
+        const raw=e.dataTransfer.getData('application/x-mrm-item');
+        if (!/^\d+$/.test(raw) || +raw>=queue.length) return;
+        queue.splice(idx,0,queue.splice(+raw,1)[0]);
+        renderQueue();
+      };
       const info = document.createElement('div');
       info.innerHTML = '<strong>' + (idx + 1) + '. ' + item.name.replace(/</g, '&lt;') + '</strong> <span style="font-size:0.8rem;color:var(--text-muted);">(' + item.pages + ' ' + (item.pages === 1 ? 'page' : 'pages') + ' · ' + fmtBytes(item.size) + ')</span>';
       const actions = document.createElement('div');
@@ -290,7 +302,7 @@ faqs:
       document.getElementById('pdf-split-fname').textContent = file.name;
       document.getElementById('pdf-split-pages').textContent = splitTotal;
       document.getElementById('pdf-split-size').textContent = fmtBytes(file.size);
-      rangeEl.value = '1-' + splitTotal;
+      rangeEl.value = '1-' + splitTotal; previewOrder();
       document.getElementById('pdf-split-out').value = file.name.replace(/\.pdf$/i, '') + '-extracted.pdf';
       splitMeta.style.display = 'block';
       splitStatus.style.color = 'var(--success)';
@@ -302,6 +314,11 @@ faqs:
     }
   }
 
+  function previewOrder(){
+    const order=parsePageRange(rangeEl.value,splitTotal);
+    document.getElementById('page-order').textContent = order.length ? 'Output order ('+order.length+'): '+order.slice(0,24).map(i=>i+1).join(' → ')+(order.length>24?' …':'') : 'Check the page numbers before exporting.';
+  }
+  rangeEl.addEventListener('input',previewOrder);
   function parsePageRange(str, max) {
     const indices = [];
     for (const part of str.split(',')) {
@@ -311,6 +328,7 @@ faqs:
       if (a < 1 || b < 1 || a > max || b > max) return [];
       const step = a <= b ? 1 : -1;
       for (let i = a; ; i += step) {
+        if (indices.length >= Math.max(max,10000)) return [];
         indices.push(i - 1);
         if (i === b) break;
       }
@@ -320,14 +338,14 @@ faqs:
 
   document.getElementById('pdf-split-odd').addEventListener('click', () => {
     const arr = []; for (let i = 1; i <= splitTotal; i += 2) arr.push(i);
-    rangeEl.value = arr.join(', ');
+    rangeEl.value = arr.join(', '); previewOrder();
   });
   document.getElementById('pdf-split-even').addEventListener('click', () => {
     const arr = []; for (let i = 2; i <= splitTotal; i += 2) arr.push(i);
-    rangeEl.value = arr.join(', ');
+    rangeEl.value = arr.join(', '); previewOrder();
   });
   document.getElementById('pdf-split-rev').addEventListener('click', () => {
-    rangeEl.value = splitTotal + '-1';
+    rangeEl.value = splitTotal + '-1'; previewOrder();
   });
 
   document.getElementById('pdf-split-go').addEventListener('click', async () => {
