@@ -23,7 +23,7 @@ Public GitHub issue reports are visible to others. Do not post personal informat
 
 ## Optional Google Analytics {#analytics}
 
-If you choose **Allow**, Google Analytics uses cookies to count visits, returning browsers and interactions such as saving a tool or clicking an export button. Export clicks do not confirm that a file was saved. The site sends the canonical page address and referring origin. Our analytics events omit tool inputs, file names and URL parameters. Google receives technical data such as device and browser information.
+If you choose **Allow**, Google Analytics uses cookies to count visits, returning browsers and interactions such as saving a tool or clicking an export button. Export clicks do not confirm that a file was saved. Analytics skips pages opened with a query string or URL fragment. For other pages we configure the page address and referring origin. Our analytics events omit tool inputs, file names and URL parameters. Google receives technical data such as device and browser information.
 
 Choose **Decline** to keep using the tools without this measurement. You can change your choice under **Analytics settings** in the footer. Declining stops further measurement on this page. Your choice is stored in this browser. These controls cover analytics only. Advertising is described separately below. [How Google uses data](https://policies.google.com/technologies/partner-sites).
 

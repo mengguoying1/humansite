@@ -18,7 +18,10 @@
   const settings = document.getElementById('analytics-settings');
   const block = 'ga-disable-' + id;
   let loaded = false;
+  // The Google tag may read the full document URL independently.
+  const sensitiveUrl = () => Boolean(location.search || location.hash);
   function start(){
+    if (sensitiveUrl()) return;
     if (loaded){window[block]=false;return}
     if (location.hostname !== 'www.mrm777.win') return;
     loaded = true;
@@ -28,6 +31,7 @@
     tag('js',new Date());
     let source = '';
     try { source = new URL(document.referrer).origin + '/'; } catch {}
+    tag('set',{page_location:location.origin+location.pathname,page_referrer:source});
     tag('config',id,{
       page_location: document.querySelector('link[rel="canonical"]').href,
       page_referrer: source,
@@ -68,6 +72,9 @@
   try{pref=localStorage.getItem(key)}catch{}
   if(pref==='yes')start();
   else if(pref!=='no')panel.hidden=false;
+  for(const event of ['hashchange','popstate','pageshow']){
+    window.addEventListener(event,()=>{if(sensitiveUrl())window[block]=true});
+  }
   window.addEventListener('storage',e=>{
     if((e.key===key || e.key===null) && e.newValue!=='yes')window[block]=true;
   });
