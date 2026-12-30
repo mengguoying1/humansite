@@ -2,34 +2,36 @@
 {{ $tools := where .Site.RegularPages "Section" "tools" }}
 {{ $guides := where .Site.RegularPages "Section" "guides" }}
 
-<section class="hero">
-  <div class="container">
-    <div class="hero-pill"><span class="hero-dot"></span> No account needed</div>
-    <h1>What do you want to <span class="hero-gradient">get done?</span></h1>
-    <p>Combine scans, prepare an image for upload or compare loan payments. Your files are processed in this browser.</p>
-    <div class="hero-search">
-      <input type="search" id="toolFilter" placeholder="Search {{ len $tools }} free tools &amp; {{ len $guides }} guides (PDF, QR, invoice, FIRE, EXIF, C: drive, JSON)..." aria-label="Search tools and guides">
-      <span class="search-kbd">/</span>
+<section class="desk">
+  <div class="container desk-grid">
+    <div>
+      <div class="desk-kicker"><i></i> {{ len $tools }} FREE TOOLS &nbsp; / &nbsp; NO SIGN-UP</div>
+      <h1>Everyday tools.<br><span>Right here.</span></h1>
+      <p>Merge PDFs, shrink images and calculate payments. Your files stay in your browser.</p>
+      <div class="hero-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg>
+        <input type="search" id="toolFilter" placeholder="Search tools and guides" aria-label="Search tools and guides">
+        <span class="search-kbd">/</span>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter by category">
+        <button class="filter-pill active" data-cat="all">All</button>
+        <button class="filter-pill" data-cat="image">Image &amp; PDF</button>
+        <button class="filter-pill" data-cat="finance">Finance</button>
+        <button class="filter-pill" data-cat="dev">Developer</button>
+        <button class="filter-pill" data-cat="health">Health</button>
+      </div>
+      <div role="status" id="matches"></div>
     </div>
-
-    <div class="filter-bar" role="tablist" aria-label="Filter tools by category">
-      <button type="button" class="filter-pill active" data-cat="all">All Tools ({{ len $tools }})</button>
-      <button type="button" class="filter-pill" data-cat="finance">Finance &amp; Business</button>
-      <button type="button" class="filter-pill" data-cat="image">Image, PDF &amp; Media</button>
-      <button type="button" class="filter-pill" data-cat="dev">Developer, QR &amp; Hardware</button>
-      <button type="button" class="filter-pill" data-cat="health">Health &amp; Fitness</button>
-    </div>
+    {{ partial "compress.html" . }}
   </div>
 </section>
-
 <div class="container">
-  <div class="stats-strip">
-    <a class="stat-tile" href="/tools/pdf-merge-split/"><div><div class="stat-num">Merge PDFs</div><div class="stat-lbl">Reorder or extract pages</div></div><span aria-hidden="true">↗</span></a>
-    <a class="stat-tile" href="/tools/image-compressor/"><div><div class="stat-num">Shrink a photo</div><div class="stat-lbl">Set a target file size</div></div><span aria-hidden="true">↗</span></a>
-    <a class="stat-tile" href="/tools/invoice-generator/"><div><div class="stat-num">Build an invoice</div><div class="stat-lbl">Print or save as PDF</div></div><span aria-hidden="true">↗</span></a>
-    <a class="stat-tile" href="/tools/qr-code-generator/"><div><div class="stat-num">Create a QR code</div><div class="stat-lbl">For a link or Wi-Fi</div></div><span aria-hidden="true">↗</span></a>
+  <div class="launch" id="featured">
+    <a href="/tools/pdf-merge-split/"><svg style="color:#e65054" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5V2h10l5 5v12h-3M15 2v6h5M2 7h12v15H2zM5 14h6M8 11v6"/></svg><div><b>Merge PDFs</b><small>Combine or split</small></div><span>↗</span></a>
+    <a href="/tools/qr-code-generator/"><svg style="color:#6250e9" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4v4M14 20h2M21 14v1"/></svg><div><b>Make a QR code</b><small>Links, Wi-Fi & more</small></div><span>↗</span></a>
+    <a href="/tools/invoice-generator/"><svg style="color:#00876d" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h14v20l-4-2-3 2-3-2-4 2zM9 7h6M9 11h6M12 15h3"/></svg><div><b>Create an invoice</b><small>Save a printable PDF</small></div><span>↗</span></a>
+    <a href="/tools/json-formatter/"><svg style="color:#286fd8" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H7Q5 3 5 6v3q0 3-3 3 3 0 3 3v3q0 3 2 3h2M15 3h2q2 0 2 3v3q0 3 3 3-3 0-3 3v3q0 3-2 3h-2"/></svg><div><b>Format JSON</b><small>Check syntax</small></div><span>↗</span></a>
   </div>
-
   <div id="recentToolsBar" class="recent-bar" style="display:none;"></div>
 
   <div id="noResultsBox" class="empty-search" style="display:none;">
@@ -37,31 +39,10 @@
     <button type="button" class="btn btn-secondary" id="resetFilterBtn">Show All {{ len $tools }} Tools</button>
   </div>
 
-  <!-- Featured Irresistible Spotlight Tools -->
-  {{ $featured := where $tools "Params.featured" true }}
-  {{ if gt (len $featured) 0 }}
-  <section class="section" id="featured">
-    <div class="section-header">
-      <h2>Featured — Try Right Now</h2>
-      <p>Choose a tool to see instructions and examples.</p>
-    </div>
-    <div class="card-grid">
-      {{ range sort $featured "Weight" "asc" }}
-      <a class="card" href="{{ .RelPermalink }}" style="border-color: color-mix(in srgb, var(--primary) 28%, transparent); background: linear-gradient(180deg, var(--primary-soft) 0%, var(--surface) 55%);">
-        <div class="card-top"><span class="card-tag {{ .Params.category }}">Featured</span><span class="card-arrow">→</span></div>
-        <h3>{{ .Title }}</h3>
-        <p>{{ .Params.description }}</p>
-      </a>
-      {{ end }}
-    </div>
-  </section>
-  {{ end }}
-
   <!-- Finance & Business Tools -->
   <section class="section cat-section" id="finance" data-section-cat="finance">
     <div class="section-header">
-      <h2>Finance &amp; Business Calculators</h2>
-      <p>Interactive charts, amortization schedules, real hourly pay, FIRE targets, and print-ready PDF invoices</p>
+      <h2>Finance &amp; business</h2>
     </div>
     <div class="card-grid">
       {{ range sort (where $tools "Params.category" "finance") "Weight" "asc" }}
@@ -77,8 +58,7 @@
   <!-- Image, PDF & Media Tools -->
   <section class="section cat-section" id="image" data-section-cat="image">
     <div class="section-header">
-      <h2>Privacy-First PDF, Image &amp; Media Tools</h2>
-      <p>Merge or split PDFs, strip EXIF GPS data, crop 300 DPI passport photos, and compress images strictly in local RAM</p>
+      <h2>Images, PDF &amp; media</h2>
     </div>
     <div class="card-grid">
       {{ range sort (where $tools "Params.category" "image") "Weight" "asc" }}
@@ -97,7 +77,6 @@
   <section class="section cat-section" id="health" data-section-cat="health">
     <div class="section-header">
       <h2>Health &amp; Fitness Calculators</h2>
-      <p>Evidence-based Mifflin-St Jeor calorie, macro, and BMI estimators</p>
     </div>
     <div class="card-grid">
       {{ range sort $healthTools "Weight" "asc" }}
@@ -114,8 +93,7 @@
   <!-- Dev, QR & Hardware Tools -->
   <section class="section cat-section" id="dev" data-section-cat="dev">
     <div class="section-header">
-      <h2>Developer, QR, Hardware &amp; System Utilities</h2>
-      <p>Permanent static QR studio, Windows C: drive planner, hardware testers, Web Crypto passwords, and JSON/LLM utilities</p>
+      <h2>Developer &amp; device tools</h2>
     </div>
     <div class="card-grid">
       {{ range sort (where $tools "Params.category" "dev") "Weight" "asc" }}
@@ -146,22 +124,6 @@
   </section>
 
   <!-- Trust & Architecture -->
-  <section class="section">
-    <div class="trust-grid">
-      <div class="trust-item">
-        <h3>Client-Side Security Architecture</h3>
-        <p>Every tool executes inside your browser using native Canvas, Web Audio, Web Crypto, and local PDF engines — sensitive contracts, ID photos, and JSON payloads never touch a remote server.</p>
-      </div>
-      <div class="trust-item">
-        <h3>Audited Formulas &amp; Worked Examples</h3>
-        <p>We publish the exact mathematical equations, rounding rules, edge-case warnings, and real-world scenarios beneath every calculator so you can verify how results are derived.</p>
-      </div>
-      <div class="trust-item">
-        <h3>Engineered for Instant Speed</h3>
-        <p>Static HTML, zero account walls, watermark-free exports, responsive bento grids, and midnight dark mode deliver fast performance across desktop and mobile devices.</p>
-      </div>
-    </div>
-  </section>
 </div>
 
 <script>
@@ -177,7 +139,11 @@
   function applyFilter() {
     var q = input.value.trim().toLowerCase();
     var isFiltering = (activeCat !== 'all' || q.length > 0);
-    if (featuredSec) featuredSec.style.display = isFiltering ? 'none' : 'block';
+    featuredSec.hidden = isFiltering;
+    document.querySelector('.desk').classList.toggle('filtering', isFiltering);
+    pills.forEach(p => p.setAttribute('aria-pressed',String(p.dataset.cat === activeCat)));
+    const terms = q.split(/\s+/);
+    const match = hay => terms.every(word => hay.includes(word));
 
     var totalVisible = 0;
     document.querySelectorAll('.cat-section').forEach(function(sec) {
@@ -186,7 +152,7 @@
       sec.querySelectorAll('.tool-item').forEach(function(el) {
         var hay = el.getAttribute('data-keywords') || '';
         var catMatch = (activeCat === 'all' || secCat === activeCat);
-        var qMatch = (!q || hay.indexOf(q) !== -1);
+        var qMatch = match(hay);
         var show = catMatch && qMatch;
         el.style.display = show ? 'flex' : 'none';
         if (show) { visibleInSec++; totalVisible++; }
@@ -200,7 +166,7 @@
         var gCat = el.getAttribute('data-cat') || 'all';
         var hay = el.getAttribute('data-keywords') || '';
         var catMatch = (activeCat === 'all' || gCat === activeCat);
-        var qMatch = (!q || hay.indexOf(q) !== -1);
+        var qMatch = match(hay);
         var show = catMatch && qMatch;
         el.style.display = show ? 'flex' : 'none';
         if (show) visibleGuides++;
@@ -209,9 +175,18 @@
       totalVisible += visibleGuides;
     }
 
+    document.getElementById('matches').textContent = isFiltering ? totalVisible + (totalVisible === 1 ? ' result' : ' results') : '';
     if (noRes) noRes.style.display = (totalVisible === 0) ? 'block' : 'none';
   }
 
+  applyFilter();
+  input.addEventListener('keydown', e => {
+    if (e.key !== 'Enter' || e.isComposing) return;
+    const items = [...document.querySelectorAll('.tool-item,.guide-item')].filter(a => a.offsetWidth);
+    if (items.length === 1) items[0].click();
+    else if (items.length) items[0].focus();
+  });
+  document.querySelectorAll('.nav-links a[href^="/#"]').forEach(a => a.addEventListener('click',()=> resetBtn.click()));
   input.addEventListener('input', applyFilter);
   pills.forEach(function(p) {
     p.addEventListener('click', function() {
@@ -252,7 +227,7 @@
       lbl.textContent = 'Recently Used:';
       bar.appendChild(lbl);
       recent.slice(0, 4).forEach(function(item) {
-        if (!item || !item.url || !item.title) return;
+        if (!item || !/^\/tools\/[a-z0-9-]+\/$/.test(item.url) || !item.title) return;
         var a = document.createElement('a');
         a.className = 'recent-chip';
         a.href = item.url;

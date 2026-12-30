@@ -1,0 +1,86 @@
+<section class="mini" aria-label="Quick image compressor">
+  <div class="pair"><strong>Image compressor</strong><a href="/tools/image-compressor/">Full editor ↗</a></div>
+  <div class="scene"><img id="samplePreview" alt="Compressed preview"><span id="sampleName">Sample landscape</span></div>
+  <div class="pair"><label for="quality">Quality <b id="percent">75%</b></label><output id="bytes"></output></div>
+  <input type="range" id="quality" min="10" max="100" value="75">
+  <div class="pair">
+    <input type="file" id="pickImage" accept="image/jpeg,image/png,image/webp" hidden>
+    <button id="choose" type="button">Choose image</button>
+    <a id="saveImage" download="landscape.webp">Download WebP ↓</a>
+  </div>
+  <div role="status" id="imageMessage"></div>
+</section>
+<script>
+(() => {
+  const byId = id => document.getElementById(id);
+  const c = document.createElement('canvas'), ctx = c.getContext('2d');
+  const q = byId('quality'), out = byId('saveImage'), msg = byId('imageMessage');
+  let original, version = 0, url, load = 0;
+  const size = n => n >= 1e6 ? (n/1e6).toFixed(2)+' MB' : (n/1000).toFixed(1)+' KB';
+  function encode(){
+    const request = ++version;
+    byId('percent').textContent = q.value+'%';
+    out.removeAttribute('href');
+    c.toBlob(blob => {
+      if(request !== version) return;
+      if(!blob || blob.type !== 'image/webp'){
+        msg.textContent = 'WebP export unavailable. Try the full editor.';
+        return;
+      }
+      URL.revokeObjectURL(url);
+      out.href = url = URL.createObjectURL(blob);
+      byId('samplePreview').src = url;
+      byId('bytes').textContent = size(original)+' → '+size(blob.size);
+      msg.textContent = blob.size >= original ? 'Original is smaller. Try a lower quality.' : '';
+    }, 'image/webp', Number(q.value)/100);
+  }
+  function sample(){
+    c.width=1200; c.height=480;
+    const sky=ctx.createLinearGradient(0,0,0,350);
+    sky.addColorStop(0,'#7c8cf2');sky.addColorStop(.62,'#ffb4a0');sky.addColorStop(1,'#ffde98');
+    ctx.fillStyle=sky;ctx.fillRect(0,0,1200,480);
+    ctx.fillStyle='#fff2bc';ctx.beginPath();ctx.arc(805,183,87,0,2*Math.PI);ctx.fill();
+    const poly=(color,points)=>{
+      ctx.fillStyle=color;ctx.beginPath();points.forEach(([x,y])=>ctx.lineTo(x,y));ctx.closePath();ctx.fill();
+    };
+    poly('#a17bb6',[[0,280],[286,95],[480,233],[555,169],[725,270],[967,156],[1200,250],[1200,400],[0,400]]);
+    poly('#6259a5',[[0,175],[124,232],[299,118],[393,209],[432,185],[636,319],[866,270],[1120,120],[1200,140],[1200,385],[0,380]]);
+    poly('#ffd8cd',[[210,176],[299,118],[364,181],[302,153],[273,171],[279,146]]);
+    ctx.fillStyle='#8886de';ctx.fillRect(0,324,1200,156);
+    for(let i=0;i<130;i++){
+      ctx.fillStyle=i%3?'#ffc9ae':'#fff0c9';
+      ctx.fillRect(795+Math.sin(8*i)*(25+i*.87),325+i*1.2,10+20*Math.cos(i),2);
+    }
+    for(const side of [0,1]){
+      ctx.save();if(side){ctx.translate(1200,60);ctx.scale(-.78,1)}
+      poly('#252451',[[0,238],[580,380],[0,485]]);
+      for(let i=0;i<74;i++){
+        const x=i*7,h=(1-i/80)*(70+90*Math.sin(i*9)**2),y=255+x*.24;
+        for(let j=0;j<3;j++)poly('#252451',[[x,y-h+j*h*.23],[x-h*.16,y-h*.38+j*h*.23],[x+h*.16,y-h*.38+j*h*.23]]);
+      }
+      ctx.restore();
+    }
+    c.toBlob(blob=>{if(!load && blob){original=blob.size;encode()}});
+  }
+  const picker=byId('pickImage');
+  byId('choose').onclick=()=>picker.click();
+  picker.onchange=async()=>{
+    const f=picker.files[0];if(!f)return;
+    const token=++load;
+    let image;
+    try{
+      if(!['image/jpeg','image/png','image/webp'].includes(f.type) || f.size>25000000) throw Error();
+      image=await createImageBitmap(f);
+      if(token!==load)return;
+      if(image.width*image.height>24000000 || Math.max(image.width,image.height)>16000)throw Error();
+      c.width=image.width;c.height=image.height;ctx.drawImage(image,0,0);
+      original=f.size;byId('sampleName').textContent=f.name;
+      out.download=f.name.replace(/\.[^.]*$/,'')+'.webp';encode();
+    }catch(e){if(token===load)msg.textContent='Choose a still JPG, PNG or WebP up to 25 MB and 24 MP.'}
+    finally{if(image)image.close();picker.value=''}
+  };
+  if (!window.createImageBitmap) byId('choose').onclick=()=>location.assign('/tools/image-compressor/');
+  q.oninput=()=>{if(original)encode()};
+  sample();
+})();
+</script>
